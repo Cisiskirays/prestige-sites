@@ -1,6 +1,9 @@
 // Dis klinigi sayfasi: isletme JSON + derlenmis varliklar -> tek HTML. Veri yoksa bolum hic basilmaz.
 import { METIN } from './metin.mjs';
 
+// shortcut: Apify 'tr' dilinde çekiyor ve AT/DE/CH şehirlerini İngilizce veriyor (Vienna); kalıcı çözüm Apify'ı ülke diliyle çağırmak.
+const EXONIM = { de: { Vienna: 'Wien', Munich: 'München', Cologne: 'Köln', Nuremberg: 'Nürnberg', Zurich: 'Zürich', Geneva: 'Genf', Hanover: 'Hannover', Lucerne: 'Luzern', Brunswick: 'Braunschweig', Carinthia: 'Kärnten', Styria: 'Steiermark', Tyrol: 'Tirol', 'Lower Austria': 'Niederösterreich', 'Upper Austria': 'Oberösterreich', Bavaria: 'Bayern' } };
+const yerlilestir = (s, dil) => (s && EXONIM[dil] ? Object.entries(EXONIM[dil]).reduce((t, [en, yerel]) => t.replace(new RegExp('\\b' + en + '\\b', 'g'), yerel), s) : s);
 const TZ = { TR: 'Europe/Istanbul', AT: 'Europe/Vienna', DE: 'Europe/Berlin', CH: 'Europe/Zurich' };
 const e = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ok = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
@@ -33,6 +36,8 @@ function saatMetni(g, M) {
 
 export function sayfa(i, v, { olcum = false } = {}) {
   // Görünen ad: Google'daki ' | Veneers | ...' gibi anahtar kelime eklerini at; yorumlardaki <br> artığını temizle
+  const yl = (s) => yerlilestir(s, i.dil);
+  i = { ...i, sehir: yl(i.sehir), semt: yl(i.semt), adres: i.adres && { satir1: yl(i.adres.satir1), satir2: yl(i.adres.satir2) } };
   i = { ...i, ad: i.ad.split(/\s+\|\s+/)[0].trim() || i.ad, yorumlar: (i.yorumlar || []).map((y) => ({ ...y, metin: String(y.metin).replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim() })) };
   const M = METIN[i.dil] || METIN.en;
   const sayi = (n, k = 0) => new Intl.NumberFormat(M.locale, { minimumFractionDigits: k, maximumFractionDigits: k }).format(n);
