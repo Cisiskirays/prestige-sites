@@ -1,0 +1,198 @@
+{
+  "surum": 1,
+  "yayinda": true,
+  "slug": "zahnarzt-dr-azzawi-veneers-zahnimplantate",
+  "tur": "dis-klinigi",
+  "dil": "de",
+  "ad": "Zahnarzt Dr. Azzawi | Veneers | Zahnimplantate",
+  "kategori": "Diş Hekimi",
+  "ulke": "AT",
+  "sehir": "Vienna",
+  "semt": "Innere Stadt",
+  "adres": {
+    "satir1": "Nibelungengasse 1/2/11",
+    "satir2": "1010 Vienna"
+  },
+  "koordinat": {
+    "lat": 48.20128,
+    "lng": 16.3670957
+  },
+  "telefon": {
+    "goruntu": "+43 660 1110333",
+    "e164": "+436601110333"
+  },
+  "whatsapp": null,
+  "web": "https://www.azzawizahnaesthetik.at/",
+  "saatler": [
+    {
+      "gun": 1,
+      "araliklar": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "gun": 2,
+      "araliklar": []
+    },
+    {
+      "gun": 3,
+      "araliklar": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "gun": 4,
+      "araliklar": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "gun": 5,
+      "araliklar": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "gun": 6,
+      "araliklar": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "gun": 7,
+      "araliklar": []
+    }
+  ],
+  "puan": 4.9,
+  "yorumSayisi": 563,
+  "puanDagilimi": {
+    "1": 14,
+    "2": 4,
+    "3": 1,
+    "4": 5,
+    "5": 539
+  },
+  "yorumlar": [
+    {
+      "yazar": "Lukas B.",
+      "puan": 5,
+      "metin": "War zur Mundhygiene bei Merigona und bin echt begeistert. Sie arbeitet super gründlich, ist total freundlich und sorgt dafür, dass man sich die ganze Zeit wohlfühlt. Die Behandlung war angenehm und das Ergebnis kann sich sehen lassen – meine Zähne fühlen sich richtig sauber an. Klare Empfehlung, komme gerne wieder!",
+      "tarih": "2026-07-21"
+    },
+    {
+      "yazar": "Livia R.",
+      "puan": 5,
+      "metin": "Ich empfele die Ordination von Herr Dr. Azzawi, von ganzen Herz weiter.<br>Sehr, sehr nette und Kompetente Team und eine sehr schöne Ordination.<br>Frau Merigona ist einese seht liebe und einfühlsame Assistentin mit bestens Kenntnisse bettrefend Mundhigyene.<br>Ich freue mich auf nächste Besuch.<br>Vielen Dank!!<br>Livia Rozorea",
+      "tarih": "2026-07-13"
+    },
+    {
+      "yazar": "Fanny H.",
+      "puan": 5,
+      "metin": "Ich bin sehr zufrieden mit der Mundhygiene bei Frau Merigona. Sie arbeitet sehr professionell, gründlich und gleichzeitig sehr einfühlsam. Besonders angenehm fand ich, dass die Behandlung komplett schmerzfrei war. Außerdem ist sie unglaublich freundlich und sorgt dafür, dass man sich während des gesamten Termins wohlfühlt. Klare Empfehlung!",
+      "tarih": "2026-06-15"
+    },
+    {
+      "yazar": "Philip J.",
+      "puan": 5,
+      "metin": "Ich war heute bei Frau Kardenia zur Mundhygiene und es war perfekt. Sie arbeitet sehr sorgfältig, behutsam und achtet auf jedes Detail. Man merkt, dass ihr eine gründliche Behandlung und das Wohlbefinden der Patienten wirklich wichtig sind. Meine Zähne fühlen sich großartig an. Ich kann sie nur weiterempfehlen und komme auf jeden Fall wieder!",
+      "tarih": "2026-11-23"
+    },
+    {
+      "yazar": "Mrs. H.",
+      "puan": 5,
+      "metin": "Ich habe lange nach einem kompetenten Zahnarzt gesucht der nicht nur fachlich gut ist sondern auch ein Gespür für Ästhetik hat. Umso dankbarer bin ich für mein wunderschönes und natürliches Lächeln! ❤️<br><br>Wer sich natürliche Veneers wünscht, bei denen die eigene Ausstrahlung erhalten bleibt, ist hier genau richtig. Absolute Empfehlung! ✨✨",
+      "tarih": "2026-11-20"
+    },
+    {
+      "yazar": "Salman T.",
+      "puan": 5,
+      "metin": "Ich war mit der Mundhygiene sehr zufrieden. Kardenia hat ihre Arbeit wirklich sehr gut gemacht und war dabei immer freundlich und aufmerksam. Sie hat mich zwischendurch immer wieder gefragt, ob alles in Ordnung ist und wie es mir geht. Ich habe mich sehr wohlgefühlt und kann sie auf jeden Fall weiterempfehlen. Vielen Dank für die tolle Betreuung!",
+      "tarih": "2026-10-12"
+    }
+  ],
+  "fotograflar": [
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T46vALUQF_59IH0XxwYMU786od6_4CNd31JK4zl654wfoZyIYqH7e8tPV10_QRart_k3T4Y74dmn7xZgjIcrDXK7-_r2LWEINifo2_pCkddYYBFO7wGt7xDICh0smSBqfNth_FjqwFQu1P=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T7l-xAxEpGOVS06V0BvYkQHevlGo69LI_3WzoiYImXlFcFNhtNwHOsn52KtD6mUfB1jFHf_6F2hqnfJ-X0tCFASLTrvl3pEGnWaf9AX9B8yVeeTWn0ymizQ0Z3o002csZowTyF=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QVPd2P-dH3QrIZBk51myOMiy7CcH4a0AT1_Tz_jb9urzcQLyHENBk-imkyghAzGyGT5Uq32HJ1GRbW8YeuMpWWEoCH6fD7dS_IznG8nJQhkImOXw3tlakM18CijIGaUgdkjQMl=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QqOAtb3LGafR4ANnpvVnGB7VGza4gpkCkENer93Rwr9o0H6w6jJIvQ_YbFrI9YJF5-q5dgwj9uGbfV4IeVdWdhVe92et2N-hbUvr40V-FLJ0s4GVE7FIpm_VbGe3UaskbfFqXv=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8CFLv9A_UK4RzVxwYsIl7yd7QXyIDsuAXcTsV4vS8LGpHatMgl5MyFkk6dGrdLn7HW_mnYMz_RmqeqmPgAymICTlwwlB9Ke_wA0Yr0Y5HjLeNKeSjpbcNEdxYXzaDIXqlsEc=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QTvUkbu5SRnewmRrJ2hkM-iRFhZ2ziYvgjQfmZWLOGk5SDA0yKURrycdreSRoMREHBfaZKMRWS4vdGR6-6ZAp0LNPyh5vOiCdZac0NPBq9a9NtpviaMCbNdxQ289_hPHk5ONET=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QY-Bvi_Rn7MIYXADuwBn5jMaiHYMY66ZO8Ruq0ztMbB3KGh5BPjNPP-ipPt8-oh0QfBWNsKf7iQlwk3va_rlauksmRiwgmGF83-CO0RxgsbHYZ_LXfHFLmBTI1pvgWDZcB8gPtlJMoIMg=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R--CE5RkT4RsuPbqAKKoecdfMqyTrjnzJE284QEIFYQhsToiNvHrIOU3j4Q4ud2D1VSMB5xFRimNkjOiR6wn7MNtTgP4mByH22lvAsaL9XCpjRRiZAXObFNn-lBhZ6jxCXYiQ=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpaRAtq5NBHQ3zXz89UYuXCg2Y-UDQweBNatA_Or7AMzcdEo57UmDPdRP9g2ujYLj_mIry9hD55xVaexbQfaj4Y1InrQYwSWnaTkNVY4QQSGbhtWREVoO2I6OiBf4MvGhOt7V_=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjuIXCeIhTe8MsNW96Ie6i-2o5181n8B5PE-GDLTgCO9eadFXBhkRuvVOEwyUN4dF2fhUWR3ENZ_rTykSa2SmkCutXSbZitGjV3AnXQOZAHEZ8Vio0ftlUOXLWewPI5REyjldo=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqjAYwlzMFH4vWBseGrIA6Jt-Zk_81u2F2fu59srONX2dQfoHZ7LYRjGRr0WMKstY9q-9V673qH343vdkXPQsgDQGWNGPk7fZ_AE7uQ2-A5AsObsfkcHTyOiylSDXpo0HhFERp=s2400"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T0uruMi9XMbpvlTVTysiHUWYe55Och19WaLWuXtMsbgrzpT-h1oLbzp-Vlomm2XTLrCwJXeMKAdnlG2Q3C3BQSDnrCHVUx1awgpf6GPW81EWYeU-9iolbbDFZMVOBBiInJCZH5ig=s2400"
+    }
+  ],
+  "hizmetler": [
+    {
+      "anahtar": "estetik",
+      "kanit": "kategori"
+    },
+    {
+      "anahtar": "kanal",
+      "kanit": "kategori"
+    },
+    {
+      "anahtar": "periodonti",
+      "kanit": "kategori"
+    },
+    {
+      "anahtar": "protez",
+      "kanit": "kategori"
+    },
+    {
+      "anahtar": "profilaksi",
+      "kanit": "8 yorum"
+    },
+    {
+      "anahtar": "implant",
+      "kanit": "2 yorum"
+    }
+  ],
+  "haritaUrl": "https://www.google.com/maps/search/?api=1&query=Zahnarzt%20Dr.%20Azzawi%20%7C%20Veneers%20%7C%20Zahnimplantate&query_place_id=ChIJsc6vwwKpbUcR4ZLxLGtox0I",
+  "placeId": "ChIJsc6vwwKpbUcR4ZLxLGtox0I",
+  "kaynak": {
+    "girdi": "https://www.google.com/maps/search/?api=1&query=Azzawi+Zahn%C3%A4sthetik+Wien",
+    "cekim": "2026-12-07T23:01:52.823Z"
+  }
+}
