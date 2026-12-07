@@ -65,7 +65,7 @@ function saatCoz(openingHours) {
 function yorumSec(reviews, dil) {
   const aday = (reviews || [])
     .filter((r) => (r.stars || 0) >= 4 && r.text && String(r.originalLanguage || '').slice(0, 2) === dil)
-    .map((r) => ({ ...r, text: String(r.text).replace(/\(Translated by Google\)[\s\S]*$/i, '').replace(/\s+/g, ' ').trim() }))
+    .map((r) => ({ ...r, text: String(r.text).replace(/\(Translated by Google\)[\s\S]*$/i, '').replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim() }))
     .filter((r) => r.text.length >= 60 && r.text.length <= 700 && yazarKisalt(r.name));
   aday.sort((a, b) => (b.stars - a.stars) || (Math.min(b.likesCount || 0, 20) - Math.min(a.likesCount || 0, 20)) || (Math.abs(a.text.length - 260) - Math.abs(b.text.length - 260)));
   return aday.slice(0, 6).map((r) => ({

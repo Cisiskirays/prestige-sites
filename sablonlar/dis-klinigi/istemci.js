@@ -105,7 +105,7 @@ function hareket() {
   if (kelimeler.length) {
     mm.add('(min-width: 901px)', () => {
       gsap.timeline({ scrollTrigger: { trigger: '[data-alinti]', start: 'top top', end: '+=110%', pin: true, scrub: 0.6 } })
-        .to(kelimeler, { opacity: 1, stagger: 0.12, ease: 'none' });
+        .fromTo(kelimeler, { opacity: 0.5 }, { opacity: 1, stagger: 0.12, ease: 'none' });
     });
     mm.add('(max-width: 900px)', () => {
       gsap.to(kelimeler, { opacity: 1, stagger: 0.1, ease: 'none', scrollTrigger: { trigger: '[data-alinti] blockquote', start: 'top 85%', end: 'bottom 45%', scrub: 0.6 } });

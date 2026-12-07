@@ -1,7 +1,6 @@
 {
   "name": "galzura-prestige-sites",
   "private": true,
-  "type": "module",
   "scripts": {
     "derle": "node sablonlar/derle.mjs",
     "test": "node sablonlar/donustur.test.js"

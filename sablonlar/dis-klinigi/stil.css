@@ -78,7 +78,7 @@ a{color:inherit;text-decoration:none}
 .alinti{position:relative;background:var(--kagit)}
 .alinti__pin{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(96px,12vw,160px)}
 .alinti blockquote{margin:0;font-size:clamp(30px,4.6vw,76px);line-height:1.06;letter-spacing:-.035em;font-weight:500;max-width:22ch;text-wrap:pretty}
-.js:not(.hareketsiz) .alinti blockquote .k{opacity:.16}
+.js:not(.hareketsiz) .alinti blockquote .k{opacity:.5}
 .alinti__alt{margin-top:clamp(32px,4vw,56px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;font-size:15px;color:var(--ikincil)}
 .alinti__alt b{color:var(--murekkep);font-weight:500}
 .giris{margin-top:clamp(56px,8vw,120px);display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
@@ -141,7 +141,8 @@ a{color:inherit;text-decoration:none}
 /* ziyaret */
 .ziyaret{padding-block:clamp(96px,12vw,180px)}
 .ziyaret__izgara{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);margin-top:clamp(40px,6vw,88px)}
-.bilgi{display:grid;gap:36px;align-content:start}
+.bilgi-kol{display:grid;gap:36px;align-content:start}
+.bilgi{display:grid;gap:36px;align-content:start;margin:0}
 .bilgi dt{margin-bottom:10px}
 .bilgi dd{margin:0;font-size:clamp(20px,1.8vw,26px);line-height:1.3;letter-spacing:-.02em}
 .bilgi dd a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--ease)}

@@ -32,6 +32,8 @@ function saatMetni(g, M) {
 }
 
 export function sayfa(i, v, { olcum = false } = {}) {
+  // Görünen ad: Google'daki ' | Veneers | ...' gibi anahtar kelime eklerini at; yorumlardaki <br> artığını temizle
+  i = { ...i, ad: i.ad.split(/\s+\|\s+/)[0].trim() || i.ad, yorumlar: (i.yorumlar || []).map((y) => ({ ...y, metin: String(y.metin).replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim() })) };
   const M = METIN[i.dil] || METIN.en;
   const sayi = (n, k = 0) => new Intl.NumberFormat(M.locale, { minimumFractionDigits: k, maximumFractionDigits: k }).format(n);
   const puan = i.puan ? sayi(i.puan, 1) : null;
@@ -113,12 +115,14 @@ export function sayfa(i, v, { olcum = false } = {}) {
   <div class="kap">
     <span class="etiket"><b>04</b> ${e(M.menu.ziyaret)}</span><h2 class="h2" id="ziyaret-b" style="margin-top:.4em">${e(M.ziyaretBaslik)}</h2>
     <div class="ziyaret__izgara">
+      <div class="bilgi-kol">
       <dl class="bilgi">
         ${i.adres ? `<div><dt class="etiket">${e(M.adres)}</dt><dd>${[i.adres.satir1, i.adres.satir2].filter(Boolean).map(e).join('<br>')}</dd></div>` : ''}
         ${i.telefon ? `<div><dt class="etiket">${e(M.telefon)}</dt><dd><a href="${tel}">${e(i.telefon.goruntu)}</a></dd></div>` : ''}
         ${saatVar ? `<div><dt class="etiket">${e(M.saatler)}</dt><dd><table class="saatler"><tbody>${i.saatler.map((g) => `<tr data-gun="${bugunSira(g.gun)}"><th scope="row">${e(M.gunler[g.gun - 1])}</th><td>${e(saatMetni(g, M))}</td></tr>`).join('')}</tbody></table></dd></div>` : ''}
-        <div class="dugmeler">${dugme(i.haritaUrl, M.yol, 'dg--koyu', ok, true)}${dugme(tel, M.ara, 'dg--cizgi', telSvg)}${i.web ? dugme(i.web, M.web, 'dg--cizgi', ok, true) : ''}</div>
       </dl>
+        <div class="dugmeler">${dugme(i.haritaUrl, M.yol, 'dg--koyu', ok, true)}${dugme(tel, M.ara, 'dg--cizgi', telSvg)}${i.web ? dugme(i.web, M.web, 'dg--cizgi', ok, true) : ''}</div>
+      </div>
       <div class="harita" data-harita-src="https://maps.google.com/maps?q=${haritaQ}&amp;z=16&amp;hl=${e(i.dil)}&amp;output=embed" data-harita-baslik="${e(M.haritaAlt(i.ad))}"><span class="harita__pin" aria-hidden="true"></span><a class="harita__etiket" href="${e(i.haritaUrl)}" target="_blank" rel="noopener">${e(M.haritadaAc)} ${ok}</a></div>
     </div>
   </div>
@@ -144,6 +148,7 @@ export function sayfa(i, v, { olcum = false } = {}) {
 ${olcum ? '' : '<meta name="robots" content="noindex, nofollow">\n<meta name="googlebot" content="noindex, nofollow">'}
 <meta name="generator" content="galzura-v2">
 <meta name="theme-color" content="#0C0E0D">
+<link rel="icon" href="data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='#131614'/><text x='32' y='42' font-family='Arial,sans-serif' font-size='30' font-weight='600' text-anchor='middle' fill='#EEECE7'>${e((i.ad.match(/\p{L}|\d/u) || ['G'])[0].toUpperCase())}</text></svg>`)}">
 <meta name="galzura-v2" content="${e(i.tur)}:${e(i.placeId || '')}">
 <link rel="preload" href="/_v2/ortak/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${hero && !hero.tek ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${hero.genislikler.map((w) => `${hero.yol}-${w}.webp ${w}w`).join(', ')}" imagesizes="100vw" fetchpriority="high">` : ''}
