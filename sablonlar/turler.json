@@ -1,0 +1,15 @@
+{
+  "_aciklama": "Google kategorisi -> Galzura sablon turu. Sira onemli: ilk eslesen kazanir. Desen buyuk/kucuk harf duyarsiz, kategori adlarinin tamaminda (categoryName + categories) aranir. 'hazir': sablonu yapilmis tur; hazir olmayan tur 'desteklenmiyor' doner.",
+  "turler": [
+    { "tur": "dis-klinigi", "no": 1, "hazir": true, "desen": "di(s|ş) (klini|hekim|polikli)|a(ğ|g)(ı|i)z ve di(s|ş)|ortodont|endodont|periodont|implant|zahnarzt|zahnklinik|kieferorthop|zahnmedizin|dentist|dental|orthodont|odontolog" },
+    { "tur": "oto-galeri", "no": 2, "hazir": false, "desen": "oto galeri|otomobil bayi|araba bayi|ikinci el (ara(ç|c)|oto)|autohaus|autohändler|gebrauchtwagen|car dealer|used car" },
+    { "tur": "emlak-ofisi", "no": 3, "hazir": false, "desen": "emlak|gayrimenkul|immobilien|makler|real estate" },
+    { "tur": "muteahhit-insaat", "no": 4, "hazir": false, "desen": "müteahhit|muteahhit|inşaat|insaat|yapı (firma|şirket)|bauunternehm|baumeister|baufirma|bauträger|construction|general contractor|builder" },
+    { "tur": "estetik-guzellik", "no": 5, "hazir": false, "desen": "estetik|güzellik|guzellik|cilt bakım|lazer epilasyon|plastik cerrah|kosmetik|schönheit|ästhetik|beauty|aesthetic|medical spa|skin care|cosmetic surgeon|plastic surgeon" },
+    { "tur": "avukatlik", "no": 6, "hazir": false, "desen": "avukat|hukuk bürosu|hukuk burosu|rechtsanwalt|anwalt|kanzlei|law firm|lawyer|attorney" },
+    { "tur": "restoran", "no": 7, "hazir": false, "desen": "restoran|lokanta|steakhouse|fine dining|restaurant|bistro|brasserie" },
+    { "tur": "butik-otel", "no": 8, "hazir": false, "desen": "otel|pansiyon|hotel|boutique hotel|gasthof|inn\\b|resort" },
+    { "tur": "kuyumcu", "no": 9, "hazir": false, "desen": "kuyumcu|mücevher|mucevher|pırlanta|juwelier|schmuck|jewel" },
+    { "tur": "mimarlik", "no": 10, "hazir": false, "desen": "mimar|iç mimar|ic mimar|architekt|innenarchitekt|architect|interior design" }
+  ]
+}
