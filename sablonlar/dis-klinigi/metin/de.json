@@ -1,0 +1,695 @@
+{
+  "dil": "de",
+  "ui": {
+    "dilAdi": "Deutsch",
+    "tur": "Zahnarztpraxis",
+    "bant": "Demo – Gestaltungsvorschlag von Galzura für {ad}. Dies ist nicht die offizielle Website der Praxis.",
+    "atla": "Zum Inhalt springen",
+    "menuAnasayfa": "Startseite",
+    "menuTedaviler": "Behandlungen",
+    "menuOncesonra": "Vorher / Nachher",
+    "menuKlinik": "Praxis",
+    "menuUluslararasi": "Aus dem Ausland",
+    "menuIletisim": "Kontakt",
+    "menuAc": "Menü öffnen",
+    "menuKapat": "Menü schließen",
+    "dilSecici": "Sprachauswahl",
+    "randevu": "Termin vereinbaren",
+    "ara": "Anrufen",
+    "yol": "Anfahrt",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "web": "Website",
+    "yeniSekme": "öffnet in neuem Tab",
+    "tekerAc": "Kontaktmöglichkeiten öffnen",
+    "tekerKapat": "Kontaktmöglichkeiten schließen",
+    "tekerBaslik": "Kontakt aufnehmen",
+    "tekerIpucu": "Ziehen Sie den Finger auf eine Option und lassen Sie los",
+    "tekerAraEylem": "Jetzt anrufen",
+    "tekerWaEylem": "Nachricht schreiben",
+    "tekerIgEylem": "Profil ansehen",
+    "tekerYolEylem": "Auf der Karte öffnen",
+    "tekerRandevuEylem": "Zur Terminseite",
+    "googleYorum": "{n} Google-Bewertungen",
+    "puanEtiket": "Google-Bewertung",
+    "yildiz": "{n} von 5 Sternen",
+    "acik": "Jetzt geöffnet",
+    "kapali": "Jetzt geschlossen",
+    "kadar": "Schließt um {s}",
+    "kapaliGun": "Geschlossen",
+    "tumGun": "24 Stunden geöffnet",
+    "gunler": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
+    "adres": "Adresse",
+    "telefon": "Telefon",
+    "saatler": "Öffnungszeiten",
+    "haritadaAc": "In Google Maps öffnen",
+    "haritaAlt": "Karte mit dem Standort von {ad}",
+    "fotoAlt": "{ad} – Ansicht aus der Praxis",
+    "heroUst": "Zahnarztpraxis · {sehir}",
+    "heroAlt": "Zahnmedizin mit Plan und Ruhe: Jeder Schritt, von der Untersuchung bis zur Nachsorge, wird vorab mit Ihnen besprochen.",
+    "giris": "Auf Google haben {n} Patientinnen und Patienten {ad} bewertet, im Durchschnitt mit {puan} von 5 Sternen. Hier finden Sie Behandlungen, Abläufe und den für Sie passenden Weg zur Kontaktaufnahme.",
+    "girisVerisiz": "Hier finden Sie die Behandlungen von {ad}, die Abläufe und alle Wege zur Kontaktaufnahme.",
+    "tedavilerBaslik": "Behandlungen im Überblick",
+    "tedavilerGiris": "Auf jeder Behandlungsseite finden Sie den Ablauf, die übliche Dauer, Hinweise für die Zeit danach und Antworten auf häufige Fragen.",
+    "tumTedaviler": "Alle Behandlungen",
+    "detay": "Details",
+    "grupEstetik": "Ästhetik",
+    "grupRestoratif": "Zahnerhaltung und Zahnersatz",
+    "grupOrtodonti": "Kieferorthopädie",
+    "grupCocuk": "Kinder",
+    "tedavilerSayfaBaslik": "Zahnärztliche Behandlungen",
+    "tedavilerSayfaGiris": "Hier lesen Sie, wie die einzelnen Behandlungen üblicherweise ablaufen. Welche davon für Sie infrage kommt und in welcher Reihenfolge, zeigt erst die Untersuchung. Ihr Behandlungsplan wird individuell erstellt und mit Ihnen besprochen.",
+    "oncesonraBaslik": "Vorher und nachher",
+    "oncesonraGiris": "Die Bilder zeigen, wie sich Zähne durch eine Behandlung typischerweise verändern. Jeder Mund ist anders – welches Ergebnis bei Ihnen realistisch ist, besprechen Sie bei der Untersuchung.",
+    "oncesonraSayfaBaslik": "Vorher und nachher: Behandlungsbeispiele",
+    "temsili": "Beispielbild",
+    "temsiliUzun": "Beispielbild, kein tatsächliches Behandlungsergebnis. Fälle aus der Praxis können bei der Untersuchung gezeigt werden.",
+    "oncesi": "Vorher",
+    "sonrasi": "Nachher",
+    "karsilastir": "Regler verschieben, um Vorher und Nachher zu vergleichen",
+    "tumu": "Alle",
+    "hazirlaniyor": "Bild in Vorbereitung",
+    "klinikBaslik": "Einblick in die Praxis",
+    "klinikGiris": "Ein erster Eindruck von Räumen, Ausstattung und Team, bevor Sie zum Termin kommen.",
+    "klinikSayfaBaslik": "Praxis und Team",
+    "klinikSayfaGiris": "Auf dieser Seite sehen Sie die Räume der Praxis und erfahren, wie ein erster Termin abläuft. So wissen Sie schon vorher, was Sie erwartet.",
+    "fotoDis": "Außenansicht und Eingang",
+    "fotoResepsiyon": "Empfang und Wartebereich",
+    "fotoMuayene": "Behandlungszimmer",
+    "fotoEkipman": "Ausstattung",
+    "fotoEkip": "Team",
+    "fotoDiger": "Aus der Praxis",
+    "buyut": "Vergrößern",
+    "kapat": "Schließen",
+    "onceki": "Zurück",
+    "sonraki": "Weiter",
+    "yorumlarBaslik": "Was Patientinnen und Patienten sagen",
+    "tumYorumlar": "Alle Bewertungen auf Google lesen",
+    "yorumKaynak": "Die Bewertungen stammen von Google; Namen sind abgekürzt.",
+    "uluslararasiKisa": "Wenn Sie aus dem Ausland anreisen",
+    "uluslararasiKisaGiris": "Manche Behandlungen sind in einer Reise möglich, andere brauchen zwei Aufenthalte oder Kontrollen aus der Ferne. Hier lesen Sie, womit Sie rechnen können und was Sie vorab klären sollten.",
+    "ziyaretBaslik": "Ihr Besuch",
+    "iletisimSayfaBaslik": "Kontakt und Termin",
+    "iletisimGiris": "Wählen Sie den Weg, der für Sie am einfachsten ist: Anruf, Nachricht oder ein Besuch vor Ort. Adresse, Öffnungszeiten und Anfahrt finden Sie unten.",
+    "randevuNasil": "So vereinbaren Sie einen Termin",
+    "randevuAdim1": "Rufen Sie an oder schreiben Sie per WhatsApp; nennen Sie Ihr Anliegen und die Tage, die Ihnen passen.",
+    "randevuAdim2": "Die Praxis schlägt Ihnen einen Untersuchungstermin vor; bringen Sie vorhandene Röntgenbilder mit.",
+    "randevuAdim3": "Bei der Untersuchung klären Sie gemeinsam Behandlungsplan, Dauer und Kosten.",
+    "formBaslik": "Terminanfrage per WhatsApp",
+    "formAciklama": "Ihre Angaben werden auf dieser Website nicht gespeichert; die Nachricht wird erst mit Ihrer Bestätigung in WhatsApp gesendet.",
+    "formAd": "Ihr Name",
+    "formTedavi": "Gewünschte Behandlung",
+    "formTedaviSec": "Bitte wählen (optional)",
+    "formZaman": "Passende Tage und Uhrzeiten",
+    "formNot": "Ihre Anmerkung",
+    "formGonder": "Nachricht in WhatsApp vorbereiten",
+    "formMesaj": "Guten Tag, ich möchte gerne einen Termin vereinbaren.",
+    "sssBaslik": "Häufige Fragen",
+    "nedirBaslik": "{tedavi} kurz erklärt",
+    "kimlerBaslik": "Für wen ist die Behandlung geeignet?",
+    "kimlerUygun": "In der Regel geeignet",
+    "kimlerDikkat": "Bitte vorher ansprechen",
+    "surecBaslik": "Ablauf Schritt für Schritt",
+    "sureBaslik": "Dauer und Sitzungen",
+    "seansEtiket": "Sitzungen",
+    "toplamEtiket": "Gesamtdauer",
+    "anesteziEtiket": "Betäubung",
+    "isBasiEtiket": "Zurück im Alltag",
+    "seyahatEtiket": "Bei Anreise aus dem Ausland",
+    "sonrasiBaslik": "Nach der Behandlung",
+    "ilgiliBaslik": "Verwandte Behandlungen",
+    "fiyatNotu": "Die Kosten klären sich bei der Untersuchung zusammen mit dem Behandlungsplan.",
+    "planNotu": "Die Zeitangaben sind allgemeine Richtwerte; Ihr persönlicher Plan entsteht bei der Untersuchung.",
+    "ctaBaslik": "Finden wir einen Termin für die Untersuchung",
+    "ctaGiris": "Bei der Untersuchung besprechen Sie in Ruhe, was für Ihre Zähne sinnvoll ist, wie lange es dauert und womit Sie rechnen können.",
+    "anaSayfayaDon": "Zurück zur Startseite",
+    "altNot": "Diese Seite ist ein Gestaltungsvorschlag und erhebt keinerlei Daten.",
+    "tasarim": "Gestaltungsvorschlag",
+    "aciklama": "{ad}{sehir}: Behandlungen, Abläufe, Vorher-nachher-Beispiele, Patientenbewertungen, Öffnungszeiten und Anfahrt.",
+    "kaldirildi": "Diese Seite ist nicht mehr online.",
+    "kirintiAnasayfa": "Startseite",
+    "yukari": "Nach oben"
+  },
+  "tedaviler": {
+    "implant": {
+      "ad": "Zahnimplantate",
+      "baslik": "Zahnimplantate: eine künstliche Wurzel für fehlende Zähne",
+      "ozet": "Ein Implantat ersetzt die Zahnwurzel und trägt eine Krone, eine Brücke oder eine Prothese.",
+      "giris": "Ein Zahnimplantat ist eine künstliche Wurzel, meist aus Titan oder Keramik, die im Kieferknochen einheilt und Zahnersatz trägt. Die Behandlung verläuft in mehreren Schritten und dauert in der Regel einige Monate.",
+      "nedir": [
+        "Ein Implantat ist eine kleine Schraube aus Titan oder Zirkonoxid-Keramik, die an der Stelle eines fehlenden Zahns in den Kieferknochen gesetzt wird. In den folgenden Wochen und Monaten verwächst der Knochen mit der Oberfläche des Implantats. Erst danach wird der sichtbare Teil befestigt: eine Krone, eine Brücke oder die Verankerung für eine Prothese.",
+        "Anders als bei einer klassischen Brücke müssen die Nachbarzähne dafür nicht beschliffen werden. Ob ein Implantat möglich ist, hängt vor allem von Knochenangebot, Zahnfleisch und allgemeiner Gesundheit ab. Das klärt die Untersuchung mit einem dreidimensionalen Röntgenbild (DVT). Reicht der Knochen nicht aus, kann vorher ein Knochenaufbau nötig sein."
+      ],
+      "uygun": [
+        "Erwachsene mit einem oder mehreren fehlenden Zähnen",
+        "Wenn gesunde Nachbarzähne nicht für eine Brücke beschliffen werden sollen",
+        "Wenn eine herausnehmbare Prothese mehr Halt bekommen soll",
+        "Bei ausreichendem Knochen oder wenn ein Knochenaufbau möglich ist",
+        "Bei gesundem Zahnfleisch und guter Mundhygiene"
+      ],
+      "dikkat": [
+        "Nicht gut eingestellter Diabetes oder starkes Rauchen",
+        "Strahlentherapie im Kopf- oder Halsbereich in der Vorgeschichte",
+        "Einnahme von Knochenmedikamenten wie Bisphosphonaten",
+        "Schwangerschaft: Implantationen werden in der Regel auf die Zeit danach verschoben"
+      ],
+      "adimlar": [
+        {"baslik": "Untersuchung und 3D-Planung", "metin": "Befund, Gespräch und ein dreidimensionales Röntgenbild (DVT). Damit werden Knochen, Nervenverlauf und die Position des Implantats genau geplant.", "zaman": "1. Tag"},
+        {"baslik": "Vorbehandlung, falls nötig", "metin": "Ein nicht erhaltbarer Zahn wird entfernt; fehlt Knochen, kann ein Knochenaufbau erfolgen. Das verlängert die Gesamtdauer.", "zaman": "Nach Bedarf"},
+        {"baslik": "Setzen des Implantats", "metin": "Unter örtlicher Betäubung wird das Implantat in den Knochen eingebracht; das dauert pro Implantat meist 30–60 Minuten.", "zaman": "Meist in Woche 1"},
+        {"baslik": "Einheilung", "metin": "Über 2–6 Monate verwächst das Implantat mit dem Knochen. In dieser Zeit tragen Sie bei Bedarf einen provisorischen Zahnersatz.", "zaman": "2–6 Monate"},
+        {"baslik": "Abdruck oder Scan", "metin": "Nach der Einheilung wird ein Abdruck genommen oder der Mund digital gescannt; danach wird die Krone gefertigt.", "zaman": "Nach der Einheilung"},
+        {"baslik": "Krone einsetzen und Kontrolle", "metin": "Die Krone wird auf dem Implantat befestigt, Biss und Sitz werden geprüft. Danach folgen regelmäßige Kontrollen.", "zaman": "Nach 3–6 Monaten"}
+      ],
+      "seans": "3–5 Sitzungen",
+      "toplam": "3–6 Monate; mit Knochenaufbau 6–9",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Meist am nächsten Tag",
+      "seyahat": "In den meisten Fällen sind zwei Reisen nötig: zunächst 3–5 Tage, nach 3–6 Monaten nochmals 5–7 Tage. Manchmal ist eine Sofortversorgung möglich; ob das für Sie infrage kommt, zeigt die Untersuchung.",
+      "sonrasi": [
+        "Am ersten Tag die Wange von außen kühlen und auf Rauchen und Alkohol verzichten",
+        "In den ersten Tagen weiche, nicht zu heiße Speisen essen und die Wunde nicht berühren",
+        "Zähne normal putzen, den Wundbereich aber schonen, bis die Praxis ihn freigibt",
+        "Leichte Schwellung oder ein Druckgefühl in den ersten Tagen sind üblich",
+        "Die Implantatkrone wie eigene Zähne pflegen, auch mit Zahnseide oder Zwischenraumbürsten",
+        "Kontrollen und professionelle Zahnreinigung regelmäßig wahrnehmen"
+      ],
+      "sss": [
+        {"s": "Tut das Setzen eines Implantats weh?", "c": "Der Eingriff erfolgt unter örtlicher Betäubung; spürbar sind währenddessen meist nur Druck und Vibration. In den Tagen danach können Schwellung und Wundschmerz auftreten, die sich in der Regel mit gängigen Schmerzmitteln gut lindern lassen. Ob eine Sedierung möglich ist, fragen Sie bitte die Praxis."},
+        {"s": "Wie lange hält ein Implantat?", "c": "Bei guter Mundhygiene, regelmäßigen Kontrollen und professioneller Reinigung kann ein Implantat viele Jahre halten. Eine feste Zusage zur Haltbarkeit ist nicht möglich: Rauchen, Entzündungen rund um das Implantat (Periimplantitis) und Allgemeinerkrankungen können sie verkürzen."},
+        {"s": "Bekomme ich am selben Tag feste Zähne?", "c": "In manchen Fällen kann das Implantat sofort mit einem provisorischen Zahn versorgt werden (Sofortversorgung). Voraussetzung sind unter anderem ausreichend fester Knochen und eine stabile Verankerung. Ob das bei Ihnen möglich ist, entscheidet sich bei der Untersuchung und während des Eingriffs."},
+        {"s": "Gibt es eine Altersgrenze?", "c": "Eine obere Altersgrenze gibt es nicht; entscheidend sind Knochen, Zahnfleisch und allgemeine Gesundheit. Bei Jugendlichen wird gewartet, bis das Kieferwachstum abgeschlossen ist, was meist erst im jungen Erwachsenenalter der Fall ist."},
+        {"s": "Kann ich trotz Rauchen ein Implantat bekommen?", "c": "Grundsätzlich ja, das Risiko für Einheilungsstörungen und spätere Entzündungen ist aber deutlich höher. Empfohlen wird, vor und nach dem Eingriff möglichst nicht zu rauchen. Sprechen Sie Ihren Rauchkonsum bei der Untersuchung offen an, damit er in die Planung einfließen kann."}
+      ],
+      "gorselAlt": "Zahnimplantat vorher und nachher, Beispielbild"
+    },
+    "zirkonyum": {
+      "ad": "Zirkonkronen",
+      "baslik": "Zirkonkronen und Brücken: Zahnersatz in Zahnfarbe",
+      "ozet": "Kronen und Brücken aus Zirkon oder Keramik schützen geschwächte Zähne und ersetzen fehlende in natürlicher Farbe.",
+      "giris": "Eine Krone umschließt einen geschwächten oder stark verfärbten Zahn vollständig, eine Brücke ersetzt einen fehlenden Zahn. Zirkon ist metallfrei, sehr stabil und lässt sich farblich gut an die eigenen Zähne anpassen.",
+      "nedir": [
+        "Zirkonoxid ist eine hochfeste, zahnfarbene Keramik. Kronen und Brücken daraus kommen ohne Metallgerüst aus; dadurch entsteht kein dunkler Rand am Zahnfleisch, wie er bei älteren Metallkeramikkronen sichtbar werden kann. Im Frontzahnbereich wird Zirkon oft mit Verblendkeramik kombiniert, oder es werden besonders lichtdurchlässige Vollkeramiken gewählt.",
+        "Damit die Krone Platz hat, wird der Zahn rundum beschliffen. Anschließend wird ein Abdruck oder ein digitaler Scan angefertigt, und bis zur Fertigstellung schützt ein Provisorium den Zahn. Ob eine Krone, eine Brücke oder eine schonendere Lösung wie eine Füllung oder ein Veneer sinnvoll ist, hängt vom Zustand des Zahns ab."
+      ],
+      "uygun": [
+        "Zähne mit großen Füllungen, Rissen oder nach einer Wurzelbehandlung",
+        "Stark verfärbte Zähne, die sich nicht ausreichend aufhellen lassen",
+        "Ersatz eines fehlenden Zahns durch eine Brücke oder eine Krone auf einem Implantat",
+        "Wenn Sie metallfreien Zahnersatz wünschen",
+        "Austausch alter Kronen mit dunklem Rand oder schlechtem Sitz"
+      ],
+      "dikkat": [
+        "Nächtliches Zähnepressen oder Knirschen: oft ist zusätzlich eine Aufbissschiene sinnvoll",
+        "Unbehandelte Zahnfleischentzündung oder Parodontitis: sie wird zuerst behandelt",
+        "Sehr wenig verbliebene Zahnsubstanz: eventuell ist vorher ein Aufbau oder eine andere Lösung nötig"
+      ],
+      "adimlar": [
+        {"baslik": "Untersuchung und Planung", "metin": "Befund, Röntgenbild sowie Analyse von Zahnfarbe und Zahnform. Gemeinsam wird festgelegt, welche Zähne versorgt werden.", "zaman": "1. Tag"},
+        {"baslik": "Präparation und Provisorium", "metin": "Unter örtlicher Betäubung wird der Zahn beschliffen, dann folgt ein Abdruck oder Scan. Bis zur fertigen Krone schützt ein Provisorium den Zahn.", "zaman": "1.–2. Tag"},
+        {"baslik": "Anprobe", "metin": "Passform, Farbe und Biss werden im Mund geprüft. Wenn nötig, werden noch Anpassungen vorgenommen.", "zaman": "3.–5. Tag"},
+        {"baslik": "Einsetzen", "metin": "Die Krone oder Brücke wird fest eingesetzt; der Biss wird kontrolliert und fein eingestellt.", "zaman": "5.–7. Tag"},
+        {"baslik": "Kontrolle", "metin": "Bei einem Kontrolltermin werden Sitz, Zahnfleisch und Biss überprüft. Danach genügen die üblichen Routinekontrollen.", "zaman": "Nach dem Einsetzen"}
+      ],
+      "seans": "2–3, manchmal 4 Sitzungen",
+      "toplam": "Meist 5–7 Tage",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "In der Regel genügt eine Reise mit einem Aufenthalt von etwa 5–7 Tagen. Wie viele Zähne versorgt werden und ob Vorbehandlungen nötig sind, beeinflusst die Dauer; den genauen Plan erhalten Sie bei der Untersuchung.",
+      "sonrasi": [
+        "Bis die Betäubung nachlässt, nichts essen und keine heißen Getränke trinken",
+        "Leichte Empfindlichkeit auf Kälte oder Wärme in den ersten Tagen ist möglich",
+        "Zweimal täglich putzen und die Zwischenräume mit Zahnseide oder Bürstchen reinigen",
+        "Nicht auf sehr harte Dinge wie Nussschalen oder Eiswürfel beißen",
+        "Bei Zähnepressen die Aufbissschiene nachts tragen",
+        "Kontrollen und professionelle Zahnreinigung regelmäßig wahrnehmen"
+      ],
+      "sss": [
+        {"s": "Zirkon oder Metallkeramik: Was ist der Unterschied?", "c": "Metallkeramikkronen haben ein Metallgerüst mit Keramikverblendung; am Zahnfleischrand kann mit der Zeit ein dunkler Saum sichtbar werden. Zirkonkronen sind metallfrei und wirken dadurch oft natürlicher. Beide Materialien sind bewährt; welches passt, hängt von der Position des Zahns, den Platzverhältnissen und dem Biss ab."},
+        {"s": "Müssen meine Zähne dafür beschliffen werden?", "c": "Ja. Damit die Krone Platz hat und fest sitzt, wird der Zahn rundum etwas reduziert. Das geschieht unter örtlicher Betäubung und lässt sich nicht rückgängig machen. Wie viel Substanz abgetragen wird, hängt vom Material und vom Zustand des Zahns ab."},
+        {"s": "Verfärbt sich eine Zirkonkrone mit der Zeit?", "c": "Zirkon und Keramik sind sehr farbstabil und nehmen kaum Farbstoffe auf. Die eigenen Zähne können sich dagegen mit den Jahren verändern. Wenn Sie eine Aufhellung planen, sollte sie vor der Kronenbehandlung erfolgen, damit die Farbe der Krone darauf abgestimmt werden kann."},
+        {"s": "Sind die Zähne danach empfindlich?", "c": "In den ersten Tagen kann ein beschliffener Zahn auf Kälte oder Wärme empfindlich reagieren. Das klingt meist von selbst ab. Hält die Empfindlichkeit länger an oder treten Schmerzen beim Kauen auf, melden Sie sich bitte in der Praxis."},
+        {"s": "Wie lange halten Zirkonkronen?", "c": "Bei guter Pflege und regelmäßigen Kontrollen halten Zirkonkronen häufig 10–15 Jahre und länger. Eine feste Zusage ist nicht möglich, denn die Haltbarkeit hängt auch von Mundhygiene, Zahnfleisch und Belastungen wie nächtlichem Pressen ab."}
+      ],
+      "gorselAlt": "Zirkonkronen vorher und nachher, Beispielbild"
+    },
+    "lamina": {
+      "ad": "Veneers",
+      "baslik": "Veneers: dünne Schalen für die sichtbaren Zähne",
+      "ozet": "Dünne Schalen aus Keramik oder Komposit verändern Farbe, Form und kleine Unregelmäßigkeiten der Frontzähne.",
+      "giris": "Veneers sind dünne Verblendschalen, die auf die Vorderseite der Zähne geklebt werden. Sie können Form, Farbe und Proportionen verändern, erfordern aber meist einen geringen, nicht umkehrbaren Abtrag des Zahnschmelzes.",
+      "nedir": [
+        "Keramikveneers werden im Labor aus Glaskeramik gefertigt, etwa aus Lithiumdisilikat (z. B. e.max), und mit einem speziellen Kleber fest mit dem Zahn verbunden. Kompositveneers werden direkt im Mund aus zahnfarbenem Kunststoff modelliert; sie sind schneller umsetzbar, aber weniger farbstabil und nutzen sich eher ab.",
+        "Damit das Veneer nicht zu dick wirkt, wird die Zahnoberfläche meist um 0,3–0,7 mm reduziert. Dieser Schritt lässt sich nicht rückgängig machen: Ein so vorbereiteter Zahn braucht auch künftig eine Versorgung. Deshalb steht vor der Behandlung eine sorgfältige Planung, oft mit einer Vorschau direkt im Mund."
+      ],
+      "uygun": [
+        "Verfärbungen, die sich mit Bleaching nicht ausreichend aufhellen lassen",
+        "Kleine Lücken zwischen den Frontzähnen",
+        "Abgebrochene Kanten oder abgenutzte Zähne",
+        "Leichte Fehlstellungen oder unregelmäßige Zahnformen",
+        "Gesunde Zähne und gesundes Zahnfleisch als Ausgangslage"
+      ],
+      "dikkat": [
+        "Ausgeprägter Engstand: oft ist zuerst eine kieferorthopädische Behandlung sinnvoll",
+        "Zähnepressen oder Knirschen, da es Veneers stark belastet",
+        "Zahnfleischerkrankungen, die vorher behandelt werden müssen",
+        "Sehr kleine oder sehr kurze Zähne"
+      ],
+      "adimlar": [
+        {"baslik": "Beratung und Analyse", "metin": "Untersuchung, Fotos und Besprechung Ihrer Wünsche. Gemeinsam werden Form, Länge und Farbe festgelegt.", "zaman": "1. Tag"},
+        {"baslik": "Vorschau im Mund", "metin": "Oft wird das geplante Ergebnis mit einem Kunststoffmodell (Mock-up) im Mund simuliert, damit Sie es vorab sehen.", "zaman": "1.–2. Tag"},
+        {"baslik": "Vorbereitung der Zähne", "metin": "Unter örtlicher Betäubung wird der Zahnschmelz meist um 0,3–0,7 mm reduziert; danach folgen Abdruck oder Scan und provisorische Schalen.", "zaman": "2. Tag"},
+        {"baslik": "Einsetzen", "metin": "Die fertigen Veneers werden anprobiert, in Farbe und Sitz geprüft und anschließend auf die Zähne geklebt.", "zaman": "5.–7. Tag"},
+        {"baslik": "Kontrolle", "metin": "Biss und Zahnfleischrand werden kontrolliert, überschüssiges Material wird entfernt und die Oberfläche poliert.", "zaman": "Nach dem Einsetzen"}
+      ],
+      "seans": "2–3 Sitzungen",
+      "toplam": "Meist 5–7 Tage",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "Meist genügt eine Reise mit einem Aufenthalt von etwa 5–7 Tagen. Planen Sie etwas Puffer für mögliche Anpassungen ein; den verbindlichen Ablauf legt die Untersuchung fest.",
+      "sonrasi": [
+        "Nicht auf sehr harte Dinge wie Nüsse, Eiswürfel oder Stifte beißen",
+        "Mit nicht zu harter Bürste und wenig abrasiver Zahnpasta putzen",
+        "Die Zahnzwischenräume täglich mit Zahnseide reinigen",
+        "Bei Zähnepressen nachts eine Schiene tragen",
+        "Leichte Empfindlichkeit in den ersten Tagen ist möglich",
+        "Regelmäßig zur Kontrolle und professionellen Zahnreinigung gehen"
+      ],
+      "sss": [
+        {"s": "Was ist der Unterschied zwischen Veneer und Zirkonkrone?", "c": "Ein Veneer bedeckt nur die sichtbare Vorderseite des Zahns und erfordert deutlich weniger Abtrag. Eine Krone umschließt den ganzen Zahn und wird gewählt, wenn er stark geschwächt ist oder große Füllungen hat. Welche Lösung passt, hängt vom Zustand jedes einzelnen Zahns ab."},
+        {"s": "Werden die Zähne für Veneers abgeschliffen?", "c": "Bei Keramikveneers wird der Zahnschmelz meist um 0,3–0,7 mm reduziert. Das ist wenig, aber nicht umkehrbar. In bestimmten Fällen, vor allem bei Kompositveneers, ist ein sehr geringer oder gar kein Abtrag möglich; ob das bei Ihnen infrage kommt, zeigt die Untersuchung."},
+        {"s": "Keramik oder Komposit: Was passt zu mir?", "c": "Keramikveneers sind farbstabil, sehr glatt und halten in der Regel länger, brauchen aber Zeit im Labor. Kompositveneers entstehen meist in einer Sitzung direkt im Mund und lassen sich leichter ausbessern, können sich aber eher verfärben und abnutzen. Welche Variante sinnvoll ist, hängt von Ihren Zähnen und Erwartungen ab."},
+        {"s": "Wie lange halten Veneers?", "c": "Bei guter Pflege halten Keramikveneers häufig viele Jahre; Kompositveneers müssen in der Regel früher ausgebessert oder erneuert werden. Wie lange sie im Einzelfall halten, hängt von Mundhygiene, Ernährung und davon ab, ob Sie mit den Zähnen pressen oder knirschen."},
+        {"s": "Kann ich Veneers später aufhellen lassen?", "c": "Nein. Keramik und Komposit verändern ihre Farbe durch Bleaching nicht. Wenn Sie hellere Zähne wünschen, sollte die Aufhellung der übrigen Zähne vor der Behandlung erfolgen, damit die Farbe der Veneers darauf abgestimmt werden kann."}
+      ],
+      "gorselAlt": "Veneers vorher und nachher, Beispielbild"
+    },
+    "beyazlatma": {
+      "ad": "Zahnaufhellung",
+      "baslik": "Bleaching: Zahnaufhellung unter zahnärztlicher Kontrolle",
+      "ozet": "Ein Gel auf Peroxidbasis hellt die natürliche Zahnfarbe auf, in der Praxis in einer Sitzung oder zu Hause mit Schienen.",
+      "giris": "Beim Bleaching wird die Farbe der natürlichen Zähne mit einem Gel auf Peroxidbasis aufgehellt. Das ist in der Praxis in einer Sitzung möglich oder zu Hause mit individuell angefertigten Schienen unter zahnärztlicher Aufsicht.",
+      "nedir": [
+        "Der Wirkstoff, meist Wasserstoff- oder Carbamidperoxid, dringt in den Zahnschmelz ein und spaltet eingelagerte Farbstoffe auf. In der Praxis wird das Gel in einer Sitzung von etwa 60–90 Minuten aufgetragen, teils mit Licht unterstützt. Bei der Aufhellung zu Hause tragen Sie über 1–2 Wochen individuell angefertigte Schienen mit einem schwächeren Gel.",
+        "Aufgehellt werden nur natürliche Zähne: Füllungen, Kronen und Veneers behalten ihre Farbe und müssen gegebenenfalls später angepasst werden. Wie hell die Zähne werden und wie lange das Ergebnis anhält, ist individuell verschieden; je nach Gewohnheiten wie Kaffee, Tee oder Rauchen sind es meist 1–3 Jahre."
+      ],
+      "uygun": [
+        "Erwachsene mit gesunden Zähnen und gesundem Zahnfleisch",
+        "Gelbliche oder mit dem Alter nachgedunkelte Zähne",
+        "Verfärbungen durch Kaffee, Tee, Rotwein oder Rauchen",
+        "Vor einer geplanten Krone oder einem Veneer, um die Zielfarbe festzulegen"
+      ],
+      "dikkat": [
+        "Unter 18 Jahren sowie in Schwangerschaft und Stillzeit wird ein Bleaching verschoben",
+        "Karies, undichte Füllungen oder freiliegende Zahnhälse sollten vorher behandelt werden",
+        "Sichtbare Füllungen, Kronen oder Veneers hellen nicht mit auf",
+        "Bereits empfindliche Zähne"
+      ],
+      "adimlar": [
+        {"baslik": "Untersuchung und Farbbestimmung", "metin": "Zähne und Zahnfleisch werden untersucht, die Ausgangsfarbe wird festgehalten. Karies oder Entzündungen werden vorher behandelt.", "zaman": "1. Tag"},
+        {"baslik": "Reinigung und Zahnfleischschutz", "metin": "Beläge werden entfernt und das Zahnfleisch wird abgedeckt. Für die Aufhellung zu Hause werden stattdessen Abdrücke oder ein Scan für Ihre Schienen angefertigt.", "zaman": "1. oder 2. Tag"},
+        {"baslik": "Aufhellung", "metin": "In der Praxis wirkt das Gel in mehreren Durchgängen ein, teils mit Licht. Zu Hause tragen Sie die Schienen nach Anleitung über 1–2 Wochen.", "zaman": "60–90 Min. / 1–2 Wochen"},
+        {"baslik": "Ergebnis und Hinweise", "metin": "Die neue Farbe wird mit der Ausgangsfarbe verglichen. Sie erhalten Hinweise, worauf Sie in den nächsten 48 Stunden achten sollten.", "zaman": "Direkt danach"}
+      ],
+      "seans": "1 Sitzung in der Praxis",
+      "toplam": "60–90 Min. oder 1–2 Wochen",
+      "anestezi": "Nicht erforderlich",
+      "isBasi": "Sofort",
+      "seyahat": "Für ein Bleaching in der Praxis reichen meist 1–2 Tage. Die Aufhellung zu Hause mit Schienen lässt sich bei kurzen Aufenthalten nur begrenzt begleiten; fragen Sie die Praxis, welche Variante zu Ihrer Reise passt.",
+      "sonrasi": [
+        "48 Stunden auf stark färbende Speisen und Getränke wie Kaffee, Tee, Rotwein oder Curry verzichten",
+        "In dieser Zeit auch nicht rauchen",
+        "Vorübergehende Empfindlichkeit auf Kälte ist möglich; eine Zahnpasta für empfindliche Zähne kann sie lindern",
+        "Gründliche Mundhygiene hilft, das Ergebnis länger zu erhalten",
+        "Regelmäßige professionelle Zahnreinigung entfernt neue Auflagerungen"
+      ],
+      "sss": [
+        {"s": "Schadet Bleaching den Zähnen?", "c": "Bei fachgerechter Anwendung und gesunden Zähnen gilt ein zahnärztlich begleitetes Bleaching als gut verträglich. Häufige Nebenwirkungen sind eine vorübergehende Empfindlichkeit der Zähne und eine leichte Reizung des Zahnfleischs. Deshalb werden Zähne und Zahnfleisch vorher untersucht und Karies oder undichte Füllungen zuerst behandelt."},
+        {"s": "Wie lange hält das Ergebnis?", "c": "Meist 1–3 Jahre. Kaffee, Tee, Rotwein und Rauchen lassen die Zähne schneller wieder nachdunkeln; gute Mundhygiene und regelmäßige Reinigung tragen dazu bei, dass das Ergebnis länger anhält. Eine Auffrischung ist nach Rücksprache möglich."},
+        {"s": "Werden Füllungen und Kronen auch heller?", "c": "Nein. Füllungen, Kronen und Veneers behalten ihre Farbe. Liegen sie im sichtbaren Bereich, kann es nach dem Bleaching nötig sein, sie farblich anzupassen. Das sollten Sie vorher besprechen."},
+        {"s": "In der Praxis oder zu Hause: Was ist der Unterschied?", "c": "In der Praxis wird ein höher konzentriertes Gel in einer Sitzung von etwa 60–90 Minuten angewendet. Zu Hause tragen Sie über 1–2 Wochen individuell angefertigte Schienen mit einem schwächeren Gel. Beide Wege erfolgen unter zahnärztlicher Kontrolle; manchmal werden sie kombiniert."},
+        {"s": "Sind die Zähne nach dem Bleaching empfindlich?", "c": "Das kommt häufig vor, vor allem bei Kälte, und klingt in der Regel innerhalb weniger Tage ab. Eine fluoridhaltige Zahnpasta für empfindliche Zähne kann die Beschwerden lindern. Hält die Empfindlichkeit länger an, wenden Sie sich an die Praxis."}
+      ],
+      "gorselAlt": "Zahnaufhellung vorher und nachher, Beispielbild"
+    },
+    "ortodonti": {
+      "ad": "Kieferorthopädie",
+      "baslik": "Kieferorthopädie: Zahnspange und Aligner",
+      "ozet": "Feste Zahnspangen oder durchsichtige Schienen (Aligner) bewegen Zähne schrittweise in eine bessere Position, auch bei Erwachsenen.",
+      "giris": "Mit einer festen Zahnspange oder mit Alignern werden schiefe Zähne, Lücken und Bissfehler schrittweise korrigiert. Die Behandlung dauert meist ein bis zwei Jahre und ist auch für Erwachsene möglich.",
+      "nedir": [
+        "Bei der festsitzenden Zahnspange werden kleine Brackets aus Metall oder zahnfarbener Keramik auf die Zähne geklebt und mit einem Drahtbogen verbunden. Aligner sind durchsichtige, herausnehmbare Kunststoffschienen, die nacheinander getragen werden; jede Schiene bewegt die Zähne ein kleines Stück weiter. Damit sie wirken, müssen sie täglich 20–22 Stunden getragen werden.",
+        "Welche Methode passt, hängt von der Art der Fehlstellung, vom Biss und von Ihrem Alltag ab. Nach dem Abschluss hält ein Retainer, also ein dünner Draht hinter den Zähnen oder eine Schiene, die Zähne langfristig in ihrer neuen Position, da sie sonst wieder wandern können."
+      ],
+      "uygun": [
+        "Schiefe, gedrehte oder eng stehende Zähne",
+        "Lücken zwischen den Zähnen",
+        "Bissfehler wie Überbiss, Kreuzbiss oder offener Biss",
+        "Erwachsene, die ihre Zahnstellung korrigieren möchten",
+        "Vorbereitung auf Veneers, Kronen oder Implantate"
+      ],
+      "dikkat": [
+        "Karies und Zahnfleischentzündungen werden vor dem Start behandelt",
+        "Parodontitis: Zähne werden erst bewegt, wenn das Zahnfleisch stabil ist",
+        "Aligner wirken nur, wenn sie konsequent 20–22 Stunden am Tag getragen werden",
+        "Ausgeprägte Kieferfehlstellungen können zusätzlich einen chirurgischen Eingriff erfordern"
+      ],
+      "adimlar": [
+        {"baslik": "Untersuchung und Unterlagen", "metin": "Scan oder Abdruck, Röntgenbilder und Fotos zeigen Zahnstellung, Biss und Kiefer.", "zaman": "1. Termin"},
+        {"baslik": "Behandlungsplan", "metin": "Ziel, Methode und voraussichtliche Dauer werden festgelegt; bei Alignern zeigt eine digitale Simulation die geplanten Zahnbewegungen.", "zaman": "Nach der Auswertung"},
+        {"baslik": "Start der Behandlung", "metin": "Die Brackets werden aufgeklebt, oder Sie erhalten die ersten Aligner mit einer Anleitung zum Tragen und Reinigen.", "zaman": "Behandlungsbeginn"},
+        {"baslik": "Regelmäßige Kontrollen", "metin": "Alle 4–8 Wochen wird der Fortschritt kontrolliert. Aligner wechseln Sie meist alle 1–2 Wochen selbst.", "zaman": "Alle 4–8 Wochen"},
+        {"baslik": "Abschluss", "metin": "Die Brackets werden entfernt bzw. die letzte Schiene wird getragen; anschließend werden die Zähne gereinigt und poliert.", "zaman": "Meist nach 12–24 Monaten"},
+        {"baslik": "Stabilisierung", "metin": "Ein Retainer hält die Zähne in ihrer neuen Position. Er wird über lange Zeit getragen, eine Schiene oft nur nachts.", "zaman": "Langfristig"}
+      ],
+      "seans": "Kontrolle alle 4–8 Wochen",
+      "toplam": "12–24 Monate; leichte Fälle 6–12",
+      "anestezi": "Nicht erforderlich",
+      "isBasi": "Sofort; anfangs Druckgefühl",
+      "seyahat": "Eine kieferorthopädische Behandlung lässt sich nicht in einer Reise abschließen. Üblich sind ein Startbesuch und danach Kontrollen in Abständen, teils auch aus der Ferne; fragen Sie die Praxis, ob das für Sie möglich ist.",
+      "sonrasi": [
+        "Nach jeder Mahlzeit Zähne putzen, bei Brackets zusätzlich mit Zwischenraumbürsten",
+        "Aligner nur zum Essen und Zähneputzen herausnehmen und täglich reinigen",
+        "Mit Alignern im Mund nur Wasser trinken",
+        "Bei festen Spangen harte und klebrige Lebensmittel meiden",
+        "Den Retainer wie vereinbart tragen, auch Jahre nach der Behandlung",
+        "Kontrolltermine einhalten, auch während der Stabilisierungsphase"
+      ],
+      "sss": [
+        {"s": "Bin ich für eine Zahnspange zu alt?", "c": "Nein. Zähne lassen sich in jedem Alter bewegen, sofern Zahnfleisch und Knochen gesund sind. Viele Erwachsene entscheiden sich für Aligner oder zahnfarbene Brackets, weil diese weniger auffallen. Bei Erwachsenen dauert die Behandlung manchmal etwas länger als bei Jugendlichen."},
+        {"s": "Aligner oder feste Zahnspange: Was passt besser?", "c": "Beide Methoden sind bewährt. Aligner sind kaum sichtbar und herausnehmbar, verlangen aber viel Disziplin beim Tragen. Feste Spangen wirken unabhängig von der Mitarbeit und eignen sich besonders für komplexe Zahnbewegungen. Welche Methode für Sie infrage kommt, zeigt die Untersuchung."},
+        {"s": "Wie lange dauert die Behandlung?", "c": "Meist 12–24 Monate, bei leichten Fehlstellungen oft 6–12 Monate. Die Dauer hängt von der Ausgangssituation und der Methode ab, bei Alignern auch davon, ob die Schienen konsequent getragen werden."},
+        {"s": "Tut eine Zahnspange weh?", "c": "Nach dem Einsetzen, nach jeder Anpassung und bei jeder neuen Schiene spüren viele einen Druck auf den Zähnen, der meist nach wenigen Tagen nachlässt. Brackets können anfangs an Wangen und Lippen reiben; dagegen hilft Schutzwachs."},
+        {"s": "Warum brauche ich nach der Behandlung einen Retainer?", "c": "Zähne neigen dazu, in ihre alte Position zurückzuwandern, vor allem in den ersten Monaten und Jahren. Ein festsitzender Draht hinter den Frontzähnen oder eine nachts getragene Schiene hält das Ergebnis stabil. Wie lange der Retainer nötig ist, wird mit Ihnen besprochen."}
+      ],
+      "gorselAlt": "Kieferorthopädische Behandlung vorher und nachher, Beispielbild"
+    },
+    "kanal": {
+      "ad": "Wurzelbehandlung",
+      "baslik": "Wurzelbehandlung: den eigenen Zahn erhalten",
+      "ozet": "Bei entzündetem oder abgestorbenem Zahnnerv werden die Wurzelkanäle gereinigt und verschlossen, damit der Zahn erhalten bleibt.",
+      "giris": "Eine Wurzelbehandlung wird nötig, wenn das Gewebe im Inneren des Zahns entzündet oder abgestorben ist. Ziel ist es, die Entzündung zu beseitigen und den eigenen Zahn zu erhalten, statt ihn zu entfernen.",
+      "nedir": [
+        "Im Inneren jedes Zahns liegt das Zahnmark (Pulpa) mit Nerven und Blutgefäßen. Tiefe Karies, Risse oder Unfälle können es entzünden oder absterben lassen. Typische Anzeichen sind eine Empfindlichkeit auf Heißes oder Kaltes, die nicht abklingt, pochende Schmerzen, eine Schwellung oder eine Verfärbung des Zahns. Manchmal verläuft die Entzündung ohne Beschwerden und zeigt sich erst im Röntgenbild.",
+        "Bei der Behandlung wird das entzündete Gewebe entfernt; die Kanäle werden mit feinen Instrumenten erweitert, gespült, desinfiziert und anschließend dicht gefüllt. Ein Spanngummi (Kofferdam) hält den Zahn dabei trocken und schützt vor Keimen aus dem Speichel. Danach wird der Zahn mit einer Füllung oder einer Krone versorgt."
+      ],
+      "uygun": [
+        "Anhaltende Empfindlichkeit auf Heißes oder Kaltes",
+        "Pochende oder nächtliche Zahnschmerzen",
+        "Schwellung am Zahnfleisch oder an der Wange",
+        "Ein dunkel verfärbter Zahn nach einem Unfall oder tiefer Karies",
+        "Eine Entzündung an der Wurzelspitze, die im Röntgenbild sichtbar ist"
+      ],
+      "dikkat": [
+        "Sehr stark zerstörte Zähne, die sich danach nicht mehr stabil versorgen lassen",
+        "Längsrisse in der Wurzel, die den Erfolg infrage stellen",
+        "Schwangerschaft: Zeitpunkt und Röntgenaufnahmen werden vorher besprochen",
+        "Blutverdünnende Medikamente oder Allgemeinerkrankungen bitte angeben"
+      ],
+      "adimlar": [
+        {"baslik": "Röntgen und Diagnose", "metin": "Mit Untersuchung und Röntgenbild wird geklärt, ob der Zahn erhalten werden kann und wie viele Kanäle er hat.", "zaman": "1. Tag"},
+        {"baslik": "Betäubung und Kofferdam", "metin": "Nach der örtlichen Betäubung wird ein Spanngummi angelegt, der den Zahn trocken und sauber hält.", "zaman": "1. Tag"},
+        {"baslik": "Reinigung der Kanäle", "metin": "Das entzündete Gewebe wird entfernt, die Kanäle werden aufbereitet, gespült und desinfiziert. Bei Bedarf bleibt bis zur nächsten Sitzung ein Medikament im Zahn.", "zaman": "1. Tag"},
+        {"baslik": "Wurzelfüllung", "metin": "Die gereinigten Kanäle werden bis zur Wurzelspitze dicht gefüllt; ein Röntgenbild kontrolliert das Ergebnis.", "zaman": "1. Tag oder 2. Sitzung"},
+        {"baslik": "Füllung oder Krone", "metin": "Der Zahn wird mit einer definitiven Füllung verschlossen. Ist er stark geschwächt, schützt eine Krone vor dem Abbrechen.", "zaman": "Bis zu 2 Wochen"}
+      ],
+      "seans": "1–2 Sitzungen à 60–90 Min.",
+      "toplam": "Wenige Tage bis 2 Wochen",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "Planen Sie für die Wurzelbehandlung etwa 2–4 Tage ein. Wird anschließend eine Krone angefertigt, sind es meist 5–7 Tage; den genauen Ablauf klärt die Untersuchung.",
+      "sonrasi": [
+        "Nicht essen, bis die Betäubung nachgelassen hat",
+        "Ein Druckgefühl beim Kauen für einige Tage ist üblich",
+        "Bis zur endgültigen Versorgung nicht mit dem Zahn auf Hartes beißen",
+        "Ist eine Krone geplant, den Termin nicht zu lange hinausschieben",
+        "Bei zunehmender Schwellung oder starken Schmerzen die Praxis kontaktieren",
+        "Den Zahn wie gewohnt putzen und regelmäßig kontrollieren lassen"
+      ],
+      "sss": [
+        {"s": "Ist eine Wurzelbehandlung schmerzhaft?", "c": "Während der Behandlung spüren Sie unter örtlicher Betäubung in der Regel keine Schmerzen. Danach kann der Zahn einige Tage druck- oder aufbissempfindlich sein; das lässt sich meist mit gängigen Schmerzmitteln gut lindern. Die Beschwerden, die zur Behandlung geführt haben, lassen oft rasch nach."},
+        {"s": "Warum nicht einfach den Zahn ziehen?", "c": "Der eigene Zahn erhält Kaufunktion, Kieferknochen und die Stellung der Nachbarzähne. Eine Lücke müsste später meist mit einem Implantat oder einer Brücke geschlossen werden. Ist ein Zahn jedoch nicht mehr sinnvoll zu erhalten, wird die Entfernung mit Ihnen besprochen."},
+        {"s": "Brauche ich danach eine Krone?", "c": "Das hängt davon ab, wie viel Zahnsubstanz noch vorhanden ist. Backenzähne mit großen Defekten werden häufig mit einer Krone geschützt, da wurzelbehandelte Zähne leichter brechen können. Bei Frontzähnen mit wenig Substanzverlust reicht oft eine Füllung."},
+        {"s": "Wie lange hält ein wurzelbehandelter Zahn?", "c": "Ein sorgfältig behandelter und dicht verschlossener Zahn kann viele Jahre erhalten bleiben. Entscheidend sind eine dichte Füllung oder Krone, gute Mundhygiene und regelmäßige Kontrollen. In manchen Fällen entsteht erneut eine Entzündung, die eine weitere Behandlung erfordert."},
+        {"s": "Ist die Behandlung in einer Sitzung abgeschlossen?", "c": "Oft ja. Bei starker Entzündung, schwierigen Kanälen oder akuten Beschwerden wird der Zahn zunächst mit einem Medikament versorgt und in einer zweiten Sitzung fertig behandelt. Eine Sitzung dauert meist 60–90 Minuten."}
+      ],
+      "gorselAlt": "Wurzelbehandlung vorher und nachher, Beispielbild"
+    },
+    "dis-eti": {
+      "ad": "Zahnfleischbehandlung",
+      "baslik": "Parodontitis-Behandlung und Rot-Weiß-Ästhetik",
+      "ozet": "Behandlung von Zahnfleischentzündung und Parodontitis sowie ästhetische Korrekturen am Zahnfleischrand.",
+      "giris": "Bluten, Schwellung oder Rückgang des Zahnfleischs sind häufig Zeichen einer Entzündung, die unbehandelt den Halt der Zähne gefährden kann. Ziel der Behandlung ist, die Entzündung zum Stillstand zu bringen; ästhetische Eingriffe stimmen Zahnfleisch und Zähne aufeinander ab.",
+      "nedir": [
+        "Bei einer Parodontitis bilden sich unter dem Zahnfleischrand Taschen, in denen sich Bakterien ansiedeln; die Entzündung breitet sich aus und baut den Kieferknochen ab. Anzeichen sind Zahnfleischbluten, Schwellung, Mundgeruch, zurückgehendes Zahnfleisch und später lockere Zähne. Die Erkrankung verläuft oft lange ohne Schmerzen.",
+        "Im Mittelpunkt der Behandlung steht die gründliche Reinigung der Zahnfleischtaschen und der Wurzeloberflächen. Bei der Neubewertung wird entschieden, ob weitere Schritte nötig sind. Parodontitis ist eine chronische Erkrankung: Regelmäßige Nachsorge alle 3–6 Monate ist für den langfristigen Erfolg entscheidend.",
+        "Rot-Weiß-Ästhetik beschreibt das Zusammenspiel von Zahnfleisch (rot) und Zähnen (weiß). Ist der Zahnfleischverlauf ungleichmäßig oder zurückgegangen, können eine Konturierung des Zahnfleischs oder ein Weichgewebstransplantat das Erscheinungsbild harmonisieren und freiliegende Zahnhälse abdecken."
+      ],
+      "uygun": [
+        "Zahnfleischbluten beim Putzen oder ohne Anlass",
+        "Geschwollenes, gerötetes Zahnfleisch oder anhaltender Mundgeruch",
+        "Zurückgegangenes Zahnfleisch und freiliegende Zahnhälse",
+        "Gelockerte Zähne oder Zähne, die ihre Position verändern",
+        "Ein ungleichmäßiger Zahnfleischverlauf beim Lächeln"
+      ],
+      "dikkat": [
+        "Rauchen: Es verschlechtert die Heilung und verdeckt oft das Zahnfleischbluten",
+        "Diabetes, da er und Parodontitis sich gegenseitig ungünstig beeinflussen",
+        "Schwangerschaft: Das Zahnfleisch ist in dieser Zeit empfindlicher",
+        "Blutverdünnende Medikamente vor jedem Eingriff angeben"
+      ],
+      "adimlar": [
+        {"baslik": "Parodontale Untersuchung", "metin": "Die Tiefe der Zahnfleischtaschen wird gemessen; Röntgenbilder zeigen, wie viel Knochen bereits abgebaut ist.", "zaman": "1. Tag"},
+        {"baslik": "Tiefenreinigung", "metin": "Unter örtlicher Betäubung werden Beläge und Zahnstein aus den Taschen entfernt und die Wurzeloberflächen geglättet.", "zaman": "1.–3. Tag"},
+        {"baslik": "Neubewertung", "metin": "Es wird geprüft, wie das Zahnfleisch abgeheilt ist und ob die Taschen flacher geworden sind.", "zaman": "Nach 4–8 Wochen"},
+        {"baslik": "Weitere Eingriffe, falls nötig", "metin": "Bei tiefen Resttaschen kann ein chirurgischer Eingriff folgen; ästhetisch wird das Zahnfleisch konturiert oder bei Rückgang ein Transplantat eingesetzt.", "zaman": "Nach Bedarf"},
+        {"baslik": "Nachsorge", "metin": "Regelmäßige Kontrollen mit professioneller Reinigung halten die Entzündung unter Kontrolle.", "zaman": "Alle 3–6 Monate"}
+      ],
+      "seans": "2–4 Sitzungen",
+      "toplam": "Einige Wochen",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Am selben oder nächsten Tag",
+      "seyahat": "Für die Tiefenreinigung reichen meist 2–3 Tage. Bei chirurgischen Eingriffen oder einem Transplantat sollten Sie 5–7 Tage einplanen, damit auch die Nahtkontrolle vor Ort erfolgen kann. Wo die Neubewertung stattfindet, klären Sie mit der Praxis.",
+      "sonrasi": [
+        "Nicht essen, bis die Betäubung nachgelassen hat",
+        "Leichtes Bluten und Empfindlichkeit für einige Tage sind möglich",
+        "Weiter sorgfältig putzen und die Zwischenräume täglich reinigen",
+        "Nach chirurgischen Eingriffen den Bereich schonen und die Hinweise zur Mundspülung befolgen",
+        "Möglichst nicht rauchen, um die Heilung zu unterstützen",
+        "Nachsorgetermine alle 3–6 Monate wahrnehmen"
+      ],
+      "sss": [
+        {"s": "Kann Parodontitis geheilt werden?", "c": "Parodontitis ist eine chronische Erkrankung. Mit gründlicher Behandlung und regelmäßiger Nachsorge lässt sich die Entzündung in vielen Fällen zum Stillstand bringen und der weitere Knochenabbau aufhalten. Bereits verlorener Knochen wächst in der Regel nicht vollständig nach."},
+        {"s": "Tut die Behandlung weh?", "c": "Die Reinigung der Zahnfleischtaschen erfolgt unter örtlicher Betäubung, sodass Sie in der Regel nur Druck oder Vibration spüren. Danach können Zahnfleisch und Zähne einige Tage empfindlich sein, auch auf Kälte."},
+        {"s": "Warum blutet mein Zahnfleisch beim Putzen?", "c": "Blutendes Zahnfleisch ist meist ein Zeichen für eine Entzündung durch bakterielle Beläge. Bei sorgfältiger Mundhygiene kann sie sich wieder zurückbilden. Hält das Bluten trotzdem an, sollten Sie das Zahnfleisch untersuchen lassen, denn dahinter kann eine Parodontitis stecken."},
+        {"s": "Lässt sich zurückgegangenes Zahnfleisch wieder aufbauen?", "c": "In geeigneten Fällen kann ein Weichgewebstransplantat, meist vom Gaumen, freiliegende Zahnhälse wieder abdecken. Wie gut das gelingt, hängt von Ausmaß und Ursache des Rückgangs ab. Vorher müssen Entzündungen behandelt und Ursachen wie zu kräftiges Putzen abgestellt werden."},
+        {"s": "Wie oft brauche ich danach eine Kontrolle?", "c": "Nach der Behandlung wird meist eine Nachsorge alle 3–6 Monate empfohlen. Dabei werden die Zahnfleischtaschen kontrolliert und gründlich gereinigt. Der Abstand richtet sich nach Ihrem persönlichen Risiko, etwa durch Rauchen oder Diabetes."}
+      ],
+      "gorselAlt": "Zahnfleischbehandlung vorher und nachher, Beispielbild"
+    },
+    "gulus-tasarimi": {
+      "ad": "Smile Design",
+      "baslik": "Smile Design: ein Lächeln, das zu Ihrem Gesicht passt",
+      "ozet": "Zähne, Lippen und Gesicht werden analysiert, digital geplant und vorab im Mund simuliert, bevor etwas verändert wird.",
+      "giris": "Beim Smile Design wird die Veränderung Ihres Lächelns zuerst geplant und sichtbar gemacht, dann umgesetzt. Ziel sind natürliche Proportionen, die zu Ihrem Gesicht passen, und kein einheitliches Standardlächeln.",
+      "nedir": [
+        "Grundlage sind Fotos, kurze Videos und ein digitaler Scan Ihrer Zähne. Daraus werden Länge, Breite und Form der Zähne sowie der Verlauf des Zahnfleischs im Verhältnis zu Lippen und Gesicht beurteilt. Auf dieser Basis entsteht ein digitaler Entwurf, den Sie gemeinsam mit Ihrer Zahnärztin oder Ihrem Zahnarzt besprechen.",
+        "Mit einem Mock-up, einer provisorischen Vorschau aus Kunststoff, wird der Entwurf direkt auf Ihre Zähne übertragen. So sehen Sie das geplante Ergebnis im eigenen Gesicht, bevor ein Zahn verändert wird. Erst nach Ihrer Zustimmung beginnt die Umsetzung.",
+        "Smile Design ist keine einzelne Behandlung, sondern ein Plan, der mehrere Schritte verbindet, etwa Bleaching, Veneers, Kronen und eine Korrektur des Zahnfleischrands. Stehen die Zähne stark verschoben, kann vorher eine kieferorthopädische Behandlung sinnvoll sein."
+      ],
+      "uygun": [
+        "Wenn mehrere sichtbare Zähne in Form, Farbe oder Länge verändert werden sollen",
+        "Ungleichmäßige Zahnformen, Lücken oder abgenutzte Zähne",
+        "Ein unregelmäßiger Zahnfleischverlauf beim Lächeln",
+        "Wenn Sie das Ergebnis vor der Behandlung sehen möchten"
+      ],
+      "dikkat": [
+        "Karies und Zahnfleischentzündungen werden zuerst behandelt",
+        "Zähnepressen oder Knirschen belastet Veneers und Kronen",
+        "Starker Engstand: oft ist zuerst eine kieferorthopädische Behandlung sinnvoll",
+        "Das Beschleifen für Veneers und Kronen lässt sich nicht rückgängig machen"
+      ],
+      "adimlar": [
+        {"baslik": "Analyse", "metin": "Fotos, Videos und ein digitaler Scan halten Zähne, Lippen und Gesichtsproportionen fest; Ihre Wünsche werden besprochen.", "zaman": "1. Tag"},
+        {"baslik": "Digitaler Entwurf", "metin": "Auf Basis der Analyse wird ein Entwurf für Form, Länge und Farbe der Zähne erstellt.", "zaman": "1.–2. Tag"},
+        {"baslik": "Probe im Mund", "metin": "Ein Mock-up überträgt den Entwurf auf Ihre Zähne. Sie sehen das Ergebnis, geben Rückmeldung und stimmen zu.", "zaman": "2.–3. Tag"},
+        {"baslik": "Umsetzung", "metin": "Je nach Plan folgen Bleaching, Zahnfleischkorrektur sowie die Vorbereitung für Veneers oder Kronen mit Provisorien.", "zaman": "3.–6. Tag"},
+        {"baslik": "Einsetzen und Kontrolle", "metin": "Die endgültigen Veneers oder Kronen werden eingesetzt; Biss und Ästhetik werden geprüft.", "zaman": "7.–10. Tag"}
+      ],
+      "seans": "3–4 Sitzungen",
+      "toplam": "Meist 5–10 Tage",
+      "anestezi": "Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "In den meisten Fällen genügt eine Reise mit einem Aufenthalt von etwa 7–10 Tagen. Ist vorher eine kieferorthopädische Behandlung oder eine Zahnfleischbehandlung nötig, verlängert sich der Ablauf; den genauen Plan erhalten Sie bei der Untersuchung.",
+      "sonrasi": [
+        "Veneers und Kronen wie eigene Zähne pflegen, einschließlich der Zahnzwischenräume",
+        "Nicht auf sehr harte Dinge wie Nüsse, Eiswürfel oder Stifte beißen",
+        "Bei Zähnepressen nachts eine Schiene tragen",
+        "Eine leichte Empfindlichkeit in den ersten Tagen ist möglich",
+        "Regelmäßig zur Kontrolle und professionellen Zahnreinigung gehen"
+      ],
+      "sss": [
+        {"s": "Sehen danach alle Zähne gleich weiß und gleichförmig aus?", "c": "Nein, das ist nicht das Ziel. Natürliche Zähne unterscheiden sich leicht in Form, Länge und Farbton. Ein sorgfältiges Smile Design greift diese Unterschiede auf und richtet Farbe und Proportionen an Ihrem Gesicht aus. Wie hell die Zähne werden, entscheiden Sie mit."},
+        {"s": "Kann ich das Ergebnis vorher sehen?", "c": "Ja. Nach dem digitalen Entwurf wird mit einem Mock-up eine Vorschau direkt auf Ihre Zähne übertragen. Sie können damit sprechen, lächeln und Fotos machen. Änderungswünsche werden vor der eigentlichen Behandlung eingearbeitet."},
+        {"s": "Welche Behandlungen gehören dazu?", "c": "Das hängt von Ihrer Ausgangssituation ab. Häufig sind es Veneers, Kronen, Bleaching und eine Korrektur des Zahnfleischrands, manchmal nur einzelne davon. Bei ausgeprägten Fehlstellungen kann eine kieferorthopädische Behandlung vorangehen."},
+        {"s": "Wie lange dauert ein Smile Design?", "c": "In vielen Fällen 5–10 Tage mit 3–4 Sitzungen. Ist vorher eine Zahnfleischbehandlung oder Kieferorthopädie nötig, dauert es entsprechend länger. Den verbindlichen Zeitplan erhalten Sie nach der Untersuchung."},
+        {"s": "Werden die eigenen Zähne dafür beschliffen?", "c": "Für Veneers wird der Zahnschmelz meist geringfügig reduziert, für Kronen deutlich mehr. Manche Veränderungen gelingen auch mit Bleaching oder Komposit ohne nennenswerten Abtrag. Welche Lösung möglichst viel Zahnsubstanz schont, wird bei der Planung besprochen."}
+      ],
+      "gorselAlt": "Smile Design vorher und nachher, Beispielbild"
+    },
+    "cocuk": {
+      "ad": "Kinderzahnheilkunde",
+      "baslik": "Kinderzahnheilkunde: gesunde Zähne von Anfang an",
+      "ozet": "Vorsorge, Fluoridlack, Versiegelung und behutsame Behandlung der Milchzähne, in einem Tempo, das zum Kind passt.",
+      "giris": "Kinderzähne brauchen Vorsorge vom ersten Zahn an. Regelmäßige Besuche helfen, Karies früh zu erkennen, und machen die Zahnarztpraxis für Kinder zu einem vertrauten Ort.",
+      "nedir": [
+        "Der erste Besuch ist sinnvoll, sobald der erste Zahn durchgebrochen ist, spätestens um den ersten Geburtstag. Danach folgen in der Regel Kontrollen alle sechs Monate. Dabei geht es nicht nur um die Zähne, sondern auch um Ernährung, Putztechnik und Gewohnheiten wie Schnuller oder Daumenlutschen.",
+        "Zur Vorbeugung gehören Fluoridlack, je nach Kariesrisiko 2–4 Mal im Jahr, und die Versiegelung der Kauflächen der ersten bleibenden Backenzähne, die meist mit 6–7 Jahren durchbrechen. Entsteht dennoch Karies, wird der Milchzahn gefüllt; geht er zu früh verloren, kann ein Platzhalter die Lücke für den bleibenden Zahn freihalten.",
+        "Kindgerechte Behandlung folgt dem Prinzip Erklären, Zeigen, Machen: Das Kind erfährt in einfachen Worten, was passiert, sieht die Instrumente und darf sie berühren, bevor sie eingesetzt werden. So lassen sich Ängste abbauen. Ab dem ersten Zahn wird zweimal täglich mit fluoridhaltiger Kinderzahnpasta geputzt, mit Hilfe der Eltern."
+      ],
+      "uygun": [
+        "Kinder ab dem ersten Zahn bzw. ab etwa einem Jahr",
+        "Regelmäßige Kontrollen alle sechs Monate",
+        "Versiegelung der ersten bleibenden Backenzähne",
+        "Karies an Milchzähnen oder bleibenden Zähnen",
+        "Kinder, die vor dem Zahnarztbesuch Angst haben"
+      ],
+      "dikkat": [
+        "Allgemeinerkrankungen, Allergien und Medikamente des Kindes bitte angeben",
+        "Starke Angst: manchmal sind mehrere kurze Gewöhnungstermine sinnvoll",
+        "Langes Daumenlutschen oder Schnullern kann die Zahnstellung beeinflussen",
+        "Nach einem Zahnunfall rasch untersuchen lassen und abgebrochene Stücke mitbringen"
+      ],
+      "adimlar": [
+        {"baslik": "Kennenlernen", "metin": "Das Kind lernt Raum, Stuhl und Team in Ruhe kennen. Die Eltern berichten über Gesundheit, Ernährung und Putzgewohnheiten.", "zaman": "1. Besuch"},
+        {"baslik": "Untersuchung", "metin": "Zähne, Zahnfleisch und Kiefer werden kindgerecht untersucht; ein Röntgenbild wird nur bei Bedarf angefertigt.", "zaman": "1. Besuch"},
+        {"baslik": "Vorbeugung", "metin": "Je nach Risiko wird Fluoridlack aufgetragen, oder die Kauflächen der bleibenden Backenzähne werden versiegelt.", "zaman": "Je nach Alter"},
+        {"baslik": "Behandlung, falls nötig", "metin": "Kariöse Milchzähne werden gefüllt, bei Bedarf unter örtlicher Betäubung und nach dem Prinzip Erklären, Zeigen, Machen.", "zaman": "Eigener Termin"},
+        {"baslik": "Regelmäßige Kontrolle", "metin": "Kontrollen etwa alle sechs Monate; dabei wird auch die Putztechnik mit Kind und Eltern geübt.", "zaman": "Alle 6 Monate"}
+      ],
+      "seans": "Kontrolle: 20–30 Minuten",
+      "toplam": "Kontrolle alle 6 Monate",
+      "anestezi": "Bei Bedarf Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "Die meisten Untersuchungen und Behandlungen bei Kindern lassen sich in 1–2 Tagen erledigen. Sind mehrere Zähne betroffen, kann ein weiterer Termin nötig sein; fragen Sie die Praxis vorab.",
+      "sonrasi": [
+        "Nach einer Betäubung erst essen, wenn das Gefühl zurück ist, und darauf achten, dass das Kind nicht auf Lippe oder Wange beißt",
+        "Zweimal täglich mit fluoridhaltiger Kinderzahnpasta putzen; die Eltern putzen nach",
+        "Unter 3 Jahren eine reiskorngroße Menge Zahnpasta, von 3 bis 6 Jahren eine erbsengroße Menge",
+        "Süße Getränke und häufige Zwischenmahlzeiten einschränken",
+        "Nachts keine gesüßten Getränke aus der Flasche geben",
+        "Kontrollen alle sechs Monate einhalten"
+      ],
+      "sss": [
+        {"s": "Warum Milchzähne behandeln, wenn sie ohnehin ausfallen?", "c": "Milchzähne sind wichtig zum Kauen, für die Sprachentwicklung und als Platzhalter für die bleibenden Zähne. Unbehandelte Karies kann Schmerzen und Entzündungen verursachen und die nachfolgenden Zähne beeinträchtigen. Die hinteren Milchzähne bleiben zudem oft bis weit ins Schulalter im Mund."},
+        {"s": "Wann sollte der erste Zahnarztbesuch sein?", "c": "Sobald der erste Zahn da ist, spätestens um den ersten Geburtstag. Der erste Besuch ist meist kurz und dient vor allem dem Kennenlernen und der Beratung der Eltern zu Putzen, Fluorid und Ernährung."},
+        {"s": "Mein Kind hat Angst: Was hilft?", "c": "Sprechen Sie zu Hause ruhig und ohne Drohungen über den Besuch und vermeiden Sie Worte wie Spritze oder Schmerz. Kindgerechte Behandlung folgt dem Prinzip Erklären, Zeigen, Machen. Fragen Sie die Praxis, ob vor der Behandlung kurze Gewöhnungstermine möglich sind."},
+        {"s": "Schaden Daumenlutschen oder Schnuller den Zähnen?", "c": "In den ersten Lebensjahren ist das Saugbedürfnis normal. Hält die Gewohnheit lange an, kann sie Zahnstellung und Biss verändern und etwa zu einem offenen Biss führen. Bei den Kontrollen wird darauf geachtet, und das schrittweise Abgewöhnen wird mit Ihnen besprochen."},
+        {"s": "Ist Fluorid für Kinder unbedenklich?", "c": "In der empfohlenen Menge ja. Fluorid härtet den Zahnschmelz und schützt vor Karies. Wichtig ist die richtige Dosierung: unter 3 Jahren eine reiskorngroße Menge Kinderzahnpasta, von 3 bis 6 Jahren eine erbsengroße Menge. Fluoridlack wird je nach Kariesrisiko 2–4 Mal pro Jahr in der Praxis aufgetragen."}
+      ],
+      "gorselAlt": "Kinderzahnheilkunde vorher und nachher, Beispielbild"
+    },
+    "dolgu": {
+      "ad": "Füllungen",
+      "baslik": "Zahnfüllungen: Karies entfernen, Zahn wiederherstellen",
+      "ozet": "Zahnfarbene Kompositfüllungen verschließen Kariesdefekte meist in einer Sitzung; größere Defekte erhalten Inlays aus Keramik.",
+      "giris": "Wird Karies früh erkannt, lässt sich der Zahn meist mit einer Füllung in einer einzigen Sitzung wiederherstellen. Dafür wird heute überwiegend zahnfarbenes Komposit verwendet, bei größeren Defekten auch Keramik.",
+      "nedir": [
+        "Komposit ist ein zahnfarbener Kunststoff mit feinen Keramik- oder Glasanteilen. Nach der Entfernung der Karies wird er in Schichten in den Zahn eingebracht, und jede Schicht wird mit Licht gehärtet. Anschließend wird die Füllung geformt, poliert und der Biss geprüft. Farbe und Form lassen sich gut an den eigenen Zahn anpassen.",
+        "Ist ein großer Teil des Zahns verloren, kann ein Inlay oder Onlay aus Keramik stabiler sein. Es entsteht im Labor in zwei Sitzungen oder mit digitaler Fertigung manchmal am selben Tag; ob das möglich ist, fragen Sie die Praxis. Amalgam wird seit 2025 in der EU grundsätzlich nicht mehr für neue Füllungen verwendet."
+      ],
+      "uygun": [
+        "Karies, die bei der Kontrolle oder im Röntgenbild entdeckt wurde",
+        "Abgebrochene Ecken oder kleine Defekte",
+        "Undichte oder beschädigte alte Füllungen",
+        "Freiliegende, empfindliche Zahnhälse"
+      ],
+      "dikkat": [
+        "Sehr große Defekte: ein Inlay, Onlay oder eine Krone kann sinnvoller sein",
+        "Schwangerschaft: Zeitpunkt und Röntgenaufnahmen vorher besprechen",
+        "Bekannte Allergien gegen Dentalmaterialien bitte angeben"
+      ],
+      "adimlar": [
+        {"baslik": "Untersuchung", "metin": "Mit Befund und bei Bedarf einem Röntgenbild wird festgestellt, wie tief die Karies reicht.", "zaman": "1. Tag"},
+        {"baslik": "Betäubung, falls nötig", "metin": "Bei tieferer Karies wird der Zahn örtlich betäubt; kleine Defekte lassen sich oft ohne Betäubung behandeln.", "zaman": "Im selben Termin"},
+        {"baslik": "Karies entfernen", "metin": "Das erkrankte Zahngewebe wird gründlich entfernt, gesunde Substanz wird so weit wie möglich geschont.", "zaman": "Im selben Termin"},
+        {"baslik": "Füllung aufbauen", "metin": "Komposit wird Schicht für Schicht eingebracht und jeweils mit Licht gehärtet.", "zaman": "Im selben Termin"},
+        {"baslik": "Formen und Polieren", "metin": "Die Füllung wird modelliert und poliert; anschließend wird geprüft, ob der Biss stimmt.", "zaman": "Im selben Termin"}
+      ],
+      "seans": "1 Sitzung",
+      "toplam": "20–60 Minuten",
+      "anestezi": "Bei Bedarf Lokalanästhesie",
+      "isBasi": "Am selben Tag",
+      "seyahat": "Für Füllungen genügen meist 1–2 Tage. Für Inlays oder Onlays aus dem Labor kann ein zweiter Termin nötig sein; fragen Sie die Praxis, ob eine Fertigung am selben Tag möglich ist.",
+      "sonrasi": [
+        "Nicht essen, bis die Betäubung nachgelassen hat, um Bisse in Wange oder Zunge zu vermeiden",
+        "Kompositfüllungen sind nach dem Härten gleich belastbar",
+        "Leichte Empfindlichkeit auf Kälte oder Druck für einige Tage ist möglich",
+        "Stört die Füllung beim Zubeißen, lassen Sie sie nachjustieren",
+        "Zweimal täglich mit fluoridhaltiger Zahnpasta putzen",
+        "Kontrollen alle sechs Monate wahrnehmen"
+      ],
+      "sss": [
+        {"s": "Sollte ich meine Amalgamfüllungen austauschen lassen?", "c": "Amalgam wird seit 2025 in der EU grundsätzlich nicht mehr für neue Füllungen verwendet. Intakte Amalgamfüllungen ohne Beschwerden müssen deshalb nicht routinemäßig entfernt werden, zumal beim Ausbohren Quecksilberdampf frei werden kann. Ob ein Austausch sinnvoll ist, etwa bei Rissen, Karies oder Undichtigkeit, entscheiden Sie gemeinsam mit Ihrer Zahnärztin oder Ihrem Zahnarzt."},
+        {"s": "Wie lange hält eine Füllung?", "c": "Das hängt von Größe und Lage der Füllung, von der Mundhygiene und von Gewohnheiten wie Zähnepressen ab. Kompositfüllungen halten bei guter Pflege oft viele Jahre. Bei den Kontrollen wird geprüft, ob die Ränder noch dicht sind; kleine Mängel lassen sich häufig ausbessern, ohne die ganze Füllung zu ersetzen."},
+        {"s": "Kann ich in der Schwangerschaft eine Füllung bekommen?", "c": "Ja. Notwendige Behandlungen sollten nicht unnötig aufgeschoben werden. Als besonders geeignet gilt das zweite Schwangerschaftsdrittel. Informieren Sie die Praxis über die Schwangerschaft, damit Betäubung und Röntgen darauf abgestimmt werden, und besprechen Sie den Zeitpunkt mit Ihrer Zahnärztin oder Ihrem Zahnarzt."},
+        {"s": "Ist der Zahn nach der Füllung empfindlich?", "c": "Eine leichte Empfindlichkeit auf Kälte, Wärme oder Druck ist in den ersten Tagen möglich, vor allem bei tiefer Karies. Sie klingt meist von selbst ab. Wird sie stärker, treten pochende Schmerzen auf oder stört die Füllung beim Zubeißen, melden Sie sich in der Praxis."},
+        {"s": "Verfärben sich weiße Füllungen?", "c": "Komposit kann im Lauf der Jahre an der Oberfläche oder am Rand etwas Farbe annehmen, vor allem durch Kaffee, Tee, Rotwein oder Rauchen. Eine Politur bei der Kontrolle frischt die Oberfläche häufig wieder auf. Nach einem Bleaching ändern Füllungen ihre Farbe nicht."}
+      ],
+      "gorselAlt": "Zahnfüllung vorher und nachher, Beispielbild"
+    }
+  },
+  "uluslararasi": {
+    "baslik": "Zahnbehandlung bei Anreise aus dem Ausland",
+    "giris": "Wenn Sie für eine Zahnbehandlung anreisen, sollten Behandlung und Aufenthalt gut aufeinander abgestimmt sein. Hier lesen Sie, wie der Ablauf üblicherweise aussieht und was Sie vorab mit der Praxis klären sollten. Der verbindliche Plan entsteht bei der Untersuchung vor Ort.",
+    "adimlar": [
+      {"baslik": "Unterlagen vorab senden", "metin": "Fotos und vorhandene Röntgenbilder können eine erste Einschätzung ermöglichen. Fragen Sie die Praxis, ob sie Unterlagen vorab ansieht und auf welchem Weg Sie diese senden können."},
+      {"baslik": "Behandlungsplan und Kosten", "metin": "Eine Einschätzung aus der Ferne ersetzt keine Untersuchung. Behandlungsplan, Dauer und Kosten klären sich endgültig, sobald Sie vor Ort untersucht wurden."},
+      {"baslik": "Reise planen", "metin": "Buchen Sie Flug und Unterkunft mit etwas Puffer. Ob die Praxis bei Flughafentransfer oder Unterkunft hilft, fragen Sie bitte direkt nach."},
+      {"baslik": "Erste Untersuchung", "metin": "Am ersten Tag folgen Gespräch, Untersuchung und je nach Behandlung Röntgenbilder oder ein 3D-Röntgen (DVT). Danach wird der Plan mit Ihnen abgestimmt."},
+      {"baslik": "Behandlungstage und Kontrolle", "metin": "Die Behandlung erfolgt an den geplanten Tagen. Vor der Abreise ist eine Kontrolle sinnvoll, bei der Sitz, Biss und Heilung geprüft werden."},
+      {"baslik": "Nachsorge nach der Rückkehr", "metin": "Klären Sie, wie Sie die Praxis nach der Rückkehr erreichen und wo Kontrollen stattfinden: bei einem weiteren Besuch, aus der Ferne oder in einer Praxis in Ihrer Nähe."}
+    ],
+    "sureBaslik": "Aufenthaltsdauer (allgemeine Richtwerte)",
+    "sureler": [
+      {"tedavi": "implant", "metin": "Zwei Reisen: 3–5 Tage, nach 3–6 Monaten nochmals 5–7 Tage"},
+      {"tedavi": "zirkonyum", "metin": "Eine Reise: meist 5–7 Tage"},
+      {"tedavi": "lamina", "metin": "Eine Reise: meist 5–7 Tage"},
+      {"tedavi": "beyazlatma", "metin": "1–2 Tage"},
+      {"tedavi": "ortodonti", "metin": "Startbesuch, dann Kontrollen vor Ort oder aus der Ferne; fragen Sie die Praxis"},
+      {"tedavi": "kanal", "metin": "2–4 Tage; mit Krone 5–7 Tage"},
+      {"tedavi": "dis-eti", "metin": "Reinigung 2–3 Tage; mit Eingriff 5–7 Tage plus Nahtkontrolle"},
+      {"tedavi": "gulus-tasarimi", "metin": "Eine Reise: in den meisten Fällen 7–10 Tage"},
+      {"tedavi": "cocuk", "metin": "Meist 1–2 Tage"},
+      {"tedavi": "dolgu", "metin": "1–2 Tage"}
+    ],
+    "hizmetlerBaslik": "Was Sie die Praxis fragen sollten",
+    "hizmetler": [
+      "Hilft die Praxis beim Transfer vom und zum Flughafen?",
+      "Kann die Praxis Unterkünfte in der Nähe empfehlen?",
+      "In welchen Sprachen ist eine Verständigung möglich, gibt es Dolmetscher?",
+      "Erhalten Sie Befunde, Röntgenbilder und einen Behandlungsbericht als Kopie?",
+      "Welche Zahlungsarten sind möglich, gibt es Ratenzahlung?",
+      "An wen wenden Sie sich, wenn nach der Rückkehr Beschwerden auftreten?"
+    ],
+    "tekSeyahatBaslik": "Ist alles in einer Reise möglich?",
+    "tekSeyahat": "Bleaching, Füllungen und Wurzelbehandlungen lassen sich meist in einer Reise abschließen, Veneers und Zirkonkronen in den meisten Fällen ebenfalls. Bei Implantaten sind in der Regel zwei Reisen nötig, weil das Implantat zwischen dem Setzen und der Krone einige Monate einheilen muss. Eine kieferorthopädische Behandlung braucht Kontrollen über viele Monate; ob diese teils aus der Ferne möglich sind, fragen Sie die Praxis.",
+    "uyari": "Fliegen Sie in den ersten 24–48 Stunden nach einem chirurgischen Eingriff nur nach Rücksprache mit Ihrer Zahnärztin oder Ihrem Zahnarzt. Termine und Aufenthaltsdauer stehen erst nach der Untersuchung verbindlich fest.",
+    "sss": [
+      {"s": "Wie viele Tage sollte ich einplanen?", "c": "Das hängt von der Behandlung ab: für Bleaching oder Füllungen meist 1–2 Tage, für Veneers oder Zirkonkronen etwa 5–7 Tage, für Implantate zwei Aufenthalte. Planen Sie zusätzlich einen Puffertag ein. Die genaue Dauer ergibt sich bei der Untersuchung."},
+      {"s": "Kann ich meine Röntgenbilder vorab senden?", "c": "Fragen Sie die Praxis, ob sie vorhandene Röntgenbilder und Fotos vorab ansieht und wie Sie diese sicher übermitteln können. Eine solche Einschätzung ersetzt die Untersuchung nicht; häufig werden vor Ort aktuelle Aufnahmen angefertigt."},
+      {"s": "Kann ich direkt nach der Behandlung fliegen?", "c": "Nach Füllungen, Bleaching oder dem Einsetzen von Kronen in der Regel ja. Nach chirurgischen Eingriffen wie Implantation, Zahnentfernung oder Knochenaufbau sollten Sie in den ersten 24–48 Stunden nur nach Rücksprache mit Ihrer Zahnärztin oder Ihrem Zahnarzt fliegen."},
+      {"s": "Was ist, wenn ich zu Hause eine Kontrolle brauche?", "c": "Lassen Sie sich Befunde, Röntgenbilder und eine Übersicht der Behandlung mitgeben, damit eine Zahnärztin oder ein Zahnarzt in Ihrer Nähe weiterbehandeln kann. Klären Sie vor der Abreise, wie Sie die Praxis bei Fragen erreichen und ob Kontrollen aus der Ferne möglich sind."},
+      {"s": "In welcher Sprache findet die Behandlung statt?", "c": "Das hängt vom Team der Praxis ab. Fragen Sie vorab, in welchen Sprachen eine Verständigung möglich ist und ob bei Bedarf eine Dolmetscherin oder ein Dolmetscher organisiert werden kann. Wichtig ist, dass Sie Aufklärung und Behandlungsplan vollständig verstehen, bevor Sie zustimmen."}
+    ]
+  },
+  "ilkZiyaret": {
+    "baslik": "Was beim ersten Termin geschieht",
+    "adimlar": [
+      {"baslik": "Gespräch", "metin": "Sie schildern Ihr Anliegen, Ihre Beschwerden und Wünsche. Auch Allgemeinerkrankungen, Medikamente und Allergien werden besprochen."},
+      {"baslik": "Untersuchung im Mund", "metin": "Zähne, Zahnfleisch, Biss und Mundschleimhaut werden sorgfältig untersucht; vorhandene Füllungen und vorhandener Zahnersatz werden geprüft."},
+      {"baslik": "Röntgen, falls nötig", "metin": "Bei Bedarf werden Röntgenbilder oder ein 3D-Röntgen (DVT) angefertigt. Bringen Sie vorhandene Aufnahmen gern mit."},
+      {"baslik": "Plan, Dauer und Kosten", "metin": "Sie erfahren, welche Behandlung infrage kommt, welche Alternativen es gibt, wie lange sie dauert und mit welchen Kosten zu rechnen ist."}
+    ]
+  }
+}

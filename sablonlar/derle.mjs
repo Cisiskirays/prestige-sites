@@ -32,6 +32,15 @@ fs.mkdirSync(ORTAK, { recursive: true });
 const font = path.join(KOK, 'node_modules', '@fontsource-variable', 'host-grotesk', 'files');
 fs.copyFileSync(path.join(font, 'host-grotesk-latin-wght-normal.woff2'), path.join(ORTAK, 'host-grotesk-latin.woff2'));
 fs.copyFileSync(path.join(font, 'host-grotesk-latin-ext-wght-normal.woff2'), path.join(ORTAK, 'host-grotesk-latin-ext.woff2'));
+// v3 yazı tipleri: Onest (gövde, latin + kiril), Source Serif 4 (başlık, opsz), Noto Naskh / Noto Sans Arabic (Arapça)
+const FV = path.join(KOK, 'node_modules', '@fontsource-variable');
+for (const [paket, dosya, ad] of [
+  ['onest', 'onest-latin-wght-normal', 'onest-latin'], ['onest', 'onest-latin-ext-wght-normal', 'onest-latin-ext'],
+  ['onest', 'onest-cyrillic-wght-normal', 'onest-cyrillic'], ['onest', 'onest-cyrillic-ext-wght-normal', 'onest-cyrillic-ext'],
+  ['source-serif-4', 'source-serif-4-latin-opsz-normal', 'serif-latin'], ['source-serif-4', 'source-serif-4-latin-ext-opsz-normal', 'serif-latin-ext'],
+  ['source-serif-4', 'source-serif-4-cyrillic-opsz-normal', 'serif-cyrillic'], ['source-serif-4', 'source-serif-4-cyrillic-ext-opsz-normal', 'serif-cyrillic-ext'],
+  ['noto-naskh-arabic', 'noto-naskh-arabic-arabic-wght-normal', 'naskh-arabic'], ['noto-sans-arabic', 'noto-sans-arabic-arabic-wght-normal', 'sans-arabic'],
+]) fs.copyFileSync(path.join(FV, paket, 'files', dosya + '.woff2'), path.join(ORTAK, ad + '.woff2'));
 
 const varlik = {};
 async function turVarligi(tur) {
@@ -42,8 +51,22 @@ async function turVarligi(tur) {
   const ad = `${tur}.${createHash('sha1').update(kod).digest('hex').slice(0, 10)}.js`;
   fs.writeFileSync(path.join(CIKTI, '_v2', ad), kod);
   const css = (await esbuild.transform(fs.readFileSync(path.join(dir, 'stil.css'), 'utf8'), { loader: 'css', minify: true })).code;
-  const { sayfa, kaldirildi } = await import(path.join(dir, 'sayfa.mjs').replace(/\\/g, '/').replace(/^([A-Z]):/, 'file:///$1:'));
-  return (varlik[tur] = { js: '/_v2/' + ad, css, sayfa, kaldirildi, dir });
+  const { sayfa, sayfalar, kaldirildi, sablonGorselleri } = await import(path.join(dir, 'sayfa.mjs').replace(/\\/g, '/').replace(/^([A-Z]):/, 'file:///$1:'));
+  // Şablonun sabit görselleri (öncesi/sonrası, tedavi görselleri): her sitede aynı, bir kez işlenir
+  const sablon = {};
+  if (sablonGorselleri) {
+    const hedef = path.join(CIKTI, '_v2', tur, 'g');
+    fs.mkdirSync(hedef, { recursive: true });
+    for (const [ad, dosya] of Object.entries(sablonGorselleri())) {
+      const kaynak = path.join(KOK, dosya);
+      if (!fs.existsSync(kaynak)) { console.warn('  şablon görseli yok:', dosya); continue; }
+      const orj = fs.readFileSync(kaynak);
+      const m = await sharp(orj).metadata();
+      const f = { url: 'sablon:' + ozet(orj.toString('base64')), orj, w: m.width, h: m.height };
+      sablon[ad] = { yol: `/_v2/${tur}/g/${ad}`, ...(await surumler(f, hedef, ad, [480, 800, 1200], 72)) };
+    }
+  }
+  return (varlik[tur] = { js: '/_v2/' + ad, css, sayfa, sayfalar, kaldirildi, dir, sablon });
 }
 
 // --- görsel işleme ---
@@ -84,7 +107,7 @@ async function aday(url) {
 
 async function surumler(f, hedefDir, ad, genislikler, kalite) {
   const gs = genislikler.filter((g) => g <= f.w);
-  if (!gs.length) gs.push(f.w);
+  if (!gs.length || (gs[gs.length - 1] < f.w && f.w < genislikler[genislikler.length - 1])) gs.push(f.w);
   await Promise.all(gs.map(async (g) => {
     const b = await onbellekli(`${f.url}|${g}|${kalite}`, () => sharp(f.orj).rotate().resize({ width: g }).webp({ quality: kalite, effort: 4 }).toBuffer());
     fs.writeFileSync(path.join(hedefDir, `${ad}-${g}.webp`), b);
@@ -130,21 +153,38 @@ for (const dosya of jsonlar) {
       sonuc.push({ slug: i.slug, durum: 'kaldirildi' });
       continue;
     }
-    const adaylar = (await Promise.all((i.fotograflar || []).slice(0, 12).map((f) => aday(f.url)))).filter(Boolean);
-    // hero: en geniş yatay; ötekiler Google sırasıyla, en çok 8
-    const yatay = adaylar.filter((a) => a.oran >= 1.2).sort((a, b) => b.w - a.w);
-    const hero = yatay[0] || adaylar[0] || null;
-    const secili = hero ? [hero, ...adaylar.filter((a) => a !== hero)].slice(0, 9) : [];
+    const tumu = await Promise.all((i.fotograflar || []).slice(0, 12).map((f) => aday(f.url)));
+    const adaylar = tumu.filter(Boolean);
+    let secili;
+    if (i.fotoDuzen) {
+      // Elle düzen (isletmeler/<slug>.json): hero + sıralı galeri (dış → karşılama → muayene → ekipman → ekip) + kliniğin vakaları
+      const d = i.fotoDuzen;
+      const al = (x, rol) => (x && tumu[x.i] ? { ...tumu[x.i], tur: rol === 'vaka' ? 'vaka' : x.t || 'diger', odak: x.o || null, rol } : null);
+      secili = [al(d.hero, 'hero'), ...(d.galeri || []).map((x) => al(x, 'galeri')), ...(d.vaka || []).map((x) => al(x, 'vaka'))].filter(Boolean);
+    } else {
+      // hero: en geniş yatay; ötekiler Google sırasıyla, en çok 8
+      const yatay = adaylar.filter((a) => a.oran >= 1.2).sort((a, b) => b.w - a.w);
+      const hero = yatay[0] || adaylar[0] || null;
+      secili = hero ? [hero, ...adaylar.filter((a) => a !== hero)].slice(0, 9).map((a, k) => ({ ...a, rol: k ? 'galeri' : 'hero', tur: 'diger' })) : [];
+    }
     const fotolar = await Promise.all(secili.map(async (f, k) => {
       const ad = 'f' + (k + 1);
       const s = await surumler(f, path.join(hedef, 'g'), ad, k === 0 ? [640, 960, 1440, 1920, 2400] : [480, 800, 1200, 1600], k === 0 ? 68 : 70);
-      return { yol: `/${i.slug}/g/${ad}`, oran: f.oran, ...s };
+      return { yol: `/${i.slug}/g/${ad}`, oran: f.oran, rol: f.rol, tur: f.tur, odak: f.odak, ...s };
     }));
-    const atm1 = await atmosfer(v.dir, 'atmosfer-1', secili[1] || secili[0], path.join(hedef, 'g'), i.slug);
-    const atm2 = await atmosfer(v.dir, 'atmosfer-2', secili[2] || secili[0], path.join(hedef, 'g'), i.slug);
-    const heroYedek = hero ? null : await atmosfer(v.dir, 'hero-yedek', null, path.join(hedef, 'g'), i.slug);
-    const html = v.sayfa(i, { fotolar, atmosfer: atm1, atmosfer2: atm2, heroYedek, css: v.css, js: v.js });
-    fs.writeFileSync(path.join(hedef, 'index.html'), html);
+    if (v.sayfalar) {
+      // v3: çok sayfa, çok dil — her biri <slug>/<yol>index.html
+      for (const s of v.sayfalar(i, { fotolar, css: v.css, js: v.js, sablon: v.sablon })) {
+        fs.mkdirSync(path.join(hedef, s.yol), { recursive: true });
+        fs.writeFileSync(path.join(hedef, s.yol, 'index.html'), s.html);
+      }
+    } else {
+      const hero = secili[0];
+      const atm1 = await atmosfer(v.dir, 'atmosfer-1', secili[1] || secili[0], path.join(hedef, 'g'), i.slug);
+      const atm2 = await atmosfer(v.dir, 'atmosfer-2', secili[2] || secili[0], path.join(hedef, 'g'), i.slug);
+      const heroYedek = hero ? null : await atmosfer(v.dir, 'hero-yedek', null, path.join(hedef, 'g'), i.slug);
+      fs.writeFileSync(path.join(hedef, 'index.html'), v.sayfa(i, { fotolar, atmosfer: atm1, atmosfer2: atm2, heroYedek, css: v.css, js: v.js }));
+    }
     sonuc.push({ slug: i.slug, durum: 'tamam', foto: `${fotolar.length}/${(i.fotograflar || []).length}`, sn: ((Date.now() - t) / 1000).toFixed(1) });
   } catch (e) {
     sonuc.push({ slug: i?.slug || dosya, durum: 'HATA', mesaj: e.message });

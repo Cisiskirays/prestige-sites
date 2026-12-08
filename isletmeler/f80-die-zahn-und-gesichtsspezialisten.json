@@ -199,5 +199,39 @@
   "kaynak": {
     "girdi": "https://www.google.com/maps/search/?api=1&query=F80+Die+Zahn-+und+Gesichtsspezialisten+Friedrichstra%C3%9Fe+80+Berlin",
     "cekim": "2026-12-07T23:02:46.361Z"
+  },
+  "fotoDuzen": {
+    "hero": {
+      "i": 2,
+      "t": "resepsiyon",
+      "o": "50% 55%"
+    },
+    "galeri": [
+      {
+        "i": 9,
+        "t": "dis",
+        "o": "50% 50%"
+      },
+      {
+        "i": 10,
+        "t": "resepsiyon",
+        "o": "50% 45%"
+      },
+      {
+        "i": 0,
+        "t": "resepsiyon",
+        "o": "50% 60%"
+      },
+      {
+        "i": 3,
+        "t": "resepsiyon",
+        "o": "50% 60%"
+      },
+      {
+        "i": 5,
+        "t": "diger",
+        "o": "50% 45%"
+      }
+    ]
   }
 }

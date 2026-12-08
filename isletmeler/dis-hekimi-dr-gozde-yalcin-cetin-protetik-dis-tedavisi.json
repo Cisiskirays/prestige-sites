@@ -195,5 +195,49 @@
   "kaynak": {
     "girdi": "https://www.google.com/maps/search/?api=1&query=Di%C5%9F%20Hekimi%20Dr.G%C3%B6zde%20Yal%C3%A7%C4%B1n%20%C3%87etin%20%7C%20Protetik%20Di%C5%9F%20Tedavisi%20Uzman%C4%B1",
     "cekim": "2026-12-08T11:48:51.222Z"
+  },
+  "fotoDuzen": {
+    "hero": {
+      "i": 0,
+      "t": "resepsiyon",
+      "o": "50% 45%"
+    },
+    "galeri": [
+      {
+        "i": 3,
+        "t": "dis",
+        "o": "50% 50%"
+      },
+      {
+        "i": 1,
+        "t": "resepsiyon",
+        "o": "50% 55%"
+      },
+      {
+        "i": 5,
+        "t": "resepsiyon",
+        "o": "50% 55%"
+      },
+      {
+        "i": 2,
+        "t": "muayene",
+        "o": "50% 55%"
+      },
+      {
+        "i": 4,
+        "t": "muayene",
+        "o": "50% 50%"
+      },
+      {
+        "i": 8,
+        "t": "ekipman",
+        "o": "50% 35%"
+      }
+    ],
+    "vaka": [
+      {
+        "i": 7
+      }
+    ]
   }
 }

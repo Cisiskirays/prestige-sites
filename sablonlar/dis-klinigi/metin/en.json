@@ -1,0 +1,695 @@
+{
+  "dil": "en",
+  "ui": {
+    "dilAdi": "English",
+    "tur": "Dental clinic",
+    "bant": "Demo — a design proposal prepared by Galzura for {ad}. This is not the clinic's official website.",
+    "atla": "Skip to content",
+    "menuAnasayfa": "Home",
+    "menuTedaviler": "Treatments",
+    "menuOncesonra": "Before / After",
+    "menuKlinik": "Clinic",
+    "menuUluslararasi": "International patients",
+    "menuIletisim": "Contact",
+    "menuAc": "Open menu",
+    "menuKapat": "Close menu",
+    "dilSecici": "Choose language",
+    "randevu": "Book an appointment",
+    "ara": "Call",
+    "yol": "Directions",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "web": "Website",
+    "yeniSekme": "opens in a new tab",
+    "tekerAc": "Open contact options",
+    "tekerKapat": "Close contact options",
+    "tekerBaslik": "Get in touch",
+    "tekerIpucu": "Slide your finger to an option and release",
+    "tekerAraEylem": "Call now",
+    "tekerWaEylem": "Send a message",
+    "tekerIgEylem": "View profile",
+    "tekerYolEylem": "Open in Maps",
+    "tekerRandevuEylem": "Appointment page",
+    "googleYorum": "{n} Google reviews",
+    "puanEtiket": "Google rating",
+    "yildiz": "{n} out of 5 stars",
+    "acik": "Open now",
+    "kapali": "Closed now",
+    "kadar": "Closes at {s}",
+    "kapaliGun": "Closed",
+    "tumGun": "Open 24 hours",
+    "gunler": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "adres": "Address",
+    "telefon": "Phone",
+    "saatler": "Opening hours",
+    "haritadaAc": "Open in Google Maps",
+    "haritaAlt": "Map showing the location of {ad}",
+    "fotoAlt": "{ad} — a view of the clinic",
+    "heroUst": "Dental clinic · {sehir}",
+    "heroAlt": "Calm, planned dentistry in which every step, from the first examination to aftercare, is discussed with you in advance.",
+    "giris": "{n} patients have reviewed {ad} on Google, with an average rating of {puan}. Below you will find the treatments, how each one works and the easiest way to get in touch.",
+    "girisVerisiz": "Below you will find the treatments at {ad}, how each one works and the ways to get in touch.",
+    "tedavilerBaslik": "What each treatment involves",
+    "tedavilerGiris": "Each treatment page sets out the process, typical duration, aftercare and the questions patients ask most often.",
+    "tumTedaviler": "All treatments",
+    "detay": "Details",
+    "grupEstetik": "Cosmetic",
+    "grupRestoratif": "Restorative",
+    "grupOrtodonti": "Orthodontics",
+    "grupCocuk": "Children",
+    "tedavilerSayfaBaslik": "Dental treatments",
+    "tedavilerSayfaGiris": "The pages below describe how each treatment usually works, how long it tends to take and what aftercare involves. Your own plan is drawn up at the examination, based on your teeth, your general health and what you would like to achieve.",
+    "oncesonraBaslik": "Before and after",
+    "oncesonraGiris": "These images show the kind of change a treatment typically brings. Every mouth is different, so your own result depends on your teeth, your gums and the plan agreed at the examination.",
+    "oncesonraSayfaBaslik": "Before and after: illustrative examples",
+    "temsili": "Illustrative example",
+    "temsiliUzun": "Illustrative example; not an actual patient result. You can ask to see the clinic's own cases at your examination.",
+    "oncesi": "Before",
+    "sonrasi": "After",
+    "karsilastir": "Drag to compare before and after",
+    "tumu": "All",
+    "hazirlaniyor": "Image in preparation",
+    "klinikBaslik": "Inside the clinic",
+    "klinikGiris": "A look at the rooms where you are welcomed, examined and treated.",
+    "klinikSayfaBaslik": "The clinic and team",
+    "klinikSayfaGiris": "This page shows the clinic's premises and explains what happens at a first visit. If you have questions about the team or the equipment, you are welcome to ask the clinic directly.",
+    "fotoDis": "Exterior and entrance",
+    "fotoResepsiyon": "Reception and waiting area",
+    "fotoMuayene": "Examination room",
+    "fotoEkipman": "Equipment",
+    "fotoEkip": "Team",
+    "fotoDiger": "Around the clinic",
+    "buyut": "View full screen",
+    "kapat": "Close",
+    "onceki": "Previous",
+    "sonraki": "Next",
+    "yorumlarBaslik": "In patients' own words",
+    "tumYorumlar": "Read all reviews on Google",
+    "yorumKaynak": "Reviews are quoted from Google; names have been shortened.",
+    "uluslararasiKisa": "Coming from abroad",
+    "uluslararasiKisaGiris": "If you are planning treatment from another country, see how many trips each treatment usually needs and what to ask the clinic before you book your flights.",
+    "ziyaretBaslik": "Visit",
+    "iletisimSayfaBaslik": "Contact and appointments",
+    "iletisimGiris": "Call or send a WhatsApp message to request an appointment. The address, opening hours and directions are on this page as well.",
+    "randevuNasil": "How to book an appointment",
+    "randevuAdim1": "Call or send a WhatsApp message; describe your concern and the days that suit you.",
+    "randevuAdim2": "The clinic will offer you an examination time; bring any previous X-rays you have.",
+    "randevuAdim3": "At the examination, your treatment plan, timing and fee are agreed together with you.",
+    "formBaslik": "Appointment request via WhatsApp",
+    "formAciklama": "Your details are not stored on this website; the message is only sent through WhatsApp once you confirm it.",
+    "formAd": "Your name",
+    "formTedavi": "Treatment you are interested in",
+    "formTedaviSec": "Select (optional)",
+    "formZaman": "Days and times that suit you",
+    "formNot": "Your note",
+    "formGonder": "Prepare the message in WhatsApp",
+    "formMesaj": "Hello, I would like to book an appointment.",
+    "sssBaslik": "Frequently asked questions",
+    "nedirBaslik": "{tedavi} explained",
+    "kimlerBaslik": "Who is it suitable for?",
+    "kimlerUygun": "Usually suitable",
+    "kimlerDikkat": "Talk to your dentist first",
+    "surecBaslik": "The treatment, step by step",
+    "sureBaslik": "Duration and appointments",
+    "seansEtiket": "Appointments",
+    "toplamEtiket": "Total time",
+    "anesteziEtiket": "Anaesthesia",
+    "isBasiEtiket": "Back to daily life",
+    "seyahatEtiket": "If you are travelling from abroad",
+    "sonrasiBaslik": "Aftercare",
+    "ilgiliBaslik": "Related treatments",
+    "fiyatNotu": "The fee is confirmed at the examination, together with your treatment plan.",
+    "planNotu": "The timings here are general information; your own plan is drawn up at the examination.",
+    "ctaBaslik": "Choose a day for your examination",
+    "ctaGiris": "Call or send a message, and the clinic will suggest a time for your first examination.",
+    "anaSayfayaDon": "Back to the home page",
+    "altNot": "This page is a design proposal and does not collect any data.",
+    "tasarim": "Design proposal",
+    "aciklama": "{ad}{sehir}: treatments, step-by-step guides, before and after, patient reviews, opening hours and directions.",
+    "kaldirildi": "This page is no longer available.",
+    "kirintiAnasayfa": "Home",
+    "yukari": "Back to top"
+  },
+  "tedaviler": {
+    "implant": {
+      "ad": "Dental implants",
+      "baslik": "Dental implants: a new root for a missing tooth",
+      "ozet": "A small post placed in the jawbone takes the place of a missing tooth's root and supports a new crown.",
+      "giris": "An implant replaces the root of a missing tooth and carries a crown that looks and works much like a natural tooth. Treatment usually takes 3–6 months, because the bone needs time to bond with the implant.",
+      "nedir": [
+        "A dental implant is a small screw-shaped post, usually made of titanium, that is placed in the jawbone where a tooth is missing. Over the following months the bone grows tightly around it, a process called osseointegration. Once it is stable, a crown is attached on top, so the new tooth is anchored in the bone rather than resting on the gum or relying on the neighbouring teeth.",
+        "Implants can replace a single tooth, several teeth or, with a bridge or denture attached, a whole arch. Before anything is placed, the bone is assessed with a 3D scan (CBCT). If there is not enough bone, a graft may be needed, which can extend treatment to around 6–9 months.",
+        "With good daily cleaning, regular check-ups and no heavy smoking, implants can last for many years. Like natural teeth, they need looking after: inflammation of the gum and bone around an implant (peri-implantitis) is one of the main risks over time."
+      ],
+      "uygun": [
+        "Adults missing one or more teeth who would prefer not to wear a removable denture",
+        "People with enough jawbone, or whose bone can be rebuilt with a graft",
+        "Those who do not want healthy neighbouring teeth reduced for a bridge",
+        "Denture wearers looking for a more stable fit with implant support",
+        "People in good general health who can keep up daily cleaning and check-ups"
+      ],
+      "dikkat": [
+        "Diabetes that is not well controlled, as it can slow healing",
+        "Heavy smoking, which raises the risk of the implant not bonding with the bone",
+        "Previous radiotherapy to the head or neck",
+        "Pregnancy, or medication for bone conditions such as bisphosphonates"
+      ],
+      "adimlar": [
+        { "baslik": "Examination and 3D scan", "metin": "Your mouth is examined and a 3D scan (CBCT) is taken to measure the bone and plan the position, length and angle of the implant.", "zaman": "Day 1" },
+        { "baslik": "Extraction or bone graft if needed", "metin": "If a damaged tooth is still in place, it may be removed first. Where the bone is too thin, a graft can rebuild it, sometimes in the same session as the implant.", "zaman": "If needed" },
+        { "baslik": "Placing the implant", "metin": "Under local anaesthesia, the implant is placed in the bone. This usually takes 30–60 minutes per implant, and most people return to their normal routine the next day.", "zaman": "Days 1–3" },
+        { "baslik": "Healing", "metin": "The bone bonds with the implant over 2–6 months. Where needed, a temporary tooth fills the gap during this time.", "zaman": "2–6 months" },
+        { "baslik": "Impression or digital scan", "metin": "Once the implant is stable, an impression or intraoral scan is taken so the crown can be made to fit your bite and match your other teeth.", "zaman": "After healing" },
+        { "baslik": "Fitting the crown and check-up", "metin": "The crown is fitted, the bite is checked and adjusted, and you are shown how to clean around the implant. Regular check-ups follow.", "zaman": "A few days later" }
+      ],
+      "seans": "3–5 appointments",
+      "toplam": "3–6 months (6–9 with a graft)",
+      "anestezi": "Local (ask about sedation)",
+      "isBasi": "Usually the next day",
+      "seyahat": "Most patients need two trips: the first of 3–5 days for the implant, and a second of 5–7 days around 3–6 months later for the crown. Immediate loading is sometimes possible; this is decided at the examination.",
+      "sonrasi": [
+        "Avoid hot drinks and chewing on the treated side until the anaesthetic has worn off",
+        "Some swelling and tenderness for a few days is normal; a cold compress and the advised painkillers help",
+        "Do not smoke during healing, as it interferes with the bond between bone and implant",
+        "Keep the area clean as instructed, rinsing gently during the first days",
+        "Clean around the implant every day with a toothbrush and interdental brushes or floss",
+        "Attend regular check-ups so the gum and bone around the implant can be monitored"
+      ],
+      "sss": [
+        { "s": "Does implant surgery hurt?", "c": "The area is numbed with local anaesthesia, so most people feel pressure rather than pain during the procedure. Afterwards there may be soreness and swelling for a few days, which is usually managed with ordinary painkillers. If you are anxious, ask the clinic whether sedation is available." },
+        { "s": "How long does an implant last?", "c": "With good daily cleaning, regular check-ups and no smoking, implants can last for many years. How long depends on your oral hygiene, general health and bite. The crown on top may need replacing at some point because of normal wear." },
+        { "s": "Can I have a fixed tooth on the same day?", "c": "In some cases a temporary tooth can be attached to the implant on the day it is placed, known as immediate loading. This depends on the quality of the bone and how firmly the implant sits, and is decided at the examination. The final crown is usually fitted after healing." },
+        { "s": "Am I too old, or too young, for implants?", "c": "There is no upper age limit as such; general health and bone condition matter more than age. Implants are not usually placed until the jaw has finished growing, generally from around 18. Your medical history is reviewed before treatment is recommended." },
+        { "s": "Can I have implants if I smoke?", "c": "Smoking does not automatically rule out implants, but it increases the risk of slow healing and of the implant not bonding with the bone. Dentists usually advise stopping, or at least cutting down considerably, before surgery and throughout the healing period." }
+      ],
+      "gorselAlt": "Before and after dental implant treatment, illustrative example"
+    },
+    "zirkonyum": {
+      "ad": "Zirconia crowns",
+      "baslik": "Zirconia crowns and bridges for damaged teeth",
+      "ozet": "A tooth-coloured crown that covers and protects a damaged or heavily filled tooth, or replaces a gap as part of a bridge.",
+      "giris": "Zirconia and porcelain crowns cover the whole visible part of a tooth to restore its shape, strength and colour. In most cases treatment is completed within 5–7 days.",
+      "nedir": [
+        "A crown is a cap made to fit over a prepared tooth. Zirconia is a strong, tooth-coloured ceramic; it can be used on its own or layered with porcelain for a more translucent finish at the front of the mouth. Because there is no metal inside, there is no grey line that could show at the gum edge.",
+        "Crowns are used for teeth that are broken, heavily filled, badly discoloured or weakened after root canal treatment. Several crowns joined together form a bridge, which can replace a missing tooth by resting on the teeth either side of the gap.",
+        "To make room for the crown, the tooth is reduced by a measured amount, which cannot be undone. With good care, zirconia crowns commonly last 10–15 years or more, depending on your bite, oral hygiene and regular check-ups."
+      ],
+      "uygun": [
+        "Teeth that are cracked, broken or worn down",
+        "Teeth with large old fillings that have become weak",
+        "Teeth that have had root canal treatment and need protection",
+        "Strongly discoloured teeth that whitening cannot improve enough",
+        "Replacing a missing tooth with a bridge supported by neighbouring teeth"
+      ],
+      "dikkat": [
+        "Grinding or clenching at night; a night guard is usually recommended",
+        "Untreated gum disease, which should be treated before crowns are made",
+        "Very little healthy tooth structure left, which may call for a different approach"
+      ],
+      "adimlar": [
+        { "baslik": "Examination and planning", "metin": "Your teeth and gums are examined, X-rays are taken, and the colour and shape of the new crowns are discussed and planned.", "zaman": "Day 1" },
+        { "baslik": "Preparation and impression", "metin": "Under local anaesthesia the teeth are shaped, then an impression or digital scan is taken. Temporary crowns protect the teeth in the meantime.", "zaman": "Days 1–2" },
+        { "baslik": "Try-in", "metin": "The crowns are tried in to check the fit, bite, shape and colour. This is the moment to say if anything does not feel or look right.", "zaman": "Days 3–5" },
+        { "baslik": "Cementing", "metin": "Once you and the dentist are satisfied, the crowns are cemented in place and the bite is fine-tuned.", "zaman": "Days 5–7" },
+        { "baslik": "Check-up", "metin": "A short follow-up checks the gums and bite. After that, regular check-ups and professional cleaning are advised.", "zaman": "Before you leave" }
+      ],
+      "seans": "2–3 (sometimes 4)",
+      "toplam": "5–7 days",
+      "anestezi": "Local anaesthesia",
+      "isBasi": "Same day",
+      "seyahat": "Usually a single trip of 5–7 days covers preparation, try-in and fitting. The exact schedule is confirmed at the examination, so ask the clinic before booking your return flight.",
+      "sonrasi": [
+        "Wait until the numbness wears off before eating or having hot drinks",
+        "Some sensitivity to hot and cold for a few days is common and usually settles",
+        "Brush twice a day and clean between the teeth and under bridges with floss or interdental brushes",
+        "Avoid biting very hard objects such as ice, nutshells or bottle caps",
+        "Wear a night guard if you have been advised to",
+        "Have check-ups and professional cleaning every 6 months"
+      ],
+      "sss": [
+        { "s": "Zirconia or metal-supported porcelain: what is the difference?", "c": "Metal-supported porcelain crowns have a metal core under the porcelain, which lets less light through and can show as a grey line if the gum recedes. Zirconia contains no metal, is very strong and looks more natural, particularly at the front. Your dentist will suggest the material that suits each tooth." },
+        { "s": "Do my teeth need to be reduced?", "c": "Yes. A crown covers the tooth on all sides, so a layer of tooth is removed to make space for it; the amount depends on the material and the tooth. This is not reversible, which is why the plan is discussed in detail before preparation begins." },
+        { "s": "Will the colour of a zirconia crown change?", "c": "Ceramic crowns resist staining well and keep their colour over the years. Your natural teeth, however, can darken with time or lighten with whitening, so if you are considering whitening, it is usually done before the crown shade is chosen." },
+        { "s": "Will my teeth be sensitive afterwards?", "c": "Some sensitivity to hot and cold is common for a few days to a couple of weeks after preparation, and it usually fades on its own. If it persists, or if you feel pain when biting, contact the clinic so the crown and bite can be checked." },
+        { "s": "How long do zirconia crowns last?", "c": "With good oral hygiene and regular check-ups, zirconia crowns commonly last 10–15 years or more. How long they last depends on your bite, any grinding habit and the health of the gum and tooth underneath. No restoration lasts indefinitely, so periodic checks matter." }
+      ],
+      "gorselAlt": "Before and after zirconia crown treatment, illustrative example"
+    },
+    "lamina": {
+      "ad": "Veneers",
+      "baslik": "Veneers: a thin new front surface for your teeth",
+      "ozet": "Thin porcelain or composite shells bonded to the front of the teeth to change their colour, shape or proportions.",
+      "giris": "Veneers are thin layers of porcelain or composite bonded to the front surface of the teeth. They can improve colour, shape and small gaps, and treatment is usually completed in 5–7 days.",
+      "nedir": [
+        "A veneer covers only the visible front surface of a tooth. Porcelain veneers, often made from glass ceramics such as e.max, are produced in a laboratory and resist staining well. Composite veneers are built up directly on the tooth in resin; they are quicker to place but can stain and chip more easily over time.",
+        "To make room for a porcelain veneer, a thin layer of enamel, usually 0.3–0.7 mm, is removed from the front of the tooth. This cannot be undone: once a tooth has been prepared, it will always need a veneer or another restoration.",
+        "Veneers suit teeth that are healthy but discoloured, chipped, worn or slightly uneven. They are not a substitute for orthodontics where teeth are significantly crowded, and their colour does not change with whitening."
+      ],
+      "uygun": [
+        "Discolouration that whitening cannot improve enough",
+        "Chipped, worn or slightly uneven front teeth",
+        "Small gaps between the front teeth",
+        "Teeth that look too short or out of proportion with the smile",
+        "People with healthy gums and good daily oral hygiene"
+      ],
+      "dikkat": [
+        "Significant crowding, which may need orthodontic treatment first",
+        "Grinding or clenching, which can crack or loosen veneers",
+        "Gum disease, which should be treated beforehand",
+        "Very small or very short teeth, which may not support veneers well"
+      ],
+      "adimlar": [
+        { "baslik": "Examination and smile analysis", "metin": "Your teeth, gums and bite are examined, photographs are taken, and the shape and colour you would like are discussed.", "zaman": "Day 1" },
+        { "baslik": "Preparation and impression", "metin": "Under local anaesthesia, a thin layer of enamel is removed and an impression or scan is taken. Temporary veneers can be fitted while the final ones are made.", "zaman": "Days 1–2" },
+        { "baslik": "Try-in", "metin": "The veneers are tried in so you can see the fit, shape and shade before they are bonded.", "zaman": "Days 3–5" },
+        { "baslik": "Bonding", "metin": "Each veneer is bonded to the tooth with a dental adhesive that is hardened with light. The bite is checked and the edges are polished.", "zaman": "Days 5–7" },
+        { "baslik": "Check-up", "metin": "A short check of the gums and bite. You are shown how to clean around the veneers and told when to return.", "zaman": "Before you leave" }
+      ],
+      "seans": "2–3 appointments",
+      "toplam": "5–7 days",
+      "anestezi": "Local anaesthesia",
+      "isBasi": "Same day",
+      "seyahat": "In most cases veneers are completed in a single trip of 5–7 days. The exact schedule is set at the examination, so ask the clinic before booking your return flight.",
+      "sonrasi": [
+        "Avoid biting directly into very hard foods, and do not use your teeth to open packaging",
+        "Brush twice a day with a low-abrasion toothpaste and clean between the teeth daily",
+        "Tea, coffee and red wine stain composite veneers more readily than porcelain",
+        "Wear a night guard if you grind or clench your teeth",
+        "Have check-ups every 6 months so the edges and gums can be checked"
+      ],
+      "sss": [
+        { "s": "What is the difference between veneers and zirconia crowns?", "c": "A veneer covers only the front surface of a tooth, so less tooth is removed. A crown covers the whole tooth and is chosen when a tooth is weakened, heavily filled or broken. Which one suits you depends on the condition of each tooth." },
+        { "s": "Do the teeth need to be filed down?", "c": "For porcelain veneers, a thin layer of enamel, usually 0.3–0.7 mm, is removed from the front of the tooth, and this is irreversible. With composite veneers, little or no reduction is sometimes needed. Your dentist will explain what applies to your teeth." },
+        { "s": "Composite or porcelain veneers?", "c": "Porcelain veneers resist staining well and keep their shine for longer. Composite veneers are made directly on the tooth and are easier to repair, but they discolour and chip more readily. The right choice depends on your teeth, your bite and your expectations." },
+        { "s": "How long do veneers last?", "c": "Porcelain veneers can last many years with good care; composite veneers usually need polishing, repair or replacement sooner. How long they last depends on your bite, habits such as grinding, and regular check-ups." },
+        { "s": "Can veneers be whitened later?", "c": "No. Whitening gel does not change the colour of porcelain or composite. If you would like your other teeth to be lighter, whitening is usually done first, and the veneer shade is then matched to the new colour." }
+      ],
+      "gorselAlt": "Before and after veneer treatment, illustrative example"
+    },
+    "beyazlatma": {
+      "ad": "Teeth whitening",
+      "baslik": "Teeth whitening, supervised by a dentist",
+      "ozet": "A peroxide gel lightens the natural colour of the teeth, either in a single clinic session or at home with custom trays.",
+      "giris": "Professional whitening lightens the natural shade of your teeth with a peroxide gel under a dentist's supervision. It can be done in a single clinic session or at home over 1–2 weeks.",
+      "nedir": [
+        "Whitening works by applying a peroxide gel that breaks down stains within the tooth. In the clinic, the gel is applied in a session of around 60–90 minutes, sometimes with a light. At home, you wear custom-made trays with a gel prescribed by the dentist for 1–2 weeks, following their instructions.",
+        "Whitening only changes natural tooth structure. Fillings, crowns and veneers keep their original colour, so they may need replacing afterwards if they no longer match. The result typically lasts 1–3 years, depending on habits such as coffee, tea, red wine and smoking.",
+        "Before whitening, the dentist checks for decay, leaking fillings and gum problems, which should be treated first. A professional clean beforehand also helps the gel work more evenly."
+      ],
+      "uygun": [
+        "Adults with healthy teeth and gums who would like a lighter shade",
+        "Yellowing from age, coffee, tea or smoking",
+        "People with few or no fillings, crowns or veneers on the front teeth",
+        "Anyone planning crowns or veneers who wants to lighten their natural teeth first"
+      ],
+      "dikkat": [
+        "Under 18, pregnant or breastfeeding: whitening is postponed",
+        "Untreated decay, gum disease or exposed roots",
+        "Teeth that are already sensitive",
+        "Fillings, crowns or veneers on visible teeth, which will not change colour"
+      ],
+      "adimlar": [
+        { "baslik": "Check-up and shade recording", "metin": "Your teeth and gums are checked, your current shade is recorded and the dentist explains what result is realistic for you.", "zaman": "Day 1" },
+        { "baslik": "Protecting the gums", "metin": "For in-clinic whitening, the gums are covered with a protective barrier so that only the teeth come into contact with the gel.", "zaman": "Day 1" },
+        { "baslik": "Applying the gel", "metin": "The whitening gel is applied in several rounds over around 60–90 minutes, sometimes activated with a light.", "zaman": "60–90 minutes" },
+        { "baslik": "Or whitening at home", "metin": "Alternatively, custom trays are made from an impression or scan and you whiten at home for 1–2 weeks, with the dentist following your progress.", "zaman": "1–2 weeks" },
+        { "baslik": "New shade and advice", "metin": "The new shade is compared with the starting point, and you are given advice on avoiding staining during the first 48 hours.", "zaman": "End of treatment" }
+      ],
+      "seans": "1 in clinic, or home trays",
+      "toplam": "60–90 min, or 1–2 weeks at home",
+      "anestezi": "Not needed",
+      "isBasi": "Same day",
+      "seyahat": "In-clinic whitening fits into a stay of 1–2 days. If you prefer home trays, ask the clinic whether they can be made during your visit and how your progress is followed once you are home.",
+      "sonrasi": [
+        "For 48 hours, avoid coffee, tea, red wine, cola and other strongly coloured food and drink",
+        "Do not smoke for at least 48 hours; cutting down for longer helps the result last",
+        "Temporary sensitivity is common and usually settles within a few days",
+        "A toothpaste for sensitive teeth can help if sensitivity bothers you",
+        "Keep the result with good brushing, regular cleaning and top-ups if your dentist advises them"
+      ],
+      "sss": [
+        { "s": "Does whitening damage the enamel?", "c": "When carried out or supervised by a dentist with suitable products and timings, whitening does not damage healthy enamel. Temporary sensitivity and mild gum irritation can occur and usually pass within a few days." },
+        { "s": "How long does the result last?", "c": "Typically 1–3 years, depending on your habits. Coffee, tea, red wine and smoking make teeth darken again more quickly. Some people have occasional top-up treatments, as advised by their dentist." },
+        { "s": "Will my fillings and crowns whiten too?", "c": "No. Whitening gel only changes natural tooth structure. Fillings, crowns and veneers keep their colour, so visible ones may look darker than the surrounding teeth afterwards and may need replacing to match." },
+        { "s": "Is whitening suitable for everyone?", "c": "It is postponed for under-18s and during pregnancy and breastfeeding. Decay, gum problems and very sensitive teeth should be addressed first. Some types of discolouration respond less well, and the dentist will tell you what to expect before you start." },
+        { "s": "In-clinic or home whitening: which should I choose?", "c": "Both use a peroxide gel under a dentist's supervision. In-clinic whitening is done in one session of around 60–90 minutes; home whitening with custom trays works more gradually over 1–2 weeks. Your dentist can help you choose based on your teeth and your schedule." }
+      ],
+      "gorselAlt": "Before and after teeth whitening, illustrative example"
+    },
+    "ortodonti": {
+      "ad": "Braces and aligners",
+      "baslik": "Braces and clear aligners for straighter teeth",
+      "ozet": "Fixed braces or clear aligners gradually move teeth into a better position, for children, teenagers and adults.",
+      "giris": "Orthodontic treatment moves teeth gradually with fixed braces or clear aligners to improve alignment and bite. Most treatments take 12–24 months, and adults can be treated as well as children.",
+      "nedir": [
+        "Fixed braces use small metal or tooth-coloured ceramic brackets bonded to the teeth and joined by a wire, which is adjusted at regular check-ups. Clear aligners are a series of removable transparent trays, each moving the teeth a little further; they are worn 20–22 hours a day and changed every 1–2 weeks.",
+        "Treatment usually takes 12–24 months, while mild cases may take 6–12 months. Afterwards, teeth tend to drift back, so a retainer, either removable or a thin wire fixed behind the teeth, is worn for a long time to hold the result.",
+        "Straighter teeth are easier to clean and can share biting forces more evenly. Orthodontic treatment is also sometimes recommended before veneers or crowns, so that less tooth needs to be reduced."
+      ],
+      "uygun": [
+        "Crowded, overlapping or rotated teeth",
+        "Gaps between the teeth",
+        "Many bite problems, such as an overbite, underbite or crossbite",
+        "Adults as well as children and teenagers",
+        "Preparing the teeth before veneers, crowns or implants"
+      ],
+      "dikkat": [
+        "Active gum disease, which must be under control before teeth are moved",
+        "Aligners only work if they are worn 20–22 hours a day",
+        "Marked differences in jaw size, which may need combined surgical treatment",
+        "Long-term retainer wear is needed to keep the result"
+      ],
+      "adimlar": [
+        { "baslik": "Records and assessment", "metin": "Scans or impressions, X-rays and photographs are taken to assess your teeth, jaws and bite.", "zaman": "Day 1" },
+        { "baslik": "Treatment plan", "metin": "The options are explained. For aligners, a digital simulation shows the planned movement of the teeth step by step.", "zaman": "After the records" },
+        { "baslik": "Fitting braces or first aligners", "metin": "Brackets and wire are bonded to the teeth, or you receive your first aligners with instructions on wearing and cleaning them.", "zaman": "Start of treatment" },
+        { "baslik": "Regular check-ups", "metin": "Braces are adjusted every 4–8 weeks. Aligners are changed every 1–2 weeks, with check-ups at intervals set by the dentist.", "zaman": "Every 4–8 weeks" },
+        { "baslik": "Finishing", "metin": "When the teeth reach their planned position, the braces are removed or the last aligner is completed.", "zaman": "Usually 12–24 months" },
+        { "baslik": "Retention", "metin": "A retainer, removable or fixed behind the teeth, holds them in place. It is worn for a long time to stop the teeth moving back.", "zaman": "Long term" }
+      ],
+      "seans": "Check-ups every 4–8 weeks",
+      "toplam": "Usually 12–24 months",
+      "anestezi": "Not needed",
+      "isBasi": "Same day",
+      "seyahat": "Orthodontic treatment cannot be completed in a single trip. It begins with an initial visit, followed by remote or periodic check-ups; ask the clinic whether this is possible from your country and how often you would need to return.",
+      "sonrasi": [
+        "Brush carefully after every meal and clean around the brackets with interdental brushes",
+        "With braces, avoid hard, sticky and chewy foods that can break brackets",
+        "Take aligners out to eat or drink anything other than water, and brush before putting them back",
+        "Mild soreness for a few days after adjustments or new aligners is normal",
+        "Wear your retainer exactly as instructed, as teeth tend to move back"
+      ],
+      "sss": [
+        { "s": "Can adults have orthodontic treatment?", "c": "Yes. Teeth can be moved at any age as long as the gums and bone supporting them are healthy. Many adults choose clear aligners or ceramic braces because they are less noticeable." },
+        { "s": "Braces or clear aligners: which is right for me?", "c": "Both can treat many cases. Aligners are nearly invisible and removable, but they only work if worn 20–22 hours a day. Fixed braces work continuously and are often preferred for more complex movements. Your dentist will advise which suits your teeth and routine." },
+        { "s": "How long will treatment take?", "c": "Most treatments take 12–24 months; mild cases can take 6–12 months. The exact time depends on how far the teeth need to move, your bite and, with aligners, how consistently you wear them." },
+        { "s": "Does orthodontic treatment hurt?", "c": "Teeth often feel tender for a few days after braces are fitted or adjusted, or when a new aligner is started. This is usually mild and eases with soft food and, if needed, ordinary painkillers. Brackets may rub the cheeks at first; orthodontic wax helps." },
+        { "s": "Why do I need a retainer?", "c": "After treatment, teeth naturally tend to drift back towards their old positions. A retainer holds them in place while the surrounding bone and gums settle, and long-term wear is usually recommended to keep the result." }
+      ],
+      "gorselAlt": "Before and after orthodontic treatment, illustrative example"
+    },
+    "kanal": {
+      "ad": "Root canal treatment",
+      "baslik": "Root canal treatment: keeping an infected tooth",
+      "ozet": "Inflamed or infected tissue is removed from inside the tooth, so the tooth can be kept rather than extracted.",
+      "giris": "Root canal treatment cleans and seals the inside of a tooth when its nerve is inflamed or infected. It is usually completed in 1–2 appointments and allows you to keep your own tooth.",
+      "nedir": [
+        "Inside each tooth is soft tissue, the pulp, containing nerves and blood vessels. Deep decay, a crack or a knock can cause this tissue to become inflamed or infected. Typical signs are sensitivity to hot or cold that lingers, throbbing pain, swelling or a tooth that darkens, although sometimes there are no symptoms at all.",
+        "During treatment, the inflamed tissue is removed and the canals are cleaned, shaped and disinfected, then filled and sealed. The tooth is then restored with a filling or, if it is weakened, a crown.",
+        "Keeping your own tooth helps preserve the bone and the position of the neighbouring teeth, and avoids the need for an implant or bridge to fill a gap."
+      ],
+      "uygun": [
+        "Sensitivity to hot or cold that lingers after the trigger has gone",
+        "Throbbing toothache, or pain that starts without a trigger",
+        "Swelling or a small pimple on the gum near a tooth",
+        "A tooth that has darkened after a knock or injury",
+        "Deep decay or a crack that has reached the nerve"
+      ],
+      "dikkat": [
+        "Very little remaining tooth structure, which may make saving the tooth impractical",
+        "A crack extending into the root, which can limit the outcome",
+        "Marked swelling or fever, which may need treating before the root canal is completed"
+      ],
+      "adimlar": [
+        { "baslik": "X-ray and diagnosis", "metin": "The tooth is examined and X-rayed to confirm which canals are affected and whether the tooth can be saved.", "zaman": "Day 1" },
+        { "baslik": "Anaesthesia and isolation", "metin": "The tooth is numbed with local anaesthetic and isolated with a rubber dam, a thin sheet that keeps it clean and dry.", "zaman": "Day 1" },
+        { "baslik": "Cleaning the canals", "metin": "The inflamed tissue is removed, and the canals are cleaned, shaped and disinfected. Each appointment usually takes 60–90 minutes.", "zaman": "Day 1" },
+        { "baslik": "Filling the canals", "metin": "The cleaned canals are filled and sealed to stop bacteria getting back in. A temporary filling may be placed between appointments.", "zaman": "Same or next visit" },
+        { "baslik": "Final filling or crown", "metin": "The tooth is restored with a final filling or, if it is weak, a crown that protects it from fracturing.", "zaman": "Days to 2 weeks" }
+      ],
+      "seans": "1–2, each 60–90 min",
+      "toplam": "A few days to 2 weeks",
+      "anestezi": "Local anaesthesia",
+      "isBasi": "Same day",
+      "seyahat": "A stay of 2–4 days is usually enough. If the tooth needs a crown afterwards, plan for 5–7 days; the final plan is set at the examination.",
+      "sonrasi": [
+        "Do not eat until the numbness has worn off",
+        "Tenderness when biting for a few days is common and usually eases with ordinary painkillers",
+        "Avoid chewing hard food on the tooth until the final filling or crown is in place",
+        "Contact the clinic if swelling increases or the pain gets worse rather than better",
+        "Keep regular check-ups so that healing can be followed on X-rays"
+      ],
+      "sss": [
+        { "s": "Is root canal treatment painful?", "c": "Under local anaesthesia, pain is generally not felt during treatment. Afterwards the tooth can be tender for a few days, especially when biting, and this usually settles with ordinary painkillers. Treatment often relieves the pain that brought you to the clinic." },
+        { "s": "Why not simply extract the tooth?", "c": "Keeping your own tooth preserves the surrounding bone and stops neighbouring teeth shifting into the gap. An extracted tooth usually needs replacing with an implant or bridge, which means more treatment. In some cases extraction is the more sensible option, and the dentist will explain why." },
+        { "s": "Will I need a crown afterwards?", "c": "Back teeth that have had root canal treatment are often weakened and are usually protected with a crown. Front teeth with less damage can often be restored with a filling. The dentist decides based on how much healthy tooth remains." },
+        { "s": "How long does a root-filled tooth last?", "c": "A well-treated and well-restored tooth can last for many years. The quality of the final filling or crown, your oral hygiene and regular check-ups all play a part. Occasionally a tooth needs retreatment if infection returns." },
+        { "s": "Can it be done in one appointment?", "c": "Often, yes. Many teeth are treated in a single appointment of 60–90 minutes. If there is significant infection or the canals are complex, a second appointment may be needed, with medication placed inside the tooth in between." }
+      ],
+      "gorselAlt": "Before and after root canal treatment, illustrative example"
+    },
+    "dis-eti": {
+      "ad": "Gum treatment",
+      "baslik": "Gum disease treatment and gum aesthetics",
+      "ozet": "Treats bleeding, swollen or receding gums, and reshapes the gum line where it affects the look of the smile.",
+      "giris": "Gum disease is a common cause of bleeding, bad breath and, if left untreated, loose teeth. Treatment cleans below the gum line, controls the inflammation and, where needed, corrects the shape of the gums.",
+      "nedir": [
+        "Gum disease begins when plaque and tartar build up along and below the gum line. The gums become inflamed and bleed easily (gingivitis). Left untreated, the inflammation can damage the bone that holds the teeth (periodontitis), leading to pockets, receding gums and eventually loose teeth.",
+        "Treatment starts with a deep clean under local anaesthesia: tartar is removed and the root surfaces are smoothed so the gums can heal against them. The gums are reassessed 4–8 weeks later. Where deep pockets remain, or where gums have receded, surgery or a gum graft may be recommended.",
+        "Gum aesthetics, sometimes called pink aesthetics, reshapes an uneven gum line or covers exposed roots so the gums frame the teeth more evenly. Lasting results depend on maintenance visits every 3–6 months."
+      ],
+      "uygun": [
+        "Gums that bleed when you brush or floss",
+        "Swollen or red gums, or bad breath that does not go away",
+        "Receding gums, or teeth that look longer than before",
+        "Teeth that feel loose or have started to move",
+        "A gum line that looks uneven or shows a lot of gum when you smile"
+      ],
+      "dikkat": [
+        "Smoking, which slows healing and can hide the bleeding that signals gum disease",
+        "Diabetes, which is closely linked with gum disease",
+        "Pregnancy, when the gums are more sensitive and bleed more easily"
+      ],
+      "adimlar": [
+        { "baslik": "Periodontal examination", "metin": "The depth of the gum pockets around each tooth is measured and X-rays are taken to check the bone level.", "zaman": "Day 1" },
+        { "baslik": "Deep cleaning", "metin": "Under local anaesthesia, tartar is removed from above and below the gum line, and the root surfaces are smoothed.", "zaman": "Days 1–2" },
+        { "baslik": "Reassessment", "metin": "After 4–8 weeks, the pockets are measured again to see how well the gums have responded.", "zaman": "4–8 weeks later" },
+        { "baslik": "Surgery or gum aesthetics if needed", "metin": "If deep pockets remain, or the gum line needs reshaping or a graft to cover receding gums, this is planned and carried out.", "zaman": "If needed" },
+        { "baslik": "Maintenance", "metin": "Professional cleaning and pocket checks every 3–6 months help keep the condition stable.", "zaman": "Every 3–6 months" }
+      ],
+      "seans": "2–4 appointments",
+      "toplam": "A few weeks, then maintenance",
+      "anestezi": "Local anaesthesia",
+      "isBasi": "Same day or the next day",
+      "seyahat": "A deep clean usually fits into a stay of 2–3 days. Gum surgery or a graft needs around 5–7 days, including a check of the stitches. Ask the clinic how the reassessment after 4–8 weeks can be arranged.",
+      "sonrasi": [
+        "Some tenderness and sensitivity to cold is normal for a few days after deep cleaning",
+        "Brush gently twice a day and clean between the teeth daily with floss or interdental brushes",
+        "After surgery or a graft, follow the instructions on brushing the treated area and eating soft food",
+        "Avoid smoking, which slows the healing of the gums",
+        "Keep your maintenance visits every 3–6 months, even when the gums feel fine"
+      ],
+      "sss": [
+        { "s": "Why do my gums bleed when I brush?", "c": "Bleeding is usually a sign of inflammation caused by plaque along the gum line. It is not normal, even if it does not hurt. An examination shows whether it is early gingivitis, which can be reversed with cleaning and good home care, or periodontitis, which needs further treatment." },
+        { "s": "Is deep cleaning uncomfortable?", "c": "It is carried out under local anaesthesia, so you should feel little during the procedure. Afterwards the gums may be tender and the teeth sensitive to cold for a few days, which usually settles on its own." },
+        { "s": "Can receding gums grow back?", "c": "Gums do not grow back by themselves. Treating the cause stops the recession getting worse, and in suitable cases a gum graft can cover exposed roots. Your dentist will tell you whether a graft is an option for you." },
+        { "s": "Will loose teeth become firm again?", "c": "If teeth are loose because of inflamed gums, movement often reduces as the inflammation settles. Where a lot of bone has been lost, the teeth may remain mobile, and the dentist will discuss the options with you." },
+        { "s": "Is gum disease linked to general health?", "c": "Yes. Gum disease is associated with diabetes, and controlling one can help with the other. Smoking increases the risk, and hormonal changes in pregnancy make the gums bleed more easily. Tell your dentist about your general health and any medication you take." }
+      ],
+      "gorselAlt": "Before and after gum treatment, illustrative example"
+    },
+    "gulus-tasarimi": {
+      "ad": "Smile design",
+      "baslik": "Smile design: a plan based on your own face",
+      "ozet": "A digitally planned combination of treatments that you can preview in your own mouth before any tooth is prepared.",
+      "giris": "Smile design brings veneers, crowns, whitening and gum contouring together in one plan, based on the proportions of your face, lips and teeth. You can see and try a preview before treatment begins.",
+      "nedir": [
+        "Smile design starts with analysis rather than a template. Photographs, video and a digital scan are used to study how your teeth relate to your lips, face and gum line when you speak and smile. A proposed design is then created digitally.",
+        "The design is transferred to your teeth as a temporary mock-up, so you can see it in your own mouth, discuss changes and approve it before any tooth is prepared. The aim is a result that suits you, not a uniform 'Hollywood smile'.",
+        "The treatment itself may combine veneers, zirconia crowns, whitening and gum reshaping, depending on what each tooth needs. Most cases take 5–10 days; if orthodontic treatment is needed first, the overall time is longer."
+      ],
+      "uygun": [
+        "People who want to change several aspects of their smile at once",
+        "Teeth that vary in colour, shape or size",
+        "Worn, chipped or uneven front teeth",
+        "An uneven gum line that affects the look of the smile",
+        "Anyone who wants to preview the result before committing to treatment"
+      ],
+      "dikkat": [
+        "Untreated decay or gum disease, which must be treated first",
+        "Grinding or clenching, which affects the choice of materials",
+        "Significant crowding, which may need orthodontic treatment first",
+        "Expecting a uniform, very white smile that may not suit your face"
+      ],
+      "adimlar": [
+        { "baslik": "Analysis", "metin": "Photographs, video and a scan record your face, lips, teeth and gums, and you discuss what you would like to change.", "zaman": "Day 1" },
+        { "baslik": "Digital design", "metin": "A proposed design is created on screen, taking into account tooth proportions, the smile line and your facial features.", "zaman": "Days 1–2" },
+        { "baslik": "Mock-up and approval", "metin": "A temporary mock-up of the design is placed over your teeth so you can see it in your mouth and request changes before approving it.", "zaman": "Days 2–3" },
+        { "baslik": "Treatment", "metin": "Depending on the plan, this may include whitening, gum reshaping and preparation for veneers or crowns under local anaesthesia.", "zaman": "Days 3–5" },
+        { "baslik": "Final restorations and check-up", "metin": "The final veneers or crowns are fitted, the bite is adjusted and a check-up confirms the fit and the health of the gums.", "zaman": "Days 5–10" }
+      ],
+      "seans": "3–4 appointments",
+      "toplam": "Usually 5–10 days",
+      "anestezi": "Local anaesthesia",
+      "isBasi": "Same day",
+      "seyahat": "In most cases smile design is completed in a single trip of 7–10 days. If orthodontic treatment is needed first, the overall time is longer; ask the clinic before booking your travel.",
+      "sonrasi": [
+        "Follow the aftercare for each treatment you have had, such as veneers, crowns or whitening",
+        "Avoid biting very hard objects and do not use your teeth as tools",
+        "Wear a night guard if you grind or clench your teeth",
+        "Brush twice a day and clean between the teeth daily",
+        "Have check-ups every 6 months so the restorations and gums can be checked"
+      ],
+      "sss": [
+        { "s": "Will my smile look natural?", "c": "That is the aim. The design is based on your own facial proportions, lip line and skin tone rather than a standard template. The mock-up lets you judge shape and length in your own mouth, and you can ask for changes before anything is prepared." },
+        { "s": "What is a mock-up?", "c": "A mock-up is a temporary copy of the planned design, made in tooth-coloured resin and placed over your teeth without preparing them. It lets you see, feel and photograph the proposed smile, and it is removed afterwards." },
+        { "s": "Which treatments are included?", "c": "It depends on your teeth. A smile design can combine veneers, zirconia crowns, whitening and gum reshaping, sometimes with orthodontic treatment first. The examination shows which teeth need treatment and which can be left as they are." },
+        { "s": "How long does smile design take?", "c": "Most cases take 5–10 days over 3–4 appointments. If orthodontic treatment is needed to move teeth first, the overall time is longer, as braces or aligners usually take months." },
+        { "s": "Can I change my mind after the mock-up?", "c": "Yes. The mock-up is there so you can ask for changes in length, shape or shade, or decide not to go ahead, before any tooth is prepared. Once teeth have been prepared for veneers or crowns, the process cannot be reversed." }
+      ],
+      "gorselAlt": "Before and after smile design, illustrative example"
+    },
+    "cocuk": {
+      "ad": "Children's dentistry",
+      "baslik": "Children's dentistry: calm, regular care from the start",
+      "ozet": "Check-ups, prevention and treatment for milk and adult teeth, explained to children at their own pace.",
+      "giris": "A child's first dental visit is recommended when the first tooth appears or around their first birthday. Regular check-ups and preventive care help keep milk teeth healthy until they are naturally replaced.",
+      "nedir": [
+        "Paediatric dentistry covers dental care from infancy to the teenage years. Visits focus on prevention: following growth and development, advising parents on brushing and diet, and spotting decay early. Check-ups are usually every 6 months and take around 20–30 minutes.",
+        "Preventive care includes fluoride varnish, applied 2–4 times a year depending on decay risk, and fissure sealants on the grooves of the back teeth, often placed on the first adult molars at around 6–7 years. Decayed milk teeth can be filled, and if one is lost early, a space maintainer may be needed.",
+        "Children are introduced to treatment with the tell-show-do approach: the dentist explains each step in simple words, shows the instrument and only then uses it. This is intended to help children feel more at ease at each visit."
+      ],
+      "uygun": [
+        "Babies from the first tooth or around their first birthday",
+        "Children due for a routine 6-monthly check-up",
+        "Children with visible decay, discoloured spots or toothache",
+        "Children who are anxious about visiting the dentist",
+        "Habits such as thumb-sucking or prolonged dummy (pacifier) use"
+      ],
+      "dikkat": [
+        "Medical conditions, allergies or regular medication",
+        "Previous difficult experiences at the dentist, so the visit can be paced accordingly",
+        "Any injury to the teeth, which should be seen promptly"
+      ],
+      "adimlar": [
+        { "baslik": "Getting to know each other", "metin": "Your child sits in the chair, meets the dentist and sees the instruments, while you share their health history and habits.", "zaman": "First visit" },
+        { "baslik": "Examination", "metin": "The teeth, gums and jaw development are checked. X-rays are taken only when they are needed.", "zaman": "First visit" },
+        { "baslik": "Prevention", "metin": "Depending on the risk of decay, fluoride varnish and fissure sealants are applied, and brushing is shown to parent and child.", "zaman": "As needed" },
+        { "baslik": "Treatment if needed", "metin": "Decayed milk teeth are filled using the tell-show-do approach, with local anaesthesia if needed. A space maintainer may be fitted if a tooth is lost early.", "zaman": "As needed" },
+        { "baslik": "Regular check-ups", "metin": "Check-ups every 6 months, each of around 20–30 minutes, help catch problems early.", "zaman": "Every 6 months" }
+      ],
+      "seans": "20–30 min check-ups",
+      "toplam": "Check-ups every 6 months",
+      "anestezi": "Local, only if needed",
+      "isBasi": "Same day",
+      "seyahat": "Most check-ups and treatments for children fit into 1–2 days. If your child needs several fillings or other treatment, ask the clinic about the schedule in advance.",
+      "sonrasi": [
+        "After local anaesthesia, make sure your child does not bite their numb lip or cheek",
+        "Use fluoride toothpaste twice a day: a rice-grain-sized smear under 3, a pea-sized amount from 3 to 6",
+        "Help with brushing until your child can brush thoroughly on their own",
+        "Limit sugary snacks and drinks, especially between meals and at night",
+        "Bring your child for check-ups every 6 months"
+      ],
+      "sss": [
+        { "s": "Why treat milk teeth if they will fall out?", "c": "Milk teeth are needed for chewing and speech, and they hold space for the adult teeth. Untreated decay can cause pain and infection, and losing a milk tooth too early can let neighbouring teeth drift, leaving too little room for the adult tooth." },
+        { "s": "When should my child first see a dentist?", "c": "When the first tooth appears or around the first birthday. Early visits are short and are mainly about getting used to the dental chair, checking development and advice on brushing, feeding and fluoride." },
+        { "s": "My child is afraid of the dentist. What can help?", "c": "Talk about the visit calmly and avoid words such as 'pain' or 'needle'. The dentist uses the tell-show-do approach, explaining and showing each step before doing it. Where possible, a first visit without treatment helps your child get used to the clinic." },
+        { "s": "Is thumb-sucking or a dummy a problem?", "c": "Both are common in young children. If the habit continues once the adult teeth start to come through, it can affect the position of the teeth and the bite. The dentist can check for changes and suggest ways to reduce the habit gradually." },
+        { "s": "Is fluoride safe for children?", "c": "Used in the recommended amounts, fluoride is safe and helps protect teeth against decay. Use a rice-grain-sized smear of fluoride toothpaste under 3 and a pea-sized amount from 3 to 6, and help your child brush. Varnish applied by the dentist is a small, measured dose." }
+      ],
+      "gorselAlt": "Children's dental care, illustrative example"
+    },
+    "dolgu": {
+      "ad": "Fillings",
+      "baslik": "Tooth-coloured fillings for decay and small damage",
+      "ozet": "Decay is removed and the tooth is rebuilt with tooth-coloured composite, usually in a single appointment.",
+      "giris": "A filling removes decay and restores the shape and function of the tooth. Tooth-coloured composite fillings are usually completed in one appointment of 20–60 minutes.",
+      "nedir": [
+        "Composite is a tooth-coloured resin that bonds to the tooth. Once the decay has been removed, it is applied in thin layers, each hardened with a curing light, then shaped and polished to fit your bite.",
+        "For larger cavities, where a filling would be weak, a ceramic inlay or onlay may be recommended. These are made to fit the tooth and bonded in place; they need two appointments or, with digital production, may be completed on the same day. Ask the clinic which options are available.",
+        "Small cavities often cause no symptoms, which is why regular check-ups and X-rays are useful. Treating decay early usually means a smaller filling and keeps more of the natural tooth."
+      ],
+      "uygun": [
+        "Small to medium-sized cavities",
+        "Chipped or broken edges of teeth",
+        "Old fillings that are leaking, cracked or have decay underneath",
+        "Worn or eroded areas near the gum line"
+      ],
+      "dikkat": [
+        "Large cavities, where an inlay, onlay or crown may be more suitable",
+        "Pregnancy: the second trimester is generally the most suitable time; talk to your dentist",
+        "Allergies to dental materials or to local anaesthetic"
+      ],
+      "adimlar": [
+        { "baslik": "Examination and X-ray", "metin": "The tooth is checked and, if needed, an X-ray is taken to see how deep the decay goes.", "zaman": "Day 1" },
+        { "baslik": "Local anaesthesia if needed", "metin": "Small, shallow fillings may not need anaesthesia; for deeper ones, the area is numbed first.", "zaman": "Same appointment" },
+        { "baslik": "Removing the decay", "metin": "Decayed and weakened tooth tissue is removed, and the cavity is cleaned and prepared for bonding.", "zaman": "Same appointment" },
+        { "baslik": "Layering the composite", "metin": "Composite is applied in layers, each hardened with a curing light, to rebuild the shape of the tooth.", "zaman": "Same appointment" },
+        { "baslik": "Shaping and polishing", "metin": "The filling is shaped, polished and checked so that it fits comfortably with your bite.", "zaman": "Same appointment" }
+      ],
+      "seans": "1 appointment",
+      "toplam": "20–60 minutes",
+      "anestezi": "Local, if needed",
+      "isBasi": "Same day",
+      "seyahat": "A stay of 1–2 days is usually enough. For ceramic inlays or onlays, ask the clinic whether they can be made on the same day or need a second appointment.",
+      "sonrasi": [
+        "Do not eat until the anaesthetic has worn off, to avoid biting your cheek or tongue",
+        "Mild sensitivity to cold or when biting is common for a few days",
+        "If the filling feels high when you bite, contact the clinic so it can be adjusted",
+        "Brush twice a day with fluoride toothpaste and clean between the teeth daily",
+        "Have check-ups every 6 months"
+      ],
+      "sss": [
+        { "s": "Should I replace my old amalgam fillings?", "c": "If an amalgam filling is intact and causing no problems, routine removal is not generally recommended. It is replaced when it is cracked, leaking or has decay underneath, or for another reason agreed with your dentist." },
+        { "s": "How long does a filling last?", "c": "Composite fillings can last many years, depending on their size, the position of the tooth, your bite and your oral hygiene. Larger fillings and those on back teeth are under more strain. Regular check-ups help spot wear early." },
+        { "s": "Can I have a filling during pregnancy?", "c": "Yes, fillings are often needed and can be done during pregnancy. The second trimester is generally considered the most suitable time for routine treatment. Tell your dentist you are pregnant so that anaesthesia and any X-rays can be planned accordingly." },
+        { "s": "Is sensitivity after a filling normal?", "c": "Mild sensitivity to cold or pressure for a few days is common, especially after deeper fillings, and usually fades on its own. If it lasts longer, gets worse or you feel pain when biting, contact the clinic." },
+        { "s": "Do white fillings change colour?", "c": "Composite can pick up some staining over the years, especially with coffee, tea, red wine and smoking, and polishing at check-ups helps. Composite does not lighten with whitening, so if you are planning both, whitening is usually done first." }
+      ],
+      "gorselAlt": "Before and after a tooth-coloured filling, illustrative example"
+    }
+  },
+  "uluslararasi": {
+    "baslik": "Dental treatment when travelling from abroad",
+    "giris": "Many treatments can be planned around a single trip, while some need two visits or follow-up from home. This page explains how the process usually works and what to ask the clinic before you book. Your exact plan is only confirmed at the examination.",
+    "adimlar": [
+      { "baslik": "Send information in advance", "metin": "Ask the clinic whether you can send photographs, recent X-rays or a description of your concern beforehand. This allows an initial opinion, but it cannot replace an examination." },
+      { "baslik": "Treatment plan and fee", "metin": "Based on what you send, you may receive a provisional plan. The final treatment plan, timing and fee are confirmed once you have been examined in person." },
+      { "baslik": "Travel planning", "metin": "Book flights and accommodation with some flexibility for your treatment. Ask the clinic whether it can help with airport transfers or suggest somewhere to stay nearby." },
+      { "baslik": "First examination and imaging", "metin": "On arrival you are examined, and X-rays or a 3D scan (CBCT) are taken where needed. The plan is reviewed with you before any treatment begins." },
+      { "baslik": "Treatment days and check-up", "metin": "Treatment follows the agreed schedule. A check-up before you leave confirms that healing, fit and bite are as expected." },
+      { "baslik": "Follow-up after you return", "metin": "Ask how follow-up is arranged: remote contact with the clinic, check-ups with a dentist at home, and when a return visit might be needed." }
+    ],
+    "sureBaslik": "Typical length of stay (general information)",
+    "sureler": [
+      { "tedavi": "implant", "metin": "Two trips: 3–5 days, then 5–7 days around 3–6 months later" },
+      { "tedavi": "zirkonyum", "metin": "One trip of 5–7 days" },
+      { "tedavi": "lamina", "metin": "One trip of 5–7 days" },
+      { "tedavi": "beyazlatma", "metin": "1–2 days" },
+      { "tedavi": "ortodonti", "metin": "Initial visit, then remote or periodic check-ups over 12–24 months" },
+      { "tedavi": "kanal", "metin": "2–4 days; 5–7 days if a crown is needed" },
+      { "tedavi": "dis-eti", "metin": "2–3 days for cleaning; 5–7 days for surgery or a graft" },
+      { "tedavi": "gulus-tasarimi", "metin": "Usually one trip of 7–10 days" },
+      { "tedavi": "cocuk", "metin": "Most treatments within 1–2 days" },
+      { "tedavi": "dolgu", "metin": "1–2 days" }
+    ],
+    "hizmetlerBaslik": "Questions to ask the clinic",
+    "hizmetler": [
+      "Is an airport transfer available, or should I arrange my own?",
+      "Can you suggest accommodation near the clinic?",
+      "Will an interpreter or staff who speak my language be available at my appointments?",
+      "Will I receive copies of my X-rays, scans and a written treatment summary?",
+      "Which payment methods are accepted, and is a deposit required?",
+      "What happens if I have a problem after returning home?"
+    ],
+    "tekSeyahatBaslik": "Can it all be done in one trip?",
+    "tekSeyahat": "Whitening, fillings and root canal treatment are usually completed in a single trip, as are veneers and zirconia crowns in most cases. Implants generally need two trips, because the bone needs 2–6 months to bond with the implant before the crown is fitted. Orthodontic treatment takes months and needs remote or periodic follow-up after the first visit.",
+    "uyari": "After surgery such as an implant, an extraction or a gum graft, talk to your dentist before flying within 24–48 hours. All timings on this page are general information; your exact plan is confirmed at the examination.",
+    "sss": [
+      { "s": "How many days should I plan to stay?", "c": "It depends on the treatment. Whitening and fillings usually take 1–2 days, crowns and veneers 5–7 days, and smile design 7–10 days. Implants usually need two trips. The final schedule is confirmed at the examination, so keep some flexibility in your travel plans if you can." },
+      { "s": "Can I send my X-rays before I travel?", "c": "Ask the clinic whether it accepts photographs and X-rays in advance. Recent images can help with an initial opinion and an outline plan, but the final plan is only made after an in-person examination, which may include new X-rays or a 3D scan." },
+      { "s": "Can I fly straight after treatment?", "c": "After fillings, whitening, crowns or veneers, flying is generally not a problem. After surgery such as implant placement or an extraction, ask your dentist before flying within 24–48 hours. Allow time for a final check-up before you leave." },
+      { "s": "What about check-ups once I am back home?", "c": "Ask the clinic how follow-up works: whether remote contact is possible, which records you will take home and when a return visit might be needed. A dentist in your home country will also find your X-rays and treatment notes useful for routine check-ups." },
+      { "s": "Will I be able to communicate in my language?", "c": "Ask the clinic in advance whether the dentist or staff speak your language, or whether an interpreter can be arranged. It is important to understand your treatment plan, consent forms and aftercare instructions fully before treatment begins." }
+    ]
+  },
+  "ilkZiyaret": {
+    "baslik": "What happens at the first examination",
+    "adimlar": [
+      { "baslik": "Listening to you", "metin": "You explain your concern and what you would like to change, and share your medical history, including any medication and allergies." },
+      { "baslik": "Examining your mouth", "metin": "The dentist checks your teeth, gums, bite and any existing fillings or crowns, looking for signs of decay or gum disease." },
+      { "baslik": "X-rays or a 3D scan if needed", "metin": "Where needed, X-rays or a 3D scan (CBCT) are taken to see the roots, the bone and areas that are not visible to the eye." },
+      { "baslik": "Plan, timing and fee", "metin": "The options are explained, together with the number of appointments, the overall time and the fee, so you can decide with all the information." }
+    ]
+  }
+}

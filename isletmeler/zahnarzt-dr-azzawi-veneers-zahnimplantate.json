@@ -194,5 +194,35 @@
   "kaynak": {
     "girdi": "https://www.google.com/maps/search/?api=1&query=Azzawi+Zahn%C3%A4sthetik+Wien",
     "cekim": "2026-12-07T23:01:52.823Z"
+  },
+  "fotoDuzen": {
+    "hero": {
+      "i": 0,
+      "t": "resepsiyon",
+      "o": "40% 50%"
+    },
+    "galeri": [
+      {
+        "i": 8,
+        "t": "muayene",
+        "o": "50% 30%"
+      },
+      {
+        "i": 6,
+        "t": "ekip",
+        "o": "50% 12%"
+      }
+    ],
+    "vaka": [
+      {
+        "i": 2
+      },
+      {
+        "i": 3
+      },
+      {
+        "i": 10
+      }
+    ]
   }
 }

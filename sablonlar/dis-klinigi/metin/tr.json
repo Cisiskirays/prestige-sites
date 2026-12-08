@@ -1,0 +1,690 @@
+{
+  "dil": "tr",
+  "ui": {
+    "dilAdi": "Türkçe",
+    "tur": "Diş kliniği",
+    "bant": "Demo — Galzura'nın {ad} için hazırladığı tasarım önerisi. İşletmenin resmî sitesi değildir.",
+    "atla": "İçeriğe geç",
+    "menuAnasayfa": "Ana sayfa",
+    "menuTedaviler": "Tedaviler",
+    "menuOncesonra": "Öncesi / Sonrası",
+    "menuKlinik": "Klinik",
+    "menuUluslararasi": "Yurt dışından gelenler",
+    "menuIletisim": "İletişim",
+    "menuAc": "Menüyü aç",
+    "menuKapat": "Menüyü kapat",
+    "dilSecici": "Dil seçimi",
+    "randevu": "Randevu al",
+    "ara": "Ara",
+    "yol": "Yol tarifi",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "web": "Web sitesi",
+    "yeniSekme": "yeni sekmede açılır",
+    "tekerAc": "İletişim seçeneklerini aç",
+    "tekerKapat": "İletişim seçeneklerini kapat",
+    "tekerBaslik": "Bize ulaşın",
+    "tekerIpucu": "Parmağınızı bir seçeneğe kaydırıp bırakın",
+    "tekerAraEylem": "Hemen arayın",
+    "tekerWaEylem": "Mesaj yazın",
+    "tekerIgEylem": "Profili görün",
+    "tekerYolEylem": "Haritada açın",
+    "tekerRandevuEylem": "Randevu sayfası",
+    "googleYorum": "{n} Google yorumu",
+    "puanEtiket": "Google puanı",
+    "yildiz": "5 üzerinden {n} yıldız",
+    "acik": "Şu an açık",
+    "kapali": "Şu an kapalı",
+    "kadar": "Kapanış {s}",
+    "kapaliGun": "Kapalı",
+    "tumGun": "24 saat açık",
+    "gunler": ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"],
+    "adres": "Adres",
+    "telefon": "Telefon",
+    "saatler": "Çalışma saatleri",
+    "haritadaAc": "Google Haritalar'da aç",
+    "haritaAlt": "{ad} konumunu gösteren harita",
+    "fotoAlt": "{ad} — klinikten bir görünüm",
+    "heroUst": "Diş kliniği · {sehir}",
+    "heroAlt": "Muayeneden tedavi sonrasına kadar her adımı önceden konuşulan, planlı ve sakin bir diş hekimliği.",
+    "giris": "{ad} için Google'da {n} yorum yazıldı; ortalama puan {puan}. Aşağıda tedavileri, süreçleri ve size en uygun iletişim yolunu bulacaksınız.",
+    "girisVerisiz": "Aşağıda tedavileri, süreçleri, çalışma saatlerini ve {ad} ile iletişim yollarını bulacaksınız.",
+    "tedavilerBaslik": "Tedaviler ve süreçleri",
+    "tedavilerGiris": "Her tedavinin sayfasında nasıl ilerlediğini, ne kadar sürdüğünü, sonrasında nelere dikkat etmeniz gerektiğini ve sık sorulan soruların yanıtlarını bulabilirsiniz.",
+    "tumTedaviler": "Tüm tedaviler",
+    "detay": "Ayrıntılar",
+    "grupEstetik": "Estetik",
+    "grupRestoratif": "Tedavi ve onarım",
+    "grupOrtodonti": "Ortodonti",
+    "grupCocuk": "Çocuklar",
+    "tedavilerSayfaBaslik": "Diş tedavileri ve süreçleri",
+    "tedavilerSayfaGiris": "Bu sayfalar her tedavinin genel akışını, süresini ve sonrasında nelere dikkat edileceğini anlatır. Size uygun tedavi ve seans sayısı, muayenede ve gerekiyorsa röntgenle kişiye göre belirlenir. Birden fazla tedavi gerekiyorsa sıralaması da bu planda netleşir.",
+    "oncesonraBaslik": "Öncesi ve sonrası",
+    "oncesonraGiris": "Bu görseller, her tedavide tipik olarak neyin değiştiğini anlatmak için hazırlandı. Her ağız farklıdır; sizin için olası sonuç muayenede, kendi dişleriniz üzerinden konuşulur.",
+    "oncesonraSayfaBaslik": "Tedavilerde öncesi ve sonrası",
+    "temsili": "Temsilî görsel",
+    "temsiliUzun": "Temsilî görsel; gerçek hasta sonucu değildir. Kliniğin kendi vakaları muayenede gösterilebilir.",
+    "oncesi": "Öncesi",
+    "sonrasi": "Sonrası",
+    "karsilastir": "Öncesi ile sonrasını karşılaştırmak için kaydırın",
+    "tumu": "Tümü",
+    "hazirlaniyor": "Görsel hazırlanıyor",
+    "klinikBaslik": "Kliniğimizden",
+    "klinikGiris": "Muayeneye gelmeden önce kliniği ve ekibi buradan tanıyabilirsiniz.",
+    "klinikSayfaBaslik": "Klinik ve ekip",
+    "klinikSayfaGiris": "Bu sayfada kliniğin içinden fotoğrafları ve ilk muayenede neler olduğunu bulacaksınız. Aklınıza takılan bir şey olursa randevudan önce telefonla ya da WhatsApp'tan sorabilirsiniz.",
+    "fotoDis": "Dış cephe ve giriş",
+    "fotoResepsiyon": "Karşılama ve bekleme",
+    "fotoMuayene": "Muayene odası",
+    "fotoEkipman": "Ekipman",
+    "fotoEkip": "Ekip",
+    "fotoDiger": "Klinikten",
+    "buyut": "Büyüt",
+    "kapat": "Kapat",
+    "onceki": "Önceki",
+    "sonraki": "Sonraki",
+    "yorumlarBaslik": "Hastalarımızın kendi sözleriyle",
+    "tumYorumlar": "Tüm yorumları Google'da okuyun",
+    "yorumKaynak": "Yorumlar Google'dan alıntıdır; adlar kısaltılmıştır.",
+    "uluslararasiKisa": "Yurt dışından geliyorsanız",
+    "uluslararasiKisaGiris": "Tedavinin kaç seyahat ve kaç gün süreceğini, önceden neleri göndermeniz gerektiğini ve kliniğe sormanız gerekenleri ayrı bir sayfada topladık.",
+    "ziyaretBaslik": "Ziyaret",
+    "iletisimSayfaBaslik": "İletişim ve randevu",
+    "iletisimGiris": "Randevu için arayabilir ya da WhatsApp'tan yazabilirsiniz. Adres, çalışma saatleri ve yol tarifi bu sayfada.",
+    "randevuNasil": "Randevu nasıl alınır",
+    "randevuAdim1": "Arayın ya da WhatsApp'tan yazın; şikâyetinizi ve uygun günlerinizi söyleyin.",
+    "randevuAdim2": "Klinik size bir muayene saati verir; varsa eski röntgenlerinizi getirin.",
+    "randevuAdim3": "Muayenede tedavi planı, süre ve fiyat sizinle birlikte netleşir.",
+    "formBaslik": "WhatsApp ile randevu isteği",
+    "formAciklama": "Bilgileriniz bu sitede saklanmaz; mesaj WhatsApp'ta sizin onayınızla gönderilir.",
+    "formAd": "Adınız",
+    "formTedavi": "İlgilendiğiniz tedavi",
+    "formTedaviSec": "Seçiniz (isteğe bağlı)",
+    "formZaman": "Size uygun gün ve saat",
+    "formNot": "Notunuz",
+    "formGonder": "WhatsApp'ta mesajı hazırla",
+    "formMesaj": "Merhaba, randevu almak istiyorum.",
+    "sssBaslik": "Sık sorulan sorular",
+    "nedirBaslik": "{tedavi} nedir?",
+    "kimlerBaslik": "Kimler için uygun?",
+    "kimlerUygun": "Genellikle uygun",
+    "kimlerDikkat": "Önce hekiminizle konuşun",
+    "surecBaslik": "Tedavi adım adım",
+    "sureBaslik": "Süre ve seans",
+    "seansEtiket": "Seans",
+    "toplamEtiket": "Toplam süre",
+    "anesteziEtiket": "Anestezi",
+    "isBasiEtiket": "Günlük yaşama dönüş",
+    "seyahatEtiket": "Yurt dışından gelenler için",
+    "sonrasiBaslik": "Tedavi sonrası",
+    "ilgiliBaslik": "İlgili tedaviler",
+    "fiyatNotu": "Fiyat, muayenede tedavi planıyla birlikte netleşir.",
+    "planNotu": "Buradaki süreler genel bilgidir; size özel plan muayenede çıkarılır.",
+    "ctaBaslik": "Muayene için bir gün seçelim",
+    "ctaGiris": "Arayın ya da WhatsApp'tan yazın; size uygun muayene saatini birlikte belirleyelim.",
+    "anaSayfayaDon": "Ana sayfaya dön",
+    "altNot": "Bu sayfa bir tasarım önerisidir ve hiçbir veri toplamaz.",
+    "tasarim": "Tasarım önerisi",
+    "aciklama": "{ad}{sehir}: tedaviler, süreçler, öncesi-sonrası, hasta yorumları, çalışma saatleri ve yol tarifi.",
+    "kaldirildi": "Bu sayfa yayından kaldırıldı.",
+    "kirintiAnasayfa": "Ana sayfa",
+    "yukari": "Başa dön"
+  },
+  "tedaviler": {
+    "implant": {
+      "ad": "İmplant",
+      "baslik": "İmplant tedavisi: eksik diş için yapay bir kök",
+      "ozet": "Eksik dişin yerine çene kemiğine yerleştirilen yapay bir kök ve üzerine takılan kronla diş tamamlanır.",
+      "giris": "İmplant, kaybedilen dişin kökü yerine çene kemiğine yerleştirilen küçük bir vidadır; kemikle kaynaştıktan sonra üzerine kron takılır. Komşu dişlere dokunmadan tek bir dişi, birkaç dişi ya da bir protezi desteklemek için kullanılabilir.",
+      "nedir": [
+        "İmplant, çoğunlukla titanyumdan, bazen zirkonyumdan yapılan ve diş kökünün yerini alan bir vidadır. Çene kemiğine yerleştirildikten sonra birkaç ay içinde kemikle kaynaşır; bu sürece osseointegrasyon denir. Kaynaşma tamamlanınca implantın üzerine bir ara parça (abutment) ve kron takılır; görünüşü ve çiğneme işlevi doğal dişe yakın bir diş elde edilir.",
+        "Köprüden farkı, yandaki sağlam dişlerin küçültülmesine gerek olmamasıdır. Tek diş eksikliğinde tek implant, birden fazla eksikte implant destekli köprü, dişlerin tamamı eksikse birkaç implantla sabitlenen bir protez planlanabilir. Kemik yetersizse önce kemik grefti ya da sinüs yükseltme gerekebilir; bunu 3B tomografi gösterir."
+      ],
+      "uygun": [
+        "Bir ya da birkaç dişi eksik olan yetişkinler",
+        "Hareketli protezinin oynamasından rahatsız olup sabit bir çözüm isteyenler",
+        "Köprü için sağlam komşu dişlerinin küçültülmesini istemeyenler",
+        "Çene kemiği yeterli olan ya da greftle desteklenebilecek kişiler",
+        "Ağız bakımına özen gösterebilecek ve düzenli kontrole gelebilecek olanlar"
+      ],
+      "dikkat": [
+        "Diyabetiniz varsa: kan şekeri kontrol altında değilse iyileşme gecikebilir",
+        "Sigara içiyorsanız: implantın kemikle kaynaşmasını olumsuz etkileyebilir",
+        "Baş-boyun bölgesine radyoterapi aldıysanız ya da kemik ilacı (bifosfonat vb.) kullanıyorsanız",
+        "Hamileyseniz: cerrahi işlem genellikle doğum sonrasına ertelenir"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve 3B tomografi", "metin": "Ağız içi muayene yapılır; kemiğin yüksekliği ve genişliği 3B tomografiyle (KIBT) ölçülür. İmplantın yeri, boyu ve gerekirse ek işlemler bu görüntüye göre planlanır.", "zaman": "1. gün" },
+        { "baslik": "Gerekirse çekim ve kemik grefti", "metin": "Çekilmesi gereken bir diş ya da yetersiz kemik varsa önce bu işlemler yapılır. Bazı vakalarda implantla aynı seansta, bazılarında implanttan birkaç ay önce uygulanır.", "zaman": "Gerekirse" },
+        { "baslik": "İmplantın yerleştirilmesi", "metin": "Lokal anestezi altında implant kemiğe yerleştirilir; implant başına işlem çoğunlukla 30–60 dakika sürer. Bölge uyuşturulduğu için genellikle yalnızca baskı hissedilir.", "zaman": "1.–3. gün" },
+        { "baslik": "İyileşme ve kaynaşma", "metin": "İmplantın kemikle kaynaşması çoğunlukla 2–6 ay sürer. Bu sürede görünüm ve çiğneme için geçici diş kullanılabilir; ara kontroller yapılır.", "zaman": "2–6 ay" },
+        { "baslik": "Ölçü ya da ağız içi tarama", "metin": "Kaynaşma tamamlanınca implantın üzerine ara parça yerleştirilir; ölçü alınır ya da ağız içi tarama yapılır. Kronun rengi ve biçimi komşu dişlere göre seçilir.", "zaman": "İyileşmeden sonra" },
+        { "baslik": "Kronun takılması ve kontrol", "metin": "Kalıcı kron takılır, ısırma ayarlanır ve bakım anlatılır. Sonrasında implantın ve çevresindeki diş etinin durumu düzenli kontrollerle izlenir.", "zaman": "Ölçüden 5–7 gün sonra" }
+      ],
+      "seans": "3–5 seans",
+      "toplam": "3–6 ay (greftle 6–9 ay)",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Çoğunlukla ertesi gün",
+      "seyahat": "Çoğu vakada iki seyahat gerekir: implantların yerleştirilmesi için 3–5 gün, 3–6 ay sonra kronlar için 5–7 gün. Bazı vakalarda aynı gün geçici diş takılabilir; kesin plan muayenede ve tomografiye göre çıkar.",
+      "sonrasi": [
+        "İlk gün bölgeye aralıklarla soğuk uygulayın; ağzınızı sert çalkalamayın ve tükürmeyin.",
+        "İlk günlerde yumuşak ve ılık yiyecekler tercih edin, implantın olduğu tarafla çiğnemeyin.",
+        "Sigarayı iyileşme süresince bırakmanız önerilir; implantın kemikle kaynaşmasını olumsuz etkiler.",
+        "Hekimin önerdiği ilaçları ve gargarayı anlatıldığı şekilde kullanın.",
+        "Kron takıldıktan sonra implantın çevresini diş ipi ya da arayüz fırçasıyla her gün temizleyin.",
+        "6–12 ayda bir kontrol ve profesyonel temizlik için gelin."
+      ],
+      "sss": [
+        { "s": "İmplant yaptırırken acı hisseder miyim?", "c": "İşlem lokal anestezi altında yapılır; çoğu hasta yalnızca baskı ve titreşim hisseder. Anestezi geçtikten sonra birkaç gün hafif ağrı ve şişlik olabilir; bu genellikle hekimin önerdiği ağrı kesicilerle kontrol altına alınır. Kaygılıysanız sedasyon seçeneğini kliniğe sorabilirsiniz." },
+        { "s": "İmplant ne kadar dayanır?", "c": "Ağız bakımına özen gösterildiğinde ve düzenli kontrollere gelindiğinde implantlar uzun yıllar kullanılabilir. Üzerindeki kron zamanla aşınabilir ya da yenilenmesi gerekebilir. Sigara, implant çevresindeki diş eti iltihabı ve gece diş sıkma, ömrünü kısaltabilecek başlıca etkenlerdir." },
+        { "s": "Aynı gün diş takılabilir mi?", "c": "Kemik yeterliyse ve implant yerleştirildiğinde sağlam oturduysa, bazı vakalarda aynı gün ya da birkaç gün içinde geçici diş takılabilir (hemen yükleme). Kalıcı kron ise çoğunlukla kemikle kaynaşma tamamlandıktan sonra yapılır. Bunun sizin için uygun olup olmadığına muayene ve tomografiden sonra karar verilir." },
+        { "s": "İmplant için yaş sınırı var mı?", "c": "Üst yaş sınırı yoktur; genel sağlık durumu ve kemik yapısı yaştan daha belirleyicidir. Çene gelişimi tamamlanmadan implant yapılmaz; bu nedenle gençlerde çoğunlukla 18 yaş civarına kadar beklenir." },
+        { "s": "Sigara içiyorum, implant yaptırabilir miyim?", "c": "Sigara içenlere de implant yapılabilir; ancak iyileşmenin gecikmesi ve implantın kemikle kaynaşmaması riski daha yüksektir. İşlemden önce ve iyileşme süresince sigarayı bırakmanız ya da en azından azaltmanız önerilir. Ne kadar içtiğinizi muayenede hekiminize açıkça söyleyin." }
+      ],
+      "gorselAlt": "İmplant tedavisinin öncesi ve sonrası, temsilî görsel"
+    },
+    "zirkonyum": {
+      "ad": "Zirkonyum kaplama",
+      "baslik": "Zirkonyum kaplama: diş renginde kron ve köprüler",
+      "ozet": "Aşınmış, kırık ya da rengi değişmiş dişler, metal içermeyen dayanıklı zirkonyum kronlarla kaplanır.",
+      "giris": "Zirkonyum kaplama, dişin üzerine geçirilen ve metal altyapı içermeyen bir kron ya da köprüdür. Işığı doğal dişe yakın geçirir; dayanıklı olduğu için hem ön hem arka dişlerde kullanılabilir.",
+      "nedir": [
+        "Zirkonyum, diş hekimliğinde kron ve köprü yapımında kullanılan beyaz renkli, dayanıklı bir seramiktir. Ön dişlerde çoğunlukla üzerine porselen katmanlanır, arka dişlerde tek parça (monolitik) olarak da işlenebilir. Metal içermediği için diş eti kenarında koyu bir çizgi oluşturmaz.",
+        "Kaplama yapılabilmesi için dişin her yüzünden kontrollü bir miktar aşındırılır; bu işlem geri alınamaz. Çok kırık, büyük dolgulu ya da kanal tedavili dişleri korumak, eksik bir dişi köprüyle tamamlamak ya da dişlerin rengini ve biçimini düzeltmek için tercih edilir. Bazı durumlarda metal destekli porselen de bir seçenektir."
+      ],
+      "uygun": [
+        "Büyük dolgulu, kırık ya da kanal tedavisi görmüş dişleri olanlar",
+        "Diş rengi ya da biçimi beyazlatmayla düzelmeyecek kadar değişmiş olanlar",
+        "Eski metal destekli kaplamalarını yenilemek isteyenler",
+        "Eksik bir dişi komşu dişlere dayanan köprüyle tamamlamak isteyenler"
+      ],
+      "dikkat": [
+        "Gece diş sıkıyor ya da gıcırdatıyorsanız: kaplamaları korumak için gece plağı gerekebilir",
+        "Diş etinizde kanama ya da iltihap varsa: önce diş eti tedavisi yapılmalıdır",
+        "Dişte çok az sağlam doku kaldıysa: önce güçlendirme ya da farklı bir tedavi gerekebilir"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve planlama", "metin": "Dişler ve diş etleri muayene edilir, röntgen çekilir. Renk, biçim ve gülüş çizgisi sizinle birlikte konuşulur; gerekirse fotoğraf alınır.", "zaman": "1. gün" },
+        { "baslik": "Diş hazırlığı ve ölçü", "metin": "Lokal anestezi altında dişler kaplamaya uygun biçimde küçültülür; ölçü alınır ya da ağız içi tarama yapılır. Aynı seansta geçici kaplamalar takılır.", "zaman": "1.–2. gün" },
+        { "baslik": "Prova", "metin": "Kaplamalar ya da altyapı ağızda denenir; uyum, renk ve ısırma kontrol edilir. Gerekirse laboratuvarda düzeltme yapılır.", "zaman": "3.–5. gün" },
+        { "baslik": "Yapıştırma", "metin": "Kaplamalar özel bir yapıştırıcıyla dişlere sabitlenir, fazla yapıştırıcı temizlenir ve ısırma son kez ayarlanır.", "zaman": "5.–7. gün" },
+        { "baslik": "Kontrol", "metin": "Diş eti uyumu ve ısırma bir kez daha kontrol edilir; temizlik ve gerekiyorsa gece plağı kullanımı anlatılır.", "zaman": "Yapıştırmadan sonra" }
+      ],
+      "seans": "2–3 seans (bazen 4)",
+      "toplam": "Çoğunlukla 5–7 gün",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Çoğu vakada tek seyahat ve 5–7 günlük kalış yeterlidir. Kaplanacak diş sayısı fazlaysa ya da önce kanal veya diş eti tedavisi gerekiyorsa süre uzayabilir; kesin plan muayenede çıkar, süreyi kliniğe sorun.",
+      "sonrasi": [
+        "Geçici kaplamalarla sert ve yapışkan yiyeceklerden kaçının; geçici kaplama düşerse kliniği arayın.",
+        "Yapıştırmadan sonraki ilk günlerde sıcak-soğuk hassasiyeti olabilir; genellikle kendiliğinden geçer.",
+        "Kaplamaların kenarlarını günde iki kez fırçalayın, aralarını diş ipi ya da arayüz fırçasıyla temizleyin.",
+        "Diş sıkıyorsanız size verilen gece plağını düzenli takın.",
+        "Dişlerinizle ambalaj yırtmak, kabuklu yemiş kırmak gibi zorlamalardan kaçının.",
+        "6–12 ayda bir kontrol ve profesyonel temizlik için gelin."
+      ],
+      "sss": [
+        { "s": "Zirkonyum mu, metal destekli porselen mi?", "c": "İkisi de kron ve köprü için kullanılan yerleşik seçeneklerdir. Zirkonyum metal içermez, ışığı daha doğal geçirir ve diş eti kenarında koyu çizgi oluşturmaz. Metal destekli porselen bazı uzun köprülerde ya da maliyet nedeniyle tercih edilebilir. Hangisinin size uygun olduğu dişlerin durumuna ve ısırma kuvvetine göre muayenede konuşulur." },
+        { "s": "Kaplama için dişlerim küçültülür mü?", "c": "Evet. Kaplamanın dişe oturabilmesi için dişin her yüzünden kontrollü bir miktar aşındırma yapılır; bu işlem geri alınamaz. Ne kadar küçültüleceği dişin durumuna ve kaplama türüne bağlıdır. İşlem lokal anestezi altında ve su soğutmasıyla yapılır." },
+        { "s": "Zirkonyum kaplamanın rengi zamanla değişir mi?", "c": "Zirkonyum ve porselen yüzeyler çay, kahve ya da sigarayla doğal diş kadar kolay renk almaz. Ancak kaplamanın rengi beyazlatmayla da değişmez; diğer dişlerinizi beyazlatmayı düşünüyorsanız bunu kaplamadan önce yaptırmanız önerilir." },
+        { "s": "Kaplamadan sonra hassasiyet olur mu?", "c": "Canlı dişlerde ilk günlerde sıcak-soğuğa karşı hafif hassasiyet olabilir; çoğu zaman birkaç gün ya da birkaç hafta içinde azalır. Hassasiyet artıyorsa, zonklayan bir ağrıya dönüşüyorsa ya da geçmiyorsa kliniğe başvurun; nadiren kanal tedavisi gerekebilir." },
+        { "s": "Zirkonyum kaplama ne kadar dayanır?", "c": "İyi bakım ve düzenli kontrolle zirkonyum kaplamalar çoğunlukla 10–15 yıl ve daha uzun süre kullanılabilir. Süreyi en çok ağız bakımı, diş eti sağlığı, diş sıkma alışkanlığı ve kaplamanın altındaki dişin durumu belirler. Kesin bir süre vermek mümkün değildir." }
+      ],
+      "gorselAlt": "Zirkonyum kaplama öncesi ve sonrası, temsilî görsel"
+    },
+    "lamina": {
+      "ad": "Lamina",
+      "baslik": "Lamina: ön dişlerin yüzüne ince porselen yapraklar",
+      "ozet": "Ön dişlerin rengi, biçimi ya da aralıkları, yalnızca dişin ön yüzüne yapıştırılan ince yapraklarla düzeltilir.",
+      "giris": "Lamina, ön dişlerin yüzüne yapıştırılan ince bir porselen ya da kompozit yapraktır. Zirkonyum kaplamaya göre daha az diş dokusu aşındırılır; yine de yapılan aşındırma geri alınamaz.",
+      "nedir": [
+        "Porselen laminalar, cam seramik (örneğin e.max) gibi ışığı geçiren malzemelerden laboratuvarda ya da dijital olarak üretilir. Hazırlık aşamasında dişin ön yüzünden çoğunlukla 0,3–0,7 mm aşındırılır; ardından ölçü alınır ve laminalar özel bir yapıştırıcıyla dişe bağlanır.",
+        "Kompozit laminalar ise diş renginde dolgu malzemesinin doğrudan dişin üzerinde şekillendirilmesiyle, çoğu zaman tek seansta yapılır. Daha az aşındırma gerektirebilir ve onarımı kolaydır; buna karşılık porselene göre daha çabuk renk alabilir ve aşınabilir.",
+        "Lamina; hafif renk bozukluklarında, küçük kırık ve aşınmalarda, dişler arasındaki küçük boşluklarda ve hafif biçim farklılıklarında uygundur. İleri çapraşıklıkta ya da ısırma bozukluğunda önce ortodonti önerilebilir."
+      ],
+      "uygun": [
+        "Beyazlatmayla açılmayan renk bozukluğu olan ön dişler",
+        "Küçük kırık, aşınma ya da biçim bozukluğu olan dişler",
+        "Ön dişleri arasında küçük boşluklar olanlar",
+        "Hafif dizilim düzensizliği olan ve hekimin laminayı uygun gördüğü kişiler",
+        "Diş eti sağlıklı ve ağız bakımı düzenli olan yetişkinler"
+      ],
+      "dikkat": [
+        "Dişleriniz belirgin biçimde çapraşıksa: önce ortodonti önerilebilir",
+        "Gece diş sıkıyor ya da gıcırdatıyorsanız: laminalar kırılabilir, gece plağı gerekebilir",
+        "Diş etinizde iltihap ya da kanama varsa: önce diş eti tedavisi yapılmalıdır",
+        "Dişleriniz çok küçük, çok kısa ya da çok aşınmışsa: zirkonyum kaplama daha uygun olabilir"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve gülüş analizi", "metin": "Dişler, diş etleri ve ısırma muayene edilir; fotoğraflar alınır. İstediğiniz renk ve biçim, yüzünüze uygunluğu da gözetilerek konuşulur.", "zaman": "1. gün" },
+        { "baslik": "Diş hazırlığı ve ölçü", "metin": "Lokal anestezi altında dişlerin ön yüzünden çoğunlukla 0,3–0,7 mm aşındırılır. Ölçü alınır ya da ağız içi tarama yapılır; gerekirse geçici laminalar takılır.", "zaman": "1.–2. gün" },
+        { "baslik": "Prova", "metin": "Laminalar yapıştırılmadan önce dişlerin üzerinde denenir; renk, boy ve uyum sizinle birlikte değerlendirilir.", "zaman": "4.–5. gün" },
+        { "baslik": "Yapıştırma ve kontrol", "metin": "Dişler temizlenip hazırlanır, laminalar tek tek yapıştırılır. Isırma ayarlanır ve son kontrol yapılır.", "zaman": "5.–7. gün" }
+      ],
+      "seans": "2–3 seans",
+      "toplam": "Çoğunlukla 5–7 gün",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Porselen laminada çoğu vakada tek seyahat ve 5–7 günlük kalış yeterlidir; kompozit lamina çoğunlukla daha kısa sürer. Diş sayısı ve önce yapılması gereken tedaviler süreyi değiştirebilir; kesin süreyi kliniğe sorun.",
+      "sonrasi": [
+        "İlk günlerde hafif hassasiyet ya da dilinizde farklı bir his olabilir; genellikle kısa sürede alışılır.",
+        "Ön dişlerle sert şeyler ısırmayın; kalem, tırnak, buz ve kabuklu yemişten kaçının.",
+        "Günde iki kez yumuşak fırçayla fırçalayın, laminaların kenarlarını diş ipiyle temizleyin.",
+        "Diş sıkıyorsanız gece plağını düzenli takın.",
+        "Kompozit laminada çay, kahve ve sigara renk almayı hızlandırır; kontrollerde cila yaptırın.",
+        "6 ayda bir kontrol ve profesyonel temizlik için gelin."
+      ],
+      "sss": [
+        { "s": "Lamina ile zirkonyum kaplama arasındaki fark nedir?", "c": "Lamina yalnızca dişin ön yüzünü kaplar ve daha az aşındırma gerektirir; çoğunlukla sağlam ön dişlerde renk ve biçim düzeltmek için kullanılır. Zirkonyum kaplama dişi her yönden sarar; büyük dolgulu, kırık ya da kanal tedavili dişlerde ve arka dişlerde daha uygundur. Hangisinin gerektiğine muayenede karar verilir." },
+        { "s": "Lamina için dişlerim aşındırılır mı?", "c": "Porselen laminada dişin ön yüzünden çoğunlukla 0,3–0,7 mm aşındırılır. Bu işlem geri alınamaz; laminalar çıkarılırsa dişin yeniden kaplanması gerekir. Bazı vakalarda çok az aşındırmayla lamina yapılabilir; bunun mümkün olup olmadığını hekiminiz dişlerinizin konumuna göre söyler." },
+        { "s": "Kompozit mi, porselen lamina mı?", "c": "Kompozit lamina tek seansta yapılabilir, daha az aşındırma gerektirir ve onarımı kolaydır; ancak zamanla renk alabilir ve parlaklığını yitirebilir. Porselen lamina rengini daha iyi korur ve daha uzun ömürlüdür; buna karşılık en az iki seans ve laboratuvar süreci gerektirir. Seçim beklentinize ve dişlerinizin durumuna göre yapılır." },
+        { "s": "Lamina ne kadar dayanır?", "c": "Bakım ve düzenli kontrolle porselen laminalar uzun yıllar kullanılabilir; kompozit laminalar daha kısa sürede renk alabilir, cila ya da yenileme gerektirebilir. Diş sıkma, ön dişlerle sert şey ısırma ve diş eti sağlığı bu süreyi etkiler. Kesin bir süre vermek mümkün değildir." },
+        { "s": "Laminalarım sonradan beyazlatılabilir mi?", "c": "Hayır. Porselen ve kompozit laminaların rengi beyazlatma jeliyle değişmez. Diğer dişlerinizi de açtırmak istiyorsanız beyazlatmayı laminadan önce yaptırmanız önerilir; laminaların rengi beyazlatılmış dişlere göre seçilir." }
+      ],
+      "gorselAlt": "Lamina uygulaması öncesi ve sonrası, temsilî görsel"
+    },
+    "beyazlatma": {
+      "ad": "Diş beyazlatma",
+      "baslik": "Diş beyazlatma: hekim kontrolünde daha açık bir renk",
+      "ozet": "Çay, kahve, sigara ya da yaşla koyulaşan dişler ofiste tek seansta ya da evde kişiye özel plakla açılır.",
+      "giris": "Diş beyazlatma, dişin doğal rengini peroksit içeren bir jelle birkaç ton açan bir işlemdir. Ne kadar açılacağı dişlerin yapısına ve renklenmenin nedenine göre değişir; sonuç her kişide farklıdır.",
+      "nedir": [
+        "Beyazlatmada dişlerin yüzeyine hidrojen peroksit ya da karbamid peroksit içeren bir jel uygulanır. Jel minenin içine geçerek renk veren maddeleri parçalar ve diş rengi açılır. Ofiste yapılan uygulamada diş etleri önceden koruyucu bir malzemeyle örtülür.",
+        "Ofis tipi beyazlatma klinikte tek seansta, yaklaşık 60–90 dakikada yapılır; bazı sistemlerde ışıkla desteklenir. Ev tipi beyazlatmada size özel hazırlanan plaklarla, hekimin verdiği jel 1–2 hafta boyunca evde kullanılır. İki yöntem birlikte de uygulanabilir.",
+        "Dolgu, kaplama ve laminaların rengi beyazlatmayla değişmez. Ön dişlerde eski restorasyonlarınız varsa, beyazlatmadan sonra renk uyumu için yenilenmeleri gerekebilir."
+      ],
+      "uygun": [
+        "Çay, kahve, sigara ya da yaşla dişleri sararmış veya koyulaşmış yetişkinler",
+        "Diş ve diş eti sağlığı yerinde olanlar",
+        "Lamina ya da kaplama öncesinde doğal diş rengini açmak isteyenler",
+        "Ön dişlerinde büyük dolgu ya da kaplama bulunmayanlar"
+      ],
+      "dikkat": [
+        "18 yaşından küçükseniz: beyazlatma genellikle ertelenir",
+        "Hamileyseniz ya da emziriyorsanız: bu dönem bitene kadar ertelenir",
+        "Dişlerinizde hassasiyet, çürük ya da diş eti çekilmesi varsa: önce bunlar tedavi edilir",
+        "Ön dişlerinizde dolgu ya da kaplama varsa: bunların rengi değişmez, yenilenmeleri gerekebilir"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve renk tespiti", "metin": "Dişler ve diş etleri muayene edilir; çürük ya da hassasiyet olup olmadığına bakılır. Başlangıç rengi kaydedilir ve hangi yöntemin uygun olduğu konuşulur.", "zaman": "1. gün" },
+        { "baslik": "Diş taşı temizliği", "metin": "Gerekirse önce diş taşı ve yüzey lekeleri temizlenir; jelin eşit etki etmesi için dişlerin temiz olması gerekir.", "zaman": "1. gün" },
+        { "baslik": "Ofiste uygulama", "metin": "Diş etleri korunur, jel dişlere sürülür ve belirli aralıklarla yenilenir; bazı sistemlerde ışık kullanılır. İşlem yaklaşık 60–90 dakika sürer.", "zaman": "1. ya da 2. gün" },
+        { "baslik": "Ya da evde plakla beyazlatma", "metin": "Size özel plak hazırlanır; jeli hekimin söylediği süre boyunca, çoğunlukla 1–2 hafta evde kullanırsınız. Ara kontrolde ilerleme değerlendirilir.", "zaman": "1–2 hafta" },
+        { "baslik": "Sonuç ve bakım", "metin": "Son renk birkaç gün içinde oturur ve başlangıç rengiyle karşılaştırılır. Rengin korunması için beslenme ve bakım önerileri anlatılır.", "zaman": "Uygulamadan sonra" }
+      ],
+      "seans": "1 seans (ofiste)",
+      "toplam": "60–90 dk; evde 1–2 hafta",
+      "anestezi": "Gerekmez",
+      "isBasi": "Aynı gün",
+      "seyahat": "Ofis tipi beyazlatma için 1–2 günlük kalış çoğunlukla yeterlidir. Ev tipi beyazlatmada plakların ve jelin dönüşte size verilip verilemeyeceğini kliniğe sorun.",
+      "sonrasi": [
+        "İlk 48 saat kahve, çay, kola, kırmızı şarap ve koyu renkli soslardan kaçının.",
+        "Bu sürede sigara içmeyin; yeni renklenmeye yol açar.",
+        "Birkaç gün sıcak-soğuk hassasiyeti olabilir; hassas dişler için önerilen macunu kullanabilirsiniz.",
+        "Renk, alışkanlıklara göre çoğunlukla 1–3 yıl korunur; gerekirse hekim kontrolünde tazelenebilir.",
+        "Düzenli fırçalama ve 6 ayda bir profesyonel temizlik rengin korunmasına yardımcı olur."
+      ],
+      "sss": [
+        { "s": "Beyazlatma dişlere zarar verir mi?", "c": "Hekim kontrolünde ve önerilen sürelerde uygulandığında beyazlatmanın diş minesine kalıcı bir zarar vermediği kabul edilir. En sık görülen yan etkiler birkaç gün süren hassasiyet ve diş etinde hafif tahriştir. Sorunlar daha çok denetimsiz ve aşırı kullanılan ürünlerde görülür." },
+        { "s": "Dişlerim ne kadar beyazlar?", "c": "Dişlerin ne kadar açılacağı başlangıç rengine, renklenmenin nedenine ve diş yapısına bağlıdır. Sarı tonlar genellikle iyi yanıt verir; gri tonlar ve bazı ilaçlara bağlı (örneğin tetrasiklin) renklenmeler daha az açılır. Beklentinizi muayenede renk skalasıyla konuşmak gerçekçi bir sonuç için önemlidir." },
+        { "s": "Sonuç ne kadar kalıcıdır?", "c": "Rengin korunma süresi alışkanlıklara göre değişir; çoğu kişide 1–3 yıldır. Çay, kahve, kırmızı şarap ve sigara rengin daha çabuk koyulaşmasına yol açar. Gerekirse beyazlatma hekim kontrolünde tazelenebilir." },
+        { "s": "Dolgu ve kaplamalarım da beyazlar mı?", "c": "Hayır. Dolgu, kaplama ve laminaların rengi beyazlatmayla değişmez. Ön dişlerde görünen restorasyonlarınız varsa, beyazlatmadan sonra yeni renge uyması için yenilenmeleri gerekebilir; bunu tedaviden önce hekiminizle konuşun." },
+        { "s": "Beyazlatmadan sonra hassasiyet olur mu?", "c": "Olabilir. Özellikle ilk 24–48 saatte sıcak ve soğuğa karşı hassasiyet sık görülür ve genellikle kendiliğinden geçer. Hassas dişler için önerilen macunlar ya da hekimin uyguladığı bir jel bu dönemi kolaylaştırabilir. Hassasiyet birkaç günden uzun sürerse kliniğe başvurun." }
+      ],
+      "gorselAlt": "Diş beyazlatma öncesi ve sonrası, temsilî görsel"
+    },
+    "ortodonti": {
+      "ad": "Ortodonti",
+      "baslik": "Ortodonti: tel ya da şeffaf plakla diş düzeltme",
+      "ozet": "Çapraşık, aralıklı ya da yanlış kapanan dişler, sabit tel ya da şeffaf plaklarla zaman içinde yerine yönlendirilir.",
+      "giris": "Ortodontik tedavi, dişlerin ve çenelerin konumunu hafif ve sürekli kuvvetlerle düzeltir. Çocuklara olduğu kadar yetişkinlere de uygulanır; çoğu vakada 12–24 ay sürer.",
+      "nedir": [
+        "Sabit ortodontide dişlere metal ya da diş rengindeki seramik braketler yapıştırılır ve bunlardan bir tel geçirilir. Tel düzenli aralıklarla ayarlanarak dişler planlanan konuma doğru hareket ettirilir. Ağızda sürekli durduğu için sonucu hastanın uyumuna daha az bağlıdır.",
+        "Şeffaf plak tedavisinde, dijital simülasyonla planlanan bir dizi plak sırayla kullanılır. Plaklar günde 20–22 saat takılır, yemek ve fırçalama sırasında çıkarılır; çoğunlukla 1–2 haftada bir yenisine geçilir. Başarısı büyük ölçüde plakların düzenli takılmasına bağlıdır.",
+        "Tedavi bittiğinde dişlerin eski konumuna dönmemesi için pekiştirme dönemi başlar: dişlerin arkasına ince bir sabit tel yapıştırılır ya da gece takılan şeffaf bir plak verilir. Bu dönem uzun sürelidir ve tedavinin bir parçasıdır."
+      ],
+      "uygun": [
+        "Çapraşık, üst üste binmiş ya da aralıklı dişleri olanlar",
+        "Alt ve üst dişleri doğru kapanmayanlar (öne, geriye ya da açık kapanış)",
+        "Lamina ya da implant öncesinde dişlerinin konumunun düzeltilmesi gerekenler",
+        "Diş eti sağlıklı olan çocuklar, gençler ve yetişkinler",
+        "Şeffaf plak için: plakları günde 20–22 saat takabilecek olanlar"
+      ],
+      "dikkat": [
+        "Diş eti hastalığınız varsa: tedaviden önce kontrol altına alınmalıdır",
+        "Tedavi edilmemiş çürük ya da iltihap varsa: önce bunlar giderilir",
+        "Düzenli kontrollere gelemeyecekseniz: tedavi planı bu duruma göre konuşulmalıdır"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve kayıtlar", "metin": "Ağız içi muayene yapılır; röntgen, fotoğraf ve ağız içi tarama ya da ölçüyle dişlerin ve çenelerin durumu kaydedilir.", "zaman": "1. gün" },
+        { "baslik": "Tedavi planı", "metin": "Kayıtlara göre hangi dişin nasıl hareket edeceği planlanır. Şeffaf plakta tedavinin aşamaları dijital simülasyonla önceden gösterilir.", "zaman": "Kayıtlardan sonra" },
+        { "baslik": "Tel ya da ilk plaklar", "metin": "Braketler dişlere yapıştırılıp tel takılır ya da ilk plaklar verilir; temizlik ve kullanım anlatılır. İlk günlerde dişlerde baskı hissi normaldir.", "zaman": "Plan onaylanınca" },
+        { "baslik": "Düzenli kontroller", "metin": "Telde 4–8 haftada bir kontrol ve ayar yapılır. Plakta 1–2 haftada bir yeni plağa geçilir, ilerleme 4–8 haftada bir kontrol edilir.", "zaman": "4–8 haftada bir" },
+        { "baslik": "Tedavinin bitişi", "metin": "Dişler planlanan konuma ulaştığında braketler sökülür ya da son plak kullanılır; dişler temizlenip cilalanır.", "zaman": "Çoğunlukla 12–24 ay" },
+        { "baslik": "Pekiştirme", "metin": "Dişlerin yerinde kalması için sabit pekiştirme teli ya da gece plağı kullanılır. Bu dönem uzun sürer ve kontroller devam eder.", "zaman": "Uzun süreli" }
+      ],
+      "seans": "4–8 haftada bir kontrol",
+      "toplam": "12–24 ay (hafif vakada 6–12)",
+      "anestezi": "Gerekmez",
+      "isBasi": "Aynı gün",
+      "seyahat": "Ortodonti tek seyahatte bitmez. Başlangıç için birkaç günlük bir ziyaretten sonra kontrollerin uzaktan ya da aralıklı ziyaretlerle yapılıp yapılamayacağını kliniğe sorun; plan buna göre yapılır.",
+      "sonrasi": [
+        "Tel takıldıktan ya da yeni plağa geçildikten sonraki birkaç gün dişlerde baskı ve hassasiyet olabilir.",
+        "Telde sert, yapışkan ve çok çiğneme isteyen yiyeceklerden kaçının; braket düşerse kliniği arayın.",
+        "Her öğünden sonra dişlerinizi ve braketlerin çevresini dikkatle fırçalayın; arayüz fırçası kullanın.",
+        "Plakları günde 20–22 saat takın; yemek yerken ve su dışında bir şey içerken çıkarın.",
+        "Tedavi bitince pekiştirme telini ya da plağını hekimin söylediği şekilde kullanmayı sürdürün."
+      ],
+      "sss": [
+        { "s": "Yetişkinlere de ortodonti yapılır mı?", "c": "Evet. Diş eti ve kemik sağlıklı olduğu sürece dişler her yaşta hareket ettirilebilir. Yetişkinlerde tedavi bazen biraz daha uzun sürebilir ve diş eti durumunun daha yakından izlenmesi gerekir. Birçok yetişkin, daha az göründüğü için şeffaf plağı ya da seramik braketi tercih eder." },
+        { "s": "Tel mi, şeffaf plak mı?", "c": "İki yöntem de birçok vakada işe yarar. Sabit tel ağızda sürekli durduğu için hastanın uyumuna daha az bağlıdır ve karmaşık diş hareketlerinde daha sık tercih edilir. Şeffaf plak daha az görünür ve çıkarılabilir, ancak günde 20–22 saat takılması gerekir. Hangisinin size uygun olduğunu muayenede hekiminiz söyler." },
+        { "s": "Tedavi ne kadar sürer?", "c": "Çoğu vakada 12–24 ay sürer; hafif çapraşıklıklarda 6–12 ay yetebilir. Süre dişlerin durumuna, kullanılan yönteme, kontrollere düzenli gelinmesine ve plakların ne kadar takıldığına bağlıdır. Ardından gelen pekiştirme dönemi bu süreye dahil değildir." },
+        { "s": "Tel ya da plak ağrıtır mı?", "c": "Tel takıldıktan, ayar yapıldıktan ya da yeni plağa geçildikten sonra birkaç gün dişlerde baskı ve sızlama olabilir; bu genellikle kendiliğinden azalır. Braketler ilk günlerde yanağı ya da dudağı tahriş edebilir; bunun için ortodontik mum verilir. Batan bir tel varsa kliniği arayın." },
+        { "s": "Tedaviden sonra dişler eski yerine döner mi?", "c": "Pekiştirme yapılmazsa dişler zamanla eski konumlarına doğru kayabilir. Bunu önlemek için dişlerin arkasına ince bir sabit tel yapıştırılır ya da gece takılan şeffaf bir plak verilir. Bu aygıtları hekimin önerdiği süre boyunca kullanmak sonucun korunması için gereklidir." }
+      ],
+      "gorselAlt": "Ortodonti tedavisi öncesi ve sonrası, temsilî görsel"
+    },
+    "kanal": {
+      "ad": "Kanal tedavisi",
+      "baslik": "Kanal tedavisi: iltihaplı dişi çekmeden korumak",
+      "ozet": "Diş sinirinde iltihap ya da enfeksiyon olduğunda dişin içi temizlenir, kanallar doldurulur ve diş ağızda tutulur.",
+      "giris": "Kanal tedavisi, dişin içindeki iltihaplı ya da enfekte dokunun temizlenip kanalların doldurulmasıdır. Amaç, aksi halde çekilmesi gerekebilecek bir dişi ağızda tutmaktır.",
+      "nedir": [
+        "Dişin ortasında sinir ve damarların bulunduğu yumuşak bir doku (pulpa) vardır. Derin çürük, kırık ya da darbe sonucu bu doku iltihaplanabilir ya da enfekte olabilir. Sıcak ve soğukta uzun süre geçmeyen sızı, zonklayan ağrı, diş etinde şişlik ya da dişte renk değişimi bunun belirtileri olabilir.",
+        "Tedavide iltihaplı doku temizlenir, kanallar özel aletlerle şekillendirilip dezenfekte edilir ve sızdırmaz bir dolgu malzemesiyle doldurulur. Ardından diş kalıcı bir dolguyla ya da madde kaybı fazlaysa bir kaplamayla (kron) korunur."
+      ],
+      "uygun": [
+        "Sıcak-soğukta geçmeyen sızısı ya da zonklayan ağrısı olan dişler",
+        "Derin çürük nedeniyle siniri etkilenmiş dişler",
+        "Kökünün ucunda iltihap (apse) görülen dişler",
+        "Darbe ya da kırık sonrası siniri zarar görmüş dişler",
+        "Çekim yerine kendi dişini korumak isteyenler"
+      ],
+      "dikkat": [
+        "Yüzde yayılan şişlik, ateş ya da yutma güçlüğü varsa: beklemeden hekime başvurun",
+        "Dişte köke uzanan bir kırık ya da çok fazla madde kaybı varsa: dişin korunup korunamayacağı önce değerlendirilir",
+        "Daha önce kanal tedavisi görmüş bir diş yeniden ağrıyorsa: tedavinin yenilenmesi gerekebilir",
+        "Hamileyseniz: röntgen ve ilaçlar için hekiminize bilgi verin"
+      ],
+      "adimlar": [
+        { "baslik": "Röntgen ve teşhis", "metin": "Dişin ve kökünün durumu röntgenle değerlendirilir; sıcak-soğuk ve dokunma testleriyle teşhis konur.", "zaman": "1. gün" },
+        { "baslik": "Uyuşturma ve izolasyon", "metin": "Lokal anestezi yapılır; diş, tükürük ve bakterilerden korunması için lastik bir örtüyle (rubber dam) yalıtılır.", "zaman": "1. seans" },
+        { "baslik": "Temizlik ve şekillendirme", "metin": "Dişin üstünden açılan küçük bir girişten iltihaplı doku çıkarılır; kanallar özel eğelerle şekillendirilir ve dezenfektan solüsyonlarla yıkanır.", "zaman": "1. seans" },
+        { "baslik": "Kanalların doldurulması", "metin": "Kanallar sızdırmaz bir malzemeyle doldurulur. Enfeksiyon fazlaysa bu aşamadan önce kanala ilaç konup ikinci seans beklenebilir.", "zaman": "1. ya da 2. seans" },
+        { "baslik": "Kalıcı dolgu ya da kaplama", "metin": "Diş kalıcı bir dolguyla kapatılır. Madde kaybı fazlaysa dişin kırılmasını önlemek için kaplama (kron) önerilir.", "zaman": "Sonraki günlerde" }
+      ],
+      "seans": "1–2 seans (60–90 dk)",
+      "toplam": "Birkaç gün – 2 hafta",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Çoğu vakada 2–4 günlük kalış yeterlidir. Tedaviden sonra kaplama (kron) gerekirse kalış 5–7 güne uzayabilir; ne gerektiği röntgen ve muayeneden sonra netleşir.",
+      "sonrasi": [
+        "Uyuşukluk geçene kadar yemek yemeyin; dudağınızı ve yanağınızı ısırmamaya dikkat edin.",
+        "Birkaç gün çiğnerken hassasiyet olabilir; hekimin önerdiği ağrı kesici çoğunlukla yeterlidir.",
+        "Kalıcı dolgu ya da kaplama yapılana kadar o tarafla sert şey çiğnemeyin.",
+        "Ağrı artıyor, şişlik oluşuyor ya da geçici dolgu düşüyorsa kliniği arayın.",
+        "İyileşmeyi görmek için hekiminiz birkaç ay sonra kontrol röntgeni isteyebilir."
+      ],
+      "sss": [
+        { "s": "Kanal tedavisi acıtır mı?", "c": "Tedavi lokal anestezi altında yapılır; işlem sırasında genellikle ağrı hissedilmez. Sonrasında birkaç gün çiğnerken hassasiyet ya da hafif sızı olabilir ve çoğunlukla basit ağrı kesicilerle geçer. Asıl ağrı çoğu zaman tedaviden önceki iltihaptan kaynaklanır; tedavi bu ağrıyı gidermeyi amaçlar." },
+        { "s": "Dişi çektirmek yerine neden kanal tedavisi?", "c": "Kendi dişinizi korumak, çenedeki kemiği ve komşu dişlerin konumunu da korur. Çekilen dişin yerine ileride çoğunlukla implant ya da köprü gerekir; bu daha uzun ve daha kapsamlı bir tedavidir. Diş kurtarılabilir durumdaysa kanal tedavisi çoğu zaman öncelikli seçenektir." },
+        { "s": "Kanal tedavisinden sonra kaplama gerekir mi?", "c": "Her zaman değil. Ön dişlerde ve madde kaybı az olan dişlerde kalıcı bir dolgu çoğu zaman yeterlidir. Azı dişlerinde ya da büyük madde kaybı olan dişlerde, dişin kırılmasını önlemek için genellikle kaplama (kron) önerilir." },
+        { "s": "Kanal tedavili diş ne kadar dayanır?", "c": "İyi yapılmış ve üzeri uygun biçimde kapatılmış bir kanal tedavisiyle diş uzun yıllar ağızda kalabilir. Dayanıklılığını en çok kalan sağlam doku miktarı, üzerindeki dolgu ya da kaplamanın kalitesi ve düzenli kontroller belirler. Zamanla yeniden iltihap gelişirse kanal tedavisi yenilenebilir." },
+        { "s": "Kanal tedavisi tek seansta biter mi?", "c": "Birçok vakada evet; tedavi tek seansta, 60–90 dakikada tamamlanabilir. Enfeksiyon ya da şişlik fazlaysa veya kanallar çok sayıda ya da kıvrımlıysa kanala ilaç konup ikinci seans planlanabilir. Bunu röntgen ve dişin durumu belirler." }
+      ],
+      "gorselAlt": "Kanal tedavisi öncesi ve sonrası, temsilî görsel"
+    },
+    "dis-eti": {
+      "ad": "Diş eti tedavisi",
+      "baslik": "Diş eti tedavisi: kanayan ve çekilen diş etleri için",
+      "ozet": "Kanayan, şişen ya da çekilen diş etleri; temizlik, gerekirse cerrahi işlem ve düzenli bakımla tedavi edilir.",
+      "giris": "Diş eti hastalığı çoğu zaman sessizce ilerler: önce fırçalarken kanama, sonra şişlik ve çekilme, ileri dönemde dişlerde sallanma görülür. Erken dönemde yapılan tedavi ve düzenli bakım, dişleri taşıyan dokuları korumaya yardımcı olur.",
+      "nedir": [
+        "Diş yüzeyinde biriken bakteri plağı ve diş taşı diş etinde iltihaba yol açar. Bu ilk dönemde (gingivit) diş eti kızarır, şişer ve kolay kanar; doğru temizlik ve bakımla geri döndürülebilir. Tedavi edilmezse iltihap dişi taşıyan kemiğe ilerler (periodontitis); diş eti cepleri derinleşir, kemik kaybı ve sallanma başlayabilir.",
+        "Tedavinin temeli diş taşlarının temizlenmesi ve kök yüzeylerinin düzleştirilmesidir. Birkaç hafta sonra diş etleri yeniden ölçülür; derin cepler sürüyorsa cerrahi işlem gerekebilir. Diş eti çekilmesinde greftle örtme, düzensiz diş eti çizgisinde ise diş eti şekillendirme gibi estetik işlemler de bu tedavinin parçasıdır."
+      ],
+      "uygun": [
+        "Fırçalarken ya da diş ipi kullanırken diş eti kanayanlar",
+        "Diş etleri şiş, kırmızı ya da hassas olanlar",
+        "Geçmeyen ağız kokusu ya da ağızda kötü tat şikâyeti olanlar",
+        "Diş eti çekilmesi, dişlerde uzama ya da sallanma fark edenler",
+        "Gülümserken diş etleri fazla görünen ya da diş eti çizgisi düzensiz olanlar"
+      ],
+      "dikkat": [
+        "Sigara içiyorsanız: belirtileri gizleyebilir ve iyileşmeyi yavaşlatır",
+        "Diyabetiniz varsa: diş eti hastalığını etkiler ve ondan etkilenir; kan şekeri kontrolü önemlidir",
+        "Hamileyseniz: diş etleri daha hassas olabilir; hangi işlemin ne zaman yapılacağını hekiminizle planlayın",
+        "Kan sulandırıcı ya da düzenli ilaç kullanıyorsanız: işlemden önce hekiminize söyleyin"
+      ],
+      "adimlar": [
+        { "baslik": "Periodontal muayene", "metin": "Diş eti cepleri ince bir sondayla ölçülür, kanama ve çekilme kaydedilir; kemik durumu röntgenle değerlendirilir.", "zaman": "1. gün" },
+        { "baslik": "Temizlik ve kök yüzeyi düzleştirme", "metin": "Lokal anestezi altında diş eti üstündeki ve altındaki diş taşları temizlenir, kök yüzeyleri düzleştirilir. Ağız bölümlere ayrılarak 1–2 seansta yapılabilir.", "zaman": "1.–3. gün" },
+        { "baslik": "Yeniden değerlendirme", "metin": "Diş etlerinin iyileşmesi beklenir, ardından cepler yeniden ölçülür. Evdeki bakımınız da bu kontrolde birlikte gözden geçirilir.", "zaman": "4–8 hafta sonra" },
+        { "baslik": "Gerekirse cerrahi ya da estetik işlem", "metin": "Derin cepler sürüyorsa cerrahi temizlik; çekilmede greftle örtme ya da düzensiz diş eti çizgisinde şekillendirme planlanabilir.", "zaman": "Gerekirse" },
+        { "baslik": "Düzenli bakım", "metin": "Hastalığın yeniden ilerlememesi için 3–6 ayda bir kontrol ve profesyonel temizlik yapılır. Bu bakım, elde edilen sonucun korunması için gereklidir.", "zaman": "3–6 ayda bir" }
+      ],
+      "seans": "2–4 seans",
+      "toplam": "Birkaç hafta, ardından bakım",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Aynı gün ya da ertesi gün",
+      "seyahat": "Diş taşı temizliği ve kök yüzeyi düzleştirme için çoğunlukla 2–3 günlük kalış yeterlidir. Cerrahi işlem ya da greft gerekirse 5–7 gün ve dikiş kontrolü gerekir; sonraki kontrollerin nasıl yapılacağını kliniğe sorun.",
+      "sonrasi": [
+        "Temizlikten sonra birkaç gün diş etlerinde hassasiyet ve hafif kanama olabilir.",
+        "Şişlik indikçe diş etleri biraz çekilmiş görünebilir; bu, iltihabın azalmasıyla beklenen bir durumdur.",
+        "Günde iki kez yumuşak fırçayla fırçalayın; aralar için arayüz fırçası ya da diş ipi kullanın.",
+        "Cerrahi ya da greft sonrasında ilk günler o bölgeyi fırçalamayın; hekimin önerdiği gargarayı kullanın.",
+        "3–6 ayda bir bakım randevularına gelin; ara vermek hastalığın yeniden ilerlemesine yol açabilir."
+      ],
+      "sss": [
+        { "s": "Diş etimin kanaması normal mi?", "c": "Hayır. Sağlıklı diş eti fırçalarken ya da diş ipi kullanırken kanamaz. Kanama çoğunlukla diş eti iltihabının ilk belirtisidir ve bu dönemde doğru tedavi ve bakımla geri döndürülebilir. Kanama fark ettiğinizde fırçalamayı bırakmayın; bir muayene planlayın." },
+        { "s": "Diş taşı temizliği dişlere zarar verir mi?", "c": "Hayır. Temizlik dişin kendisini değil, üzerindeki diş taşını ve bakteri plağını hedefler. Temizlikten sonra birkaç gün hassasiyet olabilir; diş eti şişliği inince diş araları daha belirgin görünebilir. Bu, iltihabın azaldığını gösterir." },
+        { "s": "Çekilen diş eti geri gelir mi?", "c": "Çekilen diş eti kendiliğinden eski yerine dönmez. İlerlemesi diş eti tedavisi ve doğru fırçalamayla durdurulabilir. Uygun vakalarda açıkta kalan kök yüzeyi, ağız içinden alınan bir dokuyla (greft) kısmen ya da tamamen örtülebilir; bunun mümkün olup olmadığına muayenede karar verilir." },
+        { "s": "Sallanan dişler tedaviyle sağlamlaşır mı?", "c": "Sallanmanın nedeni iltihap ve şişlikse tedaviden sonra azalabilir. Kemik kaybı ilerlemişse sallanma tamamen geçmeyebilir; bazı dişler birbirine bağlanarak (splint) desteklenebilir ya da çekilmesi gerekebilir. Tedaviye ne kadar erken başlanırsa o kadar çok destek dokusu korunur." },
+        { "s": "Ağız kokusu diş etiyle mi ilgili?", "c": "Çoğu zaman evet. Ağız kokusunun en sık nedeni diş eti ceplerinde ve dilin üzerinde biriken bakterilerdir. Diş eti tedavisi ve dil temizliği çoğu kişide kokuyu azaltır. Koku sürerse sinüs, mide ya da genel sağlıkla ilgili nedenler için hekiminize danışın." }
+      ],
+      "gorselAlt": "Diş eti tedavisi öncesi ve sonrası, temsilî görsel"
+    },
+    "gulus-tasarimi": {
+      "ad": "Gülüş tasarımı",
+      "baslik": "Gülüş tasarımı: yüzünüze göre planlanan bir gülüş",
+      "ozet": "Dişlerin rengi, biçimi ve diş eti çizgisi yüz oranlarınıza göre planlanır; sonucu uygulamadan önce ağzınızda görürsünüz.",
+      "giris": "Gülüş tasarımı tek bir işlem değil; yüzünüz, dudaklarınız ve dişleriniz birlikte değerlendirilerek hazırlanan bir plandır. Hedef herkese aynı beyaz dişler değil, size ait doğal oranlarda bir gülüştür.",
+      "nedir": [
+        "Önce yüzünüzün ve gülüşünüzün fotoğrafları, kısa videoları ve dişlerinizin dijital taraması alınır. Dişlerin boyu, genişliği, dudak çizgisi ve diş eti görünürlüğü yüz oranlarınızla birlikte incelenir ve dijital bir tasarım hazırlanır.",
+        "Tasarım, kalıcı bir işlem yapılmadan önce ağzınızda geçici bir maketle (mock-up) denenir. Aynada ve fotoğrafta görür, konuşurken ve gülerken nasıl durduğunu değerlendirirsiniz; onayınızdan sonra uygulamaya geçilir.",
+        "Uygulama çoğunlukla birkaç tedavinin bileşimidir: lamina, zirkonyum kaplama, beyazlatma ve diş eti şekillendirme gibi. Dişler belirgin biçimde çapraşıksa önce ortodonti önerilebilir; bu durumda süre uzar."
+      ],
+      "uygun": [
+        "Dişlerinin rengi, biçimi ya da boyuyla ilgili birden fazla konuda memnun olmayanlar",
+        "Gülümserken diş eti fazla görünen ya da diş eti çizgisi düzensiz olanlar",
+        "Eski ve birbirine uymayan kaplamalarını bir bütün olarak yenilemek isteyenler",
+        "Sonucu uygulamadan önce görmek ve değerlendirmek isteyenler"
+      ],
+      "dikkat": [
+        "Diş eti hastalığı ya da tedavi edilmemiş çürük varsa: önce bunlar tedavi edilir",
+        "Gece diş sıkıyorsanız: restorasyonları korumak için gece plağı gerekebilir",
+        "Dişleriniz belirgin biçimde çapraşıksa: önce ortodonti gerekebilir",
+        "Beklentiniz bir fotoğrafa ya da başkasının gülüşüne dayanıyorsa: bunu muayenede açıkça konuşun"
+      ],
+      "adimlar": [
+        { "baslik": "Analiz ve kayıtlar", "metin": "Muayene ve röntgenin yanında yüz ve gülüş fotoğrafları, kısa videolar ve dijital tarama alınır. Beklentileriniz ayrıntılı olarak konuşulur.", "zaman": "1. gün" },
+        { "baslik": "Dijital tasarım", "metin": "Diş boyu, biçimi ve diş eti çizgisi yüz oranlarınıza göre bilgisayarda planlanır; hangi dişe hangi işlemin yapılacağı belirlenir.", "zaman": "1.–2. gün" },
+        { "baslik": "Ağızda deneme (mock-up)", "metin": "Tasarım geçici bir malzemeyle dişlerinizin üzerine aktarılır. Ayna ve fotoğraflarla birlikte değerlendirilir; değişiklikler bu aşamada yapılır.", "zaman": "2.–3. gün" },
+        { "baslik": "Uygulama", "metin": "Onayınızdan sonra planlanan işlemler yapılır: beyazlatma, diş eti şekillendirme, diş hazırlığı ve ölçü gibi. Bu sürede geçici restorasyonlar kullanılır.", "zaman": "3.–5. gün" },
+        { "baslik": "Kalıcı restorasyonlar ve kontrol", "metin": "Laminalar ya da kaplamalar prova edilip yapıştırılır, ısırma ayarlanır. Son kontrolde fotoğraflar yeniden alınır ve bakım anlatılır.", "zaman": "5.–10. gün" }
+      ],
+      "seans": "3–4 seans",
+      "toplam": "Çoğunlukla 5–10 gün",
+      "anestezi": "Lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Çoğu vakada tek seyahat ve 7–10 günlük kalış yeterlidir. Önce ortodonti, implant ya da diş eti tedavisi gerekiyorsa birden fazla seyahat gerekebilir; kesin plan muayenede çıkar, süreyi kliniğe sorun.",
+      "sonrasi": [
+        "Dudaklarınızın ve dilinizin yeni biçime alışması birkaç gün sürebilir; konuşma kısa sürede normale döner.",
+        "Ön dişlerle sert şey ısırmayın; tırnak, kalem ve kabuklu yemişten kaçının.",
+        "Restorasyonların kenarlarını günde iki kez fırçalayın ve diş ipiyle temizleyin.",
+        "Gece plağı verildiyse düzenli takın.",
+        "6 ayda bir kontrol ve profesyonel temizlik için gelin."
+      ],
+      "sss": [
+        { "s": "Gülüş tasarımı ile lamina aynı şey mi?", "c": "Hayır. Lamina bir uygulama yöntemidir; gülüş tasarımı ise hangi dişe hangi işlemin, hangi ölçüde yapılacağını belirleyen plandır. Bazı gülüş tasarımlarında beyazlatma ve diş eti şekillendirme yeterli olur; bazılarında lamina, zirkonyum kaplama ya da ortodonti gerekir." },
+        { "s": "Sonucu önceden görebilir miyim?", "c": "Evet. Dijital tasarım hazırlandıktan sonra çoğu vakada geçici bir maketle (mock-up) dişlerinizin üzerinde denenir. Böylece kalıcı bir işlem yapılmadan önce boyu, biçimi ve genel görünümü aynada ve fotoğrafta değerlendirebilir, değişiklik isteyebilirsiniz." },
+        { "s": "Herkese aynı beyaz dişler mi yapılıyor?", "c": "Olmamalı. Gülüş tasarımı yüz biçiminize, dudak çizginize, ten renginize ve yaşınıza göre planlanır. Çok beyaz ve kalıp gibi dişler her yüze uymaz; renk ve biçim, doğal görünüm gözetilerek sizinle birlikte seçilir." },
+        { "s": "Dişlerim çok küçültülür mü?", "c": "Bu, tasarımda hangi işlemlerin seçildiğine bağlıdır. Laminada dişin ön yüzünden çoğunlukla 0,3–0,7 mm, zirkonyum kaplamada daha fazla aşındırma yapılır; beyazlatma ve diş eti şekillendirmede diş dokusu aşındırılmaz. Mümkün olduğunca az aşındırma hedeflenir ve plan size önceden açıklanır." },
+        { "s": "Gülüş tasarımı ne kadar sürer?", "c": "Çoğu vakada 5–10 gün içinde, 3–4 seansta tamamlanır. Önce ortodonti, implant ya da diş eti tedavisi gerekiyorsa süre birkaç aya uzayabilir. Size özel süre, muayene ve analizden sonra plana göre netleşir." }
+      ],
+      "gorselAlt": "Gülüş tasarımı öncesi ve sonrası, temsilî görsel"
+    },
+    "cocuk": {
+      "ad": "Çocuk diş hekimliği",
+      "baslik": "Çocuk diş hekimliği: ilk dişten itibaren düzenli bakım",
+      "ozet": "Süt dişlerinden itibaren düzenli kontrol, koruyucu uygulamalar ve gerekirse tedavi; çocuğunuzun hızına göre ilerlenir.",
+      "giris": "Çocukların diş hekimiyle ilk deneyimi, sonraki yıllardaki tutumlarını da etkiler. Bu yüzden ilk ziyaretler kısa tutulur; her adım önce anlatılır, gösterilir, sonra yapılır.",
+      "nedir": [
+        "İlk muayene, ilk diş çıktığında ya da 1 yaş civarında önerilir. Bu ziyarette dişler ve çene gelişimi kontrol edilir; size fırçalama, beslenme, emzik ve biberon alışkanlıkları hakkında bilgi verilir. Sonrasında çoğunlukla 6 ayda bir kontrol yeterlidir.",
+        "Koruyucu uygulamalar çürük oluşmadan önce yapılır. Flor vernik, çürük riskine göre yılda 2–4 kez dişlere sürülür. Fissür örtücü, azı dişlerinin çiğneme yüzeyindeki derin oyukları kapatır; ilk büyük azı dişlerine çoğunlukla 6–7 yaş civarında uygulanır.",
+        "Çürük oluşmuşsa süt dişine de dolgu yapılır; erken kaybedilen dişin yerini korumak için yer tutucu kullanılabilir. Tedavide anlat-göster-yap yaklaşımı izlenir: çocuk aletleri önce görür, ne olacağını kendi anlayacağı dille dinler."
+      ],
+      "uygun": [
+        "İlk dişi çıkan ya da 1 yaşına gelen bebekler",
+        "6 ayda bir düzenli kontrol yaptırmak isteyen aileler",
+        "Çürük riski yüksek ya da dişlerinde leke ve oyuk fark edilen çocuklar",
+        "Diş hekimine gitmekten çekinen ya da daha önce kötü bir deneyim yaşamış çocuklar",
+        "Parmak emme, emzik ya da dizilim konusunda görüş almak isteyen aileler"
+      ],
+      "dikkat": [
+        "Çocuğunuzun kronik bir hastalığı ya da düzenli kullandığı ilaç varsa: muayeneden önce bildirin",
+        "Yüzde şişlik, ateş ya da geçmeyen diş ağrısı varsa: beklemeden kliniğe ulaşın",
+        "Kalıcı bir diş darbeyle yerinden çıktıysa: dişi kökünden tutmadan süte koyun ve hemen kliniğe başvurun"
+      ],
+      "adimlar": [
+        { "baslik": "Tanışma", "metin": "Çocuğunuz koltuğa, ışığa ve aletlere alışsın diye ilk dakikalar tanışmaya ayrılır. Sizden sağlık geçmişi ve alışkanlıklar hakkında bilgi alınır.", "zaman": "İlk ziyaret" },
+        { "baslik": "Muayene", "metin": "Dişler, diş etleri ve çene gelişimi kontrol edilir; gerekirse küçük bir röntgen çekilir. Kontrol çoğunlukla 20–30 dakika sürer.", "zaman": "İlk ziyaret" },
+        { "baslik": "Koruyucu uygulamalar", "metin": "Risk durumuna göre flor vernik sürülür, uygun dişlere fissür örtücü yapılır. Bu işlemler için anestezi gerekmez.", "zaman": "Risk durumuna göre" },
+        { "baslik": "Gerekirse tedavi", "metin": "Çürük varsa dolgu, erken kaybedilen diş varsa yer tutucu planlanır. Gerekirse lokal anestezi uygulanır; her adım önce çocuğa anlatılır ve gösterilir.", "zaman": "Planlanan günde" },
+        { "baslik": "Düzenli kontrol", "metin": "Çoğunlukla 6 ayda bir kontrole gelinir. Evde fırçalama ve macun miktarı her ziyarette çocuğunuzun yaşına göre yeniden konuşulur.", "zaman": "6 ayda bir" }
+      ],
+      "seans": "Kontrol 20–30 dk",
+      "toplam": "Tedaviye göre değişir",
+      "anestezi": "Gerekirse lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Kontrol, flor vernik, fissür örtücü ve çoğu dolgu 1–2 günde tamamlanır. Birden fazla dişte tedavi gerekiyorsa çocuğu yormamak için seanslar bölünebilir; süreyi kliniğe sorun.",
+      "sonrasi": [
+        "Anestezi yapıldıysa uyuşukluk geçene kadar çocuğunuzun dudağını ve yanağını ısırmamasına dikkat edin.",
+        "Flor vernikten sonra hekimin söylediği süre boyunca fırçalamayın ve sert yiyecek vermeyin.",
+        "3 yaşından küçüklerde pirinç tanesi, 3–6 yaşta bezelye tanesi kadar florürlü macun kullanın.",
+        "Çocuğunuz kendi başına iyi fırçalayabilene kadar fırçalamaya yardım edin ve kontrol edin.",
+        "Şekerli içecek ve atıştırmalıkları öğün aralarında sınırlayın; gece biberonda yalnızca su verin.",
+        "6 ayda bir kontrole gelin."
+      ],
+      "sss": [
+        { "s": "Süt dişleri zaten düşecek, neden tedavi ettirelim?", "c": "Süt dişleri çiğneme, konuşma ve alttan gelen kalıcı dişlere yer tutma görevi görür. Tedavi edilmeyen çürük ağrıya, enfeksiyona ve altındaki kalıcı dişin etkilenmesine yol açabilir. Erken kaybedilen süt dişi, kalıcı dişlerin dizilimini de bozabilir." },
+        { "s": "İlk diş hekimi ziyareti ne zaman olmalı?", "c": "İlk diş çıktığında ya da 1 yaş civarında. Bu ilk ziyaret çoğunlukla kısa bir tanışma ve kontroldür; size fırçalama, macun miktarı ve beslenme hakkında bilgi verilir. Erken başlamak, çocuğun klinikle ilk karşılaşmasının ağrılı bir sorun yerine sakin bir kontrol olmasına yardımcı olur." },
+        { "s": "Çocuğum çok korkuyor, ne yapabiliriz?", "c": "Evde diş hekimini bir korkutma aracı olarak anmamak ilk adımdır. Klinikte anlat-göster-yap yaklaşımıyla her alet önce anlatılır ve gösterilir; ilk ziyaretler kısa tutulur, gerekirse işlemler birkaç kısa seansa bölünür. Kapsamlı tedavi gereken ve iş birliği kurulamayan durumlar için sedasyon seçeneklerini kliniğe sorabilirsiniz." },
+        { "s": "Parmak emme ve emzik dişlere zarar verir mi?", "c": "Küçük yaşta yaygındır ve çoğu zaman kendiliğinden bırakılır. 3–4 yaşından sonra da sürerse ön dişlerde açık kapanışa ya da çene gelişiminde değişikliğe yol açabilir. Bu yaşlarda alışkanlık devam ediyorsa kontrolde konuşun; bırakmak için uygun yöntemler önerilir." },
+        { "s": "Flor çocuklar için güvenli mi?", "c": "Yaşa uygun miktarda kullanıldığında evet. Florürlü macun 3 yaş altında pirinç tanesi, 3–6 yaşta bezelye tanesi kadar kullanılır ve çocuğun macunu yutmaması için fırçalamaya eşlik edilir. Klinikte sürülen flor vernik az miktardadır ve çürük riskini azaltmak için yaygın olarak önerilir." }
+      ],
+      "gorselAlt": "Çocuk diş tedavisi öncesi ve sonrası, temsilî görsel"
+    },
+    "dolgu": {
+      "ad": "Dolgu",
+      "baslik": "Diş dolgusu: çürüğün temizlenip diş renginde onarımı",
+      "ozet": "Çürük ya da kırık dişler, diş renginde kompozit dolguyla çoğunlukla tek seansta onarılır.",
+      "giris": "Dolgu, çürük dokunun temizlenip dişin eksik kalan bölümünün diş renginde bir malzemeyle tamamlanmasıdır. Erken fark edilen çürükler çoğunlukla tek seansta, küçük bir dolguyla tedavi edilir.",
+      "nedir": [
+        "Günümüzde en sık kullanılan malzeme, diş renginde kompozit dolgudur. Dişe yapıştırılarak katman katman yerleştirilir ve her katman özel bir ışıkla sertleştirilir. Rengi dişinize göre seçilir; dolgu biçimlendirilip cilalanır.",
+        "Madde kaybı büyükse kompozit yerine laboratuvarda ya da dijital olarak üretilen seramik dolgular (inley, onley) önerilebilir. Bunlar çoğunlukla iki seansta yapılır; dijital üretimle aynı gün yapılıp yapılamayacağını kliniğe sorabilirsiniz."
+      ],
+      "uygun": [
+        "Çürüğü olan ya da çürük şüphesiyle kontrol önerilen dişler",
+        "Küçük kırık ya da aşınma olan dişler",
+        "Eskimiş, kenarı açılmış ya da kırılmış dolgular",
+        "Sıcak-soğuğa ya da tatlıya kısa süreli hassasiyet hissedilen dişler"
+      ],
+      "dikkat": [
+        "Dişte zonklayan ya da kendiliğinden başlayan ağrı varsa: dolgu yerine kanal tedavisi gerekebilir",
+        "Hamileyseniz: dolgu için uygun dönem çoğunlukla ikinci üç aydır, hekiminize danışın",
+        "Eski amalgam dolgunuzu değiştirmek istiyorsanız: sağlamsa rutin söküm önerilmez, hekiminizle karar verin"
+      ],
+      "adimlar": [
+        { "baslik": "Muayene ve röntgen", "metin": "Çürüğün yeri ve derinliği muayeneyle ve gerekirse röntgenle belirlenir.", "zaman": "1. gün" },
+        { "baslik": "Uyuşturma", "metin": "Çürük derinse ya da diş hassassa lokal anestezi yapılır; yüzeysel çürüklerde gerekmeyebilir.", "zaman": "Aynı seans" },
+        { "baslik": "Çürüğün temizlenmesi", "metin": "Çürük doku temizlenir, sağlam diş dokusu mümkün olduğunca korunur. Diş tükürükten yalıtılır.", "zaman": "Aynı seans" },
+        { "baslik": "Katman katman dolgu", "metin": "Kompozit dişe yapıştırılır, katmanlar halinde yerleştirilir ve her katman ışıkla sertleştirilir.", "zaman": "Aynı seans" },
+        { "baslik": "Biçimlendirme ve kontrol", "metin": "Dolgu dişin doğal biçimine göre şekillendirilip cilalanır; ısırma kontrol edilip ayarlanır.", "zaman": "Aynı seans" }
+      ],
+      "seans": "1 seans",
+      "toplam": "20–60 dakika",
+      "anestezi": "Gerekirse lokal anestezi",
+      "isBasi": "Aynı gün",
+      "seyahat": "Dolgular çoğunlukla 1–2 günlük kalışta tamamlanır. Çok sayıda dişte dolgu, seramik inley/onley ya da kanal tedavisi gerekiyorsa süre uzayabilir; kesin plan muayenede çıkar.",
+      "sonrasi": [
+        "Anestezi yapıldıysa uyuşukluk geçene kadar yemek yemeyin, sıcak içecekleri bekletin.",
+        "Birkaç gün sıcak-soğuğa ya da çiğnemeye karşı hafif hassasiyet olabilir; genellikle kendiliğinden geçer.",
+        "Isırırken dolgu yüksek geliyorsa beklemeden kliniğe gelin; ısırma kolayca ayarlanabilir.",
+        "Günde iki kez florürlü macunla fırçalayın, aralarını diş ipiyle temizleyin.",
+        "6 ayda bir kontrole gelin; dolgu kenarlarında oluşabilecek yeni çürükler erken fark edilir."
+      ],
+      "sss": [
+        { "s": "Eski amalgam dolgularımı değiştirmeli miyim?", "c": "Sağlam, kenarları kapalı ve sorun çıkarmayan amalgam dolguların yalnızca malzemesi nedeniyle rutin olarak sökülmesi önerilmez; söküm sırasında sağlam diş dokusu da kaybedilebilir. Dolgu kırıksa, altında çürük varsa ya da estetik bir isteğiniz varsa değiştirme kararı hekiminizle birlikte verilir." },
+        { "s": "Dolgu ne kadar dayanır?", "c": "Bu, dolgunun büyüklüğüne, dişin konumuna, ağız bakımına ve diş sıkma gibi alışkanlıklara bağlıdır. Kompozit dolgular çoğu zaman yıllarca kullanılabilir. Kenarlarda yeni çürük oluşmadığından emin olmak için 6 ayda bir kontrol önemlidir." },
+        { "s": "Hamilelikte dolgu yaptırılabilir mi?", "c": "Evet, gerektiğinde yapılabilir. En uygun dönem çoğunlukla ikinci üç aylık dönemdir (4.–6. aylar); ağrı ya da enfeksiyon varsa tedavi ertelenmemelidir. Hamile olduğunuzu ve kaçıncı ayda olduğunuzu hekiminize mutlaka söyleyin; röntgen ve anestezi buna göre planlanır." },
+        { "s": "Dolgudan sonra hassasiyet normal mi?", "c": "Birkaç gün sıcak-soğuğa ya da çiğnemeye karşı hafif hassasiyet olabilir ve genellikle kendiliğinden azalır. Isırırken yükseklik hissediyorsanız dolgunun ayarlanması gerekebilir. Hassasiyet birkaç haftada geçmiyorsa ya da zonklayan, kendiliğinden başlayan bir ağrıya dönüşüyorsa kliniğe başvurun." },
+        { "s": "Beyaz dolgu zamanla renk değiştirir mi?", "c": "Kompozit dolgular yıllar içinde çay, kahve ve sigarayla hafifçe renk alabilir ve parlaklığını yitirebilir. Kontrollerde yapılan cila çoğu zaman yeterlidir; renk farkı belirginleşirse dolgu yenilenebilir. Dolgunun rengi beyazlatmayla değişmez." }
+      ],
+      "gorselAlt": "Diş dolgusu öncesi ve sonrası, temsilî görsel"
+    }
+  },
+  "uluslararasi": {
+    "baslik": "Yurt dışından tedaviye gelecekseniz",
+    "giris": "Tedavi için başka bir ülkeden gelmek, süreyi ve adımları önceden bilmeyi gerektirir. Bu sayfada genel akışı, tedavilere göre ne kadar kalmanız gerekebileceğini ve kliniğe sormanız gerekenleri bulacaksınız. Kesin plan ve süre muayeneden sonra netleşir.",
+    "adimlar": [
+      { "baslik": "Ön bilgi gönderin", "metin": "Şikâyetinizi, varsa yakın tarihli röntgen ya da tomografinizi ve dişlerinizin fotoğraflarını önceden gönderip gönderemeyeceğinizi kliniğe sorun. Bu bilgiler ön fikir verir, ancak muayenenin yerini tutmaz." },
+      { "baslik": "Tedavi planı ve fiyat", "metin": "Gönderdiğiniz bilgilere göre olası tedaviler ve yaklaşık süre hakkında genel bir bilgi alabilirsiniz. Kesin plan ve fiyat, muayene ve gerekli görüntülemeden sonra netleşir; planın değişebileceğini baştan bilin." },
+      { "baslik": "Seyahat planı", "metin": "Uçuş tarihlerinizi tedavi süresine göre, son kontrol için birkaç gün pay bırakarak planlayın. Havalimanı transferi ve konaklama konusunda yardımcı olup olmadıklarını kliniğe sorun." },
+      { "baslik": "İlk muayene ve görüntüleme", "metin": "Klinikte ağız içi muayene yapılır; gerekirse panoramik röntgen ya da 3B tomografi çekilir. Tedavi planı, seans takvimi ve fiyat bu muayeneden sonra konuşulur; yazılı bir kopyasını isteyebilirsiniz." },
+      { "baslik": "Tedavi günleri ve kontrol", "metin": "Seanslar planlanan günlerde yapılır; aralarda dinlenme ve iyileşme için zaman bırakılır. Dönüşten önce son bir kontrol yapılması ve her şeyin yolunda olduğunun görülmesi önemlidir." },
+      { "baslik": "Dönüş sonrası takip", "metin": "Ülkenize döndükten sonra kontrollerin nasıl yapılacağını ve sorularınızı hangi kanaldan iletebileceğinizi önceden konuşun. Röntgenlerinizin ve tedavi bilgilerinizin bir kopyasını isteyin; yerel hekiminiz için de gerekebilir." }
+    ],
+    "sureBaslik": "Ülkede kalış süresi (genel bilgi)",
+    "sureler": [
+      { "tedavi": "implant", "metin": "Çoğunlukla iki seyahat: 3–5 gün, 3–6 ay sonra 5–7 gün" },
+      { "tedavi": "zirkonyum", "metin": "Tek seyahat: çoğunlukla 5–7 gün" },
+      { "tedavi": "lamina", "metin": "Tek seyahat: çoğunlukla 5–7 gün" },
+      { "tedavi": "beyazlatma", "metin": "Tek seyahat: 1–2 gün" },
+      { "tedavi": "ortodonti", "metin": "Başlangıç ziyareti, ardından aralıklı ya da uzaktan kontrol; kliniğe sorun" },
+      { "tedavi": "kanal", "metin": "Tek seyahat: 2–4 gün; kaplama gerekirse 5–7 gün" },
+      { "tedavi": "dis-eti", "metin": "Temizlik için 2–3 gün; cerrahi ya da greftte 5–7 gün" },
+      { "tedavi": "gulus-tasarimi", "metin": "Tek seyahat: çoğu vakada 7–10 gün" },
+      { "tedavi": "cocuk", "metin": "Çoğu işlem için 1–2 gün" },
+      { "tedavi": "dolgu", "metin": "Tek seyahat: 1–2 gün" }
+    ],
+    "hizmetlerBaslik": "Kliniğe sormanız gerekenler",
+    "hizmetler": [
+      "Havalimanı transferi konusunda yardımcı oluyor musunuz?",
+      "Kliniğe yakın konaklama için bir öneriniz var mı?",
+      "Muayene ve tedavi sırasında kendi dilimde iletişim kurabileceğim biri olacak mı?",
+      "Tedaviden sonra röntgenlerimin ve yapılan işlemlerin yazılı bir kopyasını alabilir miyim?",
+      "Hangi ödeme yöntemlerini kabul ediyorsunuz, ödeme hangi aşamalarda yapılıyor?",
+      "Ülkeme döndükten sonra bir sorun çıkarsa nasıl bir yol izlenecek?"
+    ],
+    "tekSeyahatBaslik": "Tek seyahatte mi biter?",
+    "tekSeyahat": "Beyazlatma, dolgu ve kanal tedavisi çoğunlukla tek seyahatte tamamlanır; zirkonyum kaplama, lamina ve gülüş tasarımı da çoğu vakada tek seyahatte biter. İmplantta kemikle kaynaşma için 3–6 ay beklendiğinden genellikle iki seyahat gerekir. Ortodonti ise aylar süren düzenli kontroller ister; başlangıçtan sonra takibin nasıl yapılacağını kliniğe sorun.",
+    "uyari": "İmplant, çekim ya da greft gibi cerrahi işlemlerden sonraki 24–48 saat içinde uçmayı planlıyorsanız önce hekiminize danışın. Buradaki süreler genel bilgidir; kesin plan ve süre muayeneden sonra çıkar.",
+    "sss": [
+      { "s": "Kaç gün kalmam gerekir?", "c": "Tedaviye göre değişir: beyazlatma ve dolgu için 1–2 gün, zirkonyum kaplama ve lamina için çoğunlukla 5–7 gün, gülüş tasarımı için çoğu vakada 7–10 gün. İmplant çoğunlukla iki ayrı seyahat gerektirir. Size özel süre muayeneden sonra netleşir; dönüş tarihinizi mümkünse esnek tutun." },
+      { "s": "Röntgenlerimi önceden gönderebilir miyim?", "c": "Bunu kliniğe sorun. Yakın tarihli bir panoramik röntgen ya da tomografi ve dişlerinizin fotoğrafları çoğu zaman ön fikir vermek için yararlıdır. Ancak kesin plan için muayene ve gerekirse yeni görüntüleme gerekir." },
+      { "s": "Tedaviden hemen sonra uçabilir miyim?", "c": "Dolgu, beyazlatma ya da kaplama gibi işlemlerden sonra uçuş için genellikle bir engel yoktur. İmplant, çekim ya da greft gibi cerrahi işlemlerden sonraki 24–48 saat içinde uçmayı düşünüyorsanız önce hekiminize danışın; şişlik ve kanama durumuna göre öneride bulunur." },
+      { "s": "Ülkeme döndükten sonra kontroller nasıl olur?", "c": "Bu, tedaviye ve kliniğin olanaklarına göre değişir. Fotoğraf ya da görüntülü görüşmeyle takip, yerel bir diş hekimiyle iletişim ya da bir sonraki seyahatte kontrol seçeneklerini önceden kliniğe sorun. Röntgenlerinizin ve tedavi bilgilerinizin bir kopyası yerel hekiminiz için de yararlı olur." },
+      { "s": "Dil konusunda sorun yaşar mıyım?", "c": "Tedavi sırasında rahatça soru sorabilmeniz önemlidir. Klinikte sizin dilinizi konuşan biri ya da tercüman desteği olup olmadığını ve yazılı bilgilerin hangi dillerde verilebildiğini önceden kliniğe sorun." }
+    ]
+  },
+  "ilkZiyaret": {
+    "baslik": "İlk muayenede neler olur",
+    "adimlar": [
+      { "baslik": "Şikâyetiniz ve beklentiniz", "metin": "Neden geldiğinizi, nerede ağrı ya da rahatsızlık hissettiğinizi ve tedaviden beklentinizi anlatırsınız. Genel sağlık durumunuz ve kullandığınız ilaçlar sorulur." },
+      { "baslik": "Ağız içi muayene", "metin": "Dişler, diş etleri, ısırma ve ağız içi dokular tek tek kontrol edilir. Gerekirse ağız içi fotoğraf alınır." },
+      { "baslik": "Gerekirse röntgen ya da tomografi", "metin": "Gözle görülmeyen çürükler, kök ucundaki iltihaplar ve kemik durumu için röntgen çekilebilir. İmplant gibi planlamalarda 3B tomografi gerekebilir." },
+      { "baslik": "Plan, süre ve fiyat", "metin": "Bulgular size gösterilerek anlatılır. Varsa seçenekler, seans sayısı, toplam süre ve fiyat konuşulur; sorularınızı sorabilir, kararınızı sonra da verebilirsiniz." }
+    ]
+  }
+}

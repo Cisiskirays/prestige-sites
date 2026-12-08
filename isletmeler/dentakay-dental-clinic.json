@@ -199,5 +199,39 @@
   "kaynak": {
     "girdi": "https://www.google.com/maps/search/?api=1&query=Dentakay+Di%C5%9F+Klini%C4%9Fi+%C5%9Ei%C5%9Fli+%C4%B0stanbul",
     "cekim": "2026-12-08T11:25:05.552Z"
+  },
+  "fotoDuzen": {
+    "hero": {
+      "i": 6,
+      "t": "resepsiyon",
+      "o": "55% 50%"
+    },
+    "galeri": [
+      {
+        "i": 0,
+        "t": "dis",
+        "o": "50% 30%"
+      },
+      {
+        "i": 4,
+        "t": "resepsiyon",
+        "o": "50% 45%"
+      },
+      {
+        "i": 5,
+        "t": "resepsiyon",
+        "o": "50% 50%"
+      },
+      {
+        "i": 3,
+        "t": "diger",
+        "o": "50% 50%"
+      },
+      {
+        "i": 2,
+        "t": "muayene",
+        "o": "50% 55%"
+      }
+    ]
   }
 }
